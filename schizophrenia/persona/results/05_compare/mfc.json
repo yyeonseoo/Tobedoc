@@ -1,0 +1,1706 @@
+{
+ "C01_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "22",
+    "Sex": "Male",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; formerly a community college student"
+   },
+   "Chief complaint": "The neighbors are talking about me through the walls.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Auditory hallucinations, persecutory delusions, social withdrawal, reduced motivation, and intermittently disorganized speech. Reports hearing unfamiliar voices commenting on him and believes neighbors monitor him; he is guarded and has limited insight. No sustained manic or major depressive episode is reported.",
+     "Length": "Gradual functional decline over 10 months, with prominent psychotic symptoms for the past 7 months.",
+     "Alleviating factor": "Voices became less intrusive during a period of consistent medication use; quiet surroundings and support from his mother also help.",
+     "Exacerbating factor": "Medication nonadherence, poor sleep, and crowded environments.",
+     "Triggering factor": "No clear precipitant; symptoms emerged gradually during his second year of college.",
+     "Stressor": "school"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "First hospitalized for psychosis 3 months ago after becoming fearful of neighbors and neglecting meals. Diagnosed with schizophrenia and discharged with outpatient follow-up. No prior suicide attempts or self-injury."
+   },
+   "Past medical history": {
+    "Presence": "No significant known medical illness",
+    "History": "No known seizures, head injury, or major chronic illness. Initial medical evaluation for psychosis was unrevealing. Denies alcohol or illicit drug use, including cannabis."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 2 mg nightly",
+    "Duration": "Prescribed 3 months ago",
+    "Compliance": "Inconsistent over the past month because he doubts he needs medication.",
+    "Effect": "Partial reduction in voices and suspiciousness when taken regularly.",
+    "Side effect": "Mild daytime sleepiness; no reported stiffness or tremor."
+   },
+   "Family history": {
+    "Diagnosis": "A maternal uncle has schizophrenia; mother has a history of depression.",
+    "Substance use": "Father has alcohol use disorder; no other known family substance use disorders."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Generally stable, although parental arguments about father's drinking were stressful.",
+     "Members of family": "Raised by both parents with one younger sister; currently lives with his mother and sister.",
+     "Social environment": "Had a small group of friends and was somewhat reserved, with no major behavioral problems."
+    },
+    "School history": "Completed high school with average grades. Began community college but withdrew this year after increasing difficulty concentrating, attending classes, and trusting classmates.",
+    "Work history": "Worked part-time in a grocery store for about a year; left 6 months ago because he felt watched and struggled to complete tasks."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 22, single, and living with my mom and younger sister. Both my parents raised us, and for the most part home was stable. My dad drank too much, though, and sometimes my parents argued about it. I usually stayed in my room when that happened. My mom has had depression, and her brother has schizophrenia. I didn’t think much about that growing up. I was quiet but had a few friends, and I didn’t get into much trouble.\n\nI got average grades in high school and went on to community college. I wasn’t the kind of person who talked a lot in class, but I could keep up. About ten months ago, during my second year, school started feeling harder. I couldn’t concentrate on readings, and I stopped keeping up with assignments. I don’t know what started it. Around seven months ago, I began hearing unfamiliar voices commenting on what I was doing. At first I thought people outside were talking, but it seemed to happen even when I couldn’t see anyone. I started wondering if classmates were watching me or talking about me, and eventually I stopped going to class and withdrew.\n\nI had worked part-time at a grocery store for about a year. At first I got along all right with my coworkers and my supervisor. Toward the end, I kept losing track of tasks and felt like people were watching me. My supervisor asked if everything was okay, but I didn’t know what to say. I left about six months ago. I’ve also stopped seeing most of my friends. Crowded places make me more uneasy, and when I haven’t slept well, the voices seem louder. Sometimes I start explaining what’s going on and lose my train of thought, which makes me not want to talk at all.\n\nThe neighbors are talking about me through the walls. I hear them commenting on me, and I think they’re keeping track of what I do, although my mom says she can’t hear them. About three months ago, I got so frightened that I stayed in my room and wasn’t eating properly. My mom helped me get to the hospital, where they said I had schizophrenia. I’m not sure that’s the right explanation, but I did feel safer with my mom around. Quiet places help too.\n\nAfter the hospital, I was prescribed risperidone, 2 milligrams at night, and had follow-up appointments. When I took it regularly, the voices and the feeling of being watched eased up some, although they didn’t disappear. It made me a little sleepy during the day, but I didn’t notice stiffness or shaking. Over the past month I’ve missed doses because I’m not convinced I need it, and things have been harder again. I’ve never tried to kill or hurt myself, and I don’t have a plan to do so. I don’t want to hurt anyone else either; mostly I just want to feel safe. I don’t drink or use drugs, including cannabis, and as far as I know I haven’t had a serious medical illness, a seizure, or a head injury.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 22-year-old man who is reserved and guarded, especially when discussing his neighbors. He engages with the interview but may become distracted or pause as if listening.",
+   "Mood": "Uneasy and fearful: \"I mostly just want to feel safe.\"",
+   "Affect": "Constricted, with apprehension evident when discussing being watched or overheard.",
+   "Spontaneity": "Limited; tends to give brief answers and may need gentle prompting to elaborate.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and subdued, with occasional hesitant pauses.",
+   "Social judgement": "Compromised by suspiciousness, contributing to withdrawal from school, work, and friends; accepts some support from his mother.",
+   "Insight": "Limited: recognizes that voices and suspiciousness eased with medication but doubts the diagnosis and need for treatment, saying, \"I'm not sure that's the right explanation.\"",
+   "Reliability": "Generally able to recount his history, though reports about neighbors are influenced by persecutory beliefs and should be interpreted in that context.",
+   "Perception": "Reports hearing unfamiliar voices commenting on him, which he attributes to neighbors speaking through the walls. He may pause or appear distracted while listening.",
+   "Thought process": "Mostly understandable but intermittently loses his train of thought and has difficulty maintaining a coherent line of explanation.",
+   "Thought content": "Preoccupied with the belief that neighbors talk about and monitor him: \"They're keeping track of what I do.\" Denies wanting to hurt anyone and reports no suicide plan, prior suicide attempts, or self-injury."
+  }
+ },
+ "C01_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "22세",
+    "Sex": "남성",
+    "Marital status": "Single",
+    "Occupation": "대학생, 기숙사 거주"
+   },
+   "Chief complaint": "혼자 있을 때 저를 비난하는 목소리가 들리고 수업에 집중하기 어려워요. 잠도 줄었어요.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "자신을 비난하는 환청, 누군가 자신을 감시한다는 믿음, 사회적 위축, 의욕 저하 및 집중력 저하. 지난 2개월간 환청과 감시당한다는 믿음이 거의 매일 나타났으며 학업과 대인관계가 뚜렷이 악화됨. 최근 수면은 하루 약 4~5시간. 지속적인 조증이나 주요 우울 삽화는 보고하지 않으며, 음성의 자해·타해 명령은 부인함.",
+     "Length": "지난 학기 초부터 약 8개월간 점진적으로 진행; 최근 2개월간 뚜렷이 악화",
+     "Alleviating factor": "친구와 함께 있거나 조용히 대화를 나누면 목소리에 덜 몰두함",
+     "Exacerbating factor": "혼자 있는 시간, 수면 부족, 시험 기간",
+     "Triggering factor": "뚜렷한 단일 유발 사건은 없으며 지난 학기 학업 부담과 수면 불규칙이 시작되면서 악화됨",
+     "Stressor": "school"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "없음",
+    "Description": "이전 정신건강의학과 진료, 입원 또는 자살시도는 없음. 음주와 불법 약물 사용은 부인함."
+   },
+   "Past medical history": {
+    "Presence": "특이 병력 없음",
+    "History": "알려진 신경학적 질환, 발작, 두부 외상은 없음. 신체 원인 평가가 필요함."
+   },
+   "Current medication": {
+    "Medication name": "없음",
+    "Duration": "해당 없음",
+    "Compliance": "해당 없음",
+    "Effect": "해당 없음",
+    "Side effect": "해당 없음"
+   },
+   "Family history": {
+    "Diagnosis": "확인된 정신질환 가족력은 없음.",
+    "Substance use": "가족의 알려진 물질사용장애는 없음."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "안정적인 가정에서 성장했으며 알려진 학대 경험은 없음.",
+     "Members of family": "부모와 여동생이 있으며 가족과 간헐적으로 연락함.",
+     "Social environment": "어릴 때는 다소 조용했지만 소수의 친구와 관계를 유지함."
+    },
+    "School history": "이전에는 수업에 꾸준히 참여했으나 지난 학기부터 결석과 성적 저하가 나타나고 친구들과의 접촉이 줄어듦.",
+    "Work history": "방학 중 단기 아르바이트 경험이 있으나 현재는 일하지 않음."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 22, single, and a university student living in a dormitory. I grew up with my parents and younger sister. Home was stable, and I don’t remember being abused. I was a quiet kid, but I had a few friends I felt comfortable with. I still talk to my family from time to time. As far as I know, no one in my family has been diagnosed with a mental illness or had a problem with alcohol or drugs.\n\nAt school I usually attended classes and kept up with my work. I wasn’t especially outgoing, but I had friends I ate and studied with. During school breaks, I worked a few short-term jobs, including at a café. I generally managed the tasks, got along with my coworkers, and didn’t have any major problems with my supervisors. Those jobs ended when the breaks were over, and I’m not working now.\n\nAbout eight months ago, at the beginning of last semester, coursework started feeling harder to manage, and my sleep became irregular. There wasn’t one particular event that set things off. At first I just had trouble concentrating and wanted to spend more time alone. Then, when I was by myself, I began hearing a voice criticizing me, saying things like I was useless or doing everything wrong. I also started feeling as though someone was watching me, even when I couldn’t tell who it might be.\n\nOver the past two months, the voice and the feeling of being watched have been there almost every day. I’ve missed classes, my grades have dropped, and I’ve stopped contacting friends as much. Even simple assignments feel hard to start. Being alone, sleeping poorly, and exam periods make things worse. When a friend sits with me and we talk quietly, I pay less attention to the voice. Lately I’ve been sleeping only four or five hours a night, which is part of why I came for help.\n\nI haven’t had long periods of unusually high energy or feeling on top of the world, or a sustained period of deep depression. The voice criticizes me, but it hasn’t told me to hurt myself or anyone else. I’ve felt overwhelmed, but I haven’t made a suicide plan or tried to end my life, and I don’t want to hurt anyone. I’ve never had psychiatric treatment or been hospitalized, and I don’t take any medication. I don’t drink alcohol or use illegal drugs. As far as I know, I haven’t had seizures, a head injury, or a neurological illness, though I understand a doctor may need to check for physical causes.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 22-year-old male university student who is reserved but cooperative, with intermittent eye contact. He occasionally pauses and appears distracted, particularly when discussing the voice.",
+   "Mood": "Reports feeling overwhelmed and concerned: \"I can't concentrate, and I'm not sleeping much.\"",
+   "Affect": "Constricted and mildly anxious, congruent with the topics discussed.",
+   "Spontaneity": "Limited spontaneous elaboration, but responds to questions and provides more detail with gentle prompting.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and subdued, with generally clear speech.",
+   "Social judgement": "Social withdrawal and reduced class attendance interfere with functioning, though he recognizes difficulty and has sought help.",
+   "Insight": "Partial: recognizes that the voice, poor concentration, and reduced sleep are problems and is open to assessment, but remains concerned that someone may be watching him.",
+   "Reliability": "Generally coherent and consistent when describing his experiences; details of the perceived surveillance remain uncertain.",
+   "Perception": "Reports hearing a critical voice, especially when alone: \"It says I'm useless or doing everything wrong.\" He denies commands to harm himself or others and reports attending less to the voice during quiet conversation with a friend.",
+   "Thought process": "Generally logical and goal-directed, though occasionally slowed by pauses and difficulty sustaining attention.",
+   "Thought content": "Preoccupied with being watched: \"I feel like someone is watching me, but I don't know who.\" Reports feeling overwhelmed; denies a suicide plan, past attempts, and intent to harm others."
+  }
+ },
+ "C02_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "34",
+    "Sex": "Female",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; formerly worked as a library assistant"
+   },
+   "Chief complaint": "The neighbors are sending messages through the walls, and I can't sleep.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Auditory hallucinations, persecutory delusions, social withdrawal, reduced motivation, and intermittent disorganized speech. She hears two voices commenting on her actions and believes neighbors monitor her through the walls. She denies commands to harm herself or others and has limited insight into the illness.",
+     "Length": "Psychotic symptoms began at age 25, with persistent functional impairment since then. Symptoms have worsened over the past six weeks.",
+     "Alleviating factor": "Consistent antipsychotic treatment, a quiet environment, and support from her sister have previously reduced distress.",
+     "Exacerbating factor": "Missed medication, poor sleep, and social isolation.",
+     "Triggering factor": "She began missing doses after worrying that medication was making her gain weight; voices and suspiciousness intensified over subsequent weeks.",
+     "Stressor": "home"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Diagnosed with schizophrenia at age 26 after more than a year of psychotic symptoms and declining work and social functioning. Hospitalized at ages 26 and 30 for psychotic exacerbations; improved with antipsychotic treatment. No history of suicide attempts or self-injury. No sustained manic or major depressive episodes."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Obesity and prediabetes identified during routine monitoring. No known seizure disorder or significant head injury."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 3 mg orally nightly",
+    "Duration": "Prescribed for approximately four years",
+    "Compliance": "Previously consistent; misses several doses per week over the past two months.",
+    "Effect": "When taken regularly, voices become quieter and she is better able to manage daily activities.",
+    "Side effect": "Weight gain and mild daytime sedation."
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle has schizophrenia; mother has a history of depression.",
+    "Substance use": "Father had alcohol use disorder; no other known family substance use disorders."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Raised in a stable household, though father's drinking sometimes caused tension. No reported abuse.",
+     "Members of family": "Grew up with both parents and one younger sister; remains close to her sister.",
+     "Social environment": "Quiet as a child but maintained a few friendships and participated in school activities."
+    },
+    "School history": "Completed high school and two years of community college with average grades. No known developmental delays.",
+    "Work history": "Worked as a library assistant until age 27, when increasing suspiciousness, concentration difficulties, and absences interfered with employment. Receives disability benefits and lives in an apartment with periodic support from her sister."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 34, single, and I live alone in an apartment. I grew up with my parents and my younger sister. Home was mostly stable, though my father’s drinking sometimes made things tense. My mother has struggled with depression, and one of her brothers has schizophrenia. I was a quiet child, but I had a few friends and took part in school activities. I don’t remember being abused or having trouble meeting developmental milestones.\n\nI got average grades and finished high school, then spent two years at community college. I liked reading and was more comfortable with a small group of friends than a crowd. I later worked as a library assistant, shelving books and helping patrons find things. At first I got along well enough with my coworkers, and my supervisor trusted me to do my work. Around 25, though, I started hearing voices and feeling as if people were paying too much attention to me. I had trouble concentrating and began calling in sick. My supervisor tried to talk with me about the absences, but by 27 I had left the job.\n\nThe voices became more frequent, and I started pulling away from friends and family. Sometimes I would get tangled up when I tried to explain what was happening, jumping from one thought to another. At 26, after more than a year of these problems, I was hospitalized and told I had schizophrenia. I was hospitalized again at 30. Medication helped both times, though even between those periods I haven’t been able to get back to work or manage everything the way I used to. I receive disability benefits, and my sister checks in and helps me with errands when I need her.\n\nFor about four years I’ve been prescribed risperidone, 3 milligrams at night. When I take it regularly, the voices get quieter and I can do more around the apartment. It also makes me a little sleepy during the day, and I’ve gained weight. My doctor has told me I have obesity and prediabetes, so about two months ago I started skipping several doses a week because I was worried about the weight gain. Over the last six weeks, things have gotten worse. I hear two voices commenting on what I’m doing, and I believe my neighbors are monitoring me and sending messages through the walls. I can’t sleep properly, and when I’m tired and alone, it all feels louder. A quiet place and having my sister nearby have helped before. The doctors say the voices are part of an illness, but it’s hard for me to believe the neighbors aren’t involved.\n\nLately I’ve stayed inside more and sometimes struggle to find the motivation to cook or wash up. I’ve never tried to kill myself or hurt myself, and the voices don’t tell me to hurt myself or anyone else. I don’t want to hurt anyone. I’ve felt frightened and worn down, but I haven’t had a long period of feeling deeply depressed or a stretch of unusually high energy and mood. I’m grateful my sister still comes by, even when I find it hard to talk about what’s going on.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 34-year-old woman who appears tired and guarded, with limited eye contact. She is cooperative but occasionally pauses and looks toward the wall.",
+   "Mood": "Frightened and worn down: \"I can't sleep, and it feels louder when I'm alone.\"",
+   "Affect": "Constricted and anxious, consistent with her reported distress.",
+   "Spontaneity": "Initially reserved, offering more detail with gentle prompting, particularly about the voices and her neighbors.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and subdued, becoming tense when discussing her neighbors.",
+   "Social judgement": "Impaired by suspiciousness and withdrawal, though she accepts support from her sister.",
+   "Insight": "Limited: she recognizes that medication quiets the voices but remains convinced that her neighbors are involved. \"The doctors say it's an illness, but I think the neighbors are sending messages.\"",
+   "Reliability": "Generally consistent when reporting her history and medication use; her interpretation of the voices and neighbors is influenced by psychotic symptoms.",
+   "Perception": "Reports hearing two voices commenting on her actions; she may pause as if listening. She denies voices commanding her to harm herself or others.",
+   "Thought process": "Mostly understandable but intermittently tangential, with occasional shifts between related ideas when describing her experiences.",
+   "Thought content": "Persecutory beliefs that neighbors monitor her and send messages through the walls: \"They're listening and sending messages through the walls.\" She denies wanting to harm herself or anyone else."
+  }
+ },
+ "C02_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "34",
+    "Sex": "Female",
+    "Marital status": "Single",
+    "Occupation": "Office worker"
+   },
+   "Chief complaint": "My coworkers are watching me, and I keep making mistakes at work.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Persistent persecutory beliefs about coworkers observing her; intermittent voices commenting on her actions; reduced concentration, social withdrawal, and diminished emotional expression.",
+     "Length": "Suspiciousness and functional decline began about 18 months ago; voices and more fixed beliefs have been prominent for the past 8 months.",
+     "Alleviating factor": "A quiet environment and supportive contact with her sister reduce distress, though the beliefs persist.",
+     "Exacerbating factor": "Busy office settings, poor sleep, and perceived scrutiny by coworkers increase distress.",
+     "Triggering factor": "No clear precipitant; symptoms became more noticeable after an increase in workplace responsibilities.",
+     "Stressor": "work"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Evaluated for social withdrawal and suspiciousness about a year ago; diagnosed with schizophrenia. No psychiatric hospitalizations or known manic or major depressive episodes. She has not started any new treatment recently."
+   },
+   "Past medical history": {
+    "Presence": "No significant known medical illness",
+    "History": "No known seizures, head injury, or thyroid disease. She denies alcohol or illicit drug use."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 2 mg nightly",
+    "Duration": "Prescribed for approximately 10 months; no recent treatment initiation.",
+    "Compliance": "Inconsistent over the past several months because she doubts she needs medication.",
+    "Effect": "Previously reported fewer voices and less distress when taking it regularly; current benefit is unclear.",
+    "Side effect": "Mild daytime sleepiness; no other reported adverse effects."
+   },
+   "Family history": {
+    "Diagnosis": "A maternal uncle was treated for a psychotic disorder; no known family history of suicide.",
+    "Substance use": "Father drinks socially; no known family history of substance use disorder."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Stable home with no reported abuse or neglect.",
+     "Members of family": "Raised by both parents with one younger sister; remains in contact with them.",
+     "Social environment": "Quiet and somewhat reserved, with a few close friends."
+    },
+    "School history": "Completed college with average to good grades; no reported learning or developmental difficulties.",
+    "Work history": "Worked in office administration for several years. Increasing errors, missed details, and avoidance of coworkers have emerged over the past year. Lives alone and attended the assessment at her family's urging."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 34, single, and I live alone. I grew up with my parents and my younger sister. Home was stable, and I felt safe there. I was a quiet child and usually had a few close friends rather than a big group. I still talk to my family, especially my sister. My mother has mentioned that her brother was treated for a serious mental health problem. My father drinks socially, but I don’t know of anyone in the family having a drinking or drug problem, and I don’t know of anyone who died by suicide.\n\nI did reasonably well in school and finished college. I was never especially outgoing, but I could get along with people, and I didn’t have any particular learning problems. After college, I worked in office administration. I’ve changed jobs before, mostly looking for better opportunities, and for several years I managed my work well. My supervisors seemed satisfied, and I had friendly, if not especially close, relationships with coworkers.\n\nAbout a year and a half ago, after I was given more responsibilities, I started feeling that people at work were paying unusual attention to me. I can’t point to one thing that caused it. Over time, I became more convinced that my coworkers were watching what I did and noticing every mistake. During the past year, I’ve missed details and made more errors, and I’ve started avoiding conversations and lunches with them. For about eight months, I’ve also sometimes heard voices commenting on what I’m doing, even when no one nearby seems to be speaking. A busy office or a poor night’s sleep makes everything harder. At home, in the quiet, or when I talk with my sister, I feel less distressed, although I still believe my coworkers are watching me.\n\nAbout a year ago, my family encouraged me to get help because I was withdrawing and seemed suspicious. I was told I had schizophrenia, though I’m not sure that explains what is happening at work. I was prescribed risperidone 2 mg at night about ten months ago. When I took it regularly, the voices seemed less frequent and I felt less upset. Lately I’ve missed doses because I’m not convinced I need it, and it makes me a little sleepy during the day. I can’t really tell how much it’s helping now. I haven’t started any new treatment recently, and I’ve never been hospitalized for psychiatric care.\n\nI’ve become more isolated, and my sister says I don’t show much emotion lately. I came in today because my family is worried about the mistakes I’m making at work. Sometimes I feel overwhelmed, but I haven’t planned or attempted suicide, and I haven’t hurt myself or wanted to hurt anyone else. I haven’t had periods where I felt unusually energetic or needed very little sleep, or a prolonged period of severe depression. As far as I know, I don’t have any major medical problems, seizures, a head injury, or thyroid disease. I don’t drink alcohol or use illicit drugs.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 34-year-old woman who is reserved and somewhat guarded but participates in the interview. She appears wary when discussing coworkers and describes withdrawing from social contact.",
+   "Mood": "Reports feeling overwhelmed and distressed about work: \"I keep making mistakes.\"",
+   "Affect": "Constricted, with diminished emotional expression; becomes more visibly tense when discussing perceived scrutiny.",
+   "Spontaneity": "Offers brief responses initially but elaborates when asked, particularly about workplace concerns.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and restrained, with limited variation.",
+   "Social judgement": "Affected by persistent suspicion of coworkers, leading her to avoid conversations and lunches; accepts family encouragement to attend the assessment.",
+   "Insight": "Limited: acknowledges voices and work difficulties but questions the diagnosis and need for medication, saying, \"I'm not convinced I need it.\"",
+   "Reliability": "Generally able to give a consistent account of her history and treatment, though her interpretation of coworkers' actions is influenced by fixed suspicious beliefs.",
+   "Perception": "Reports intermittent voices commenting on her actions when no one nearby appears to be speaking; does not necessarily experience them throughout the interview.",
+   "Thought process": "Generally coherent and goal-directed, though concentration is reduced and she may pause or lose track when discussing work.",
+   "Thought content": "Persistent persecutory belief that coworkers watch her and notice her mistakes: \"My coworkers are watching me.\" Reports feeling overwhelmed but denies a suicide plan or attempt, self-harm, or a wish to harm others."
+  }
+ },
+ "C03_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "45",
+    "Sex": "Male",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; receives disability benefits"
+   },
+   "Chief complaint": "The neighbors are talking about me through the walls, and I cannot sleep.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Schizophrenia with persecutory delusions, auditory hallucinations, social withdrawal, and reduced motivation",
+     "Length": "Psychotic symptoms began at age 23; voices and suspiciousness have worsened over the past 6 weeks.",
+     "Alleviating factor": "Regular antipsychotic use, a quiet environment, and support from his sister have previously reduced distress.",
+     "Exacerbating factor": "Missed medication, poor sleep, and crowded or noisy settings.",
+     "Triggering factor": "Began missing doses after worrying that medication was making him too sluggish; symptoms intensified following a conflict with a neighbor.",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Diagnosed with schizophrenia at 24 after several months of hearing voices and believing coworkers were monitoring him. Two psychiatric hospitalizations, most recently at 38 for worsening psychosis after stopping medication. No history of suicide attempts or violence. Outpatient follow-up has been intermittent."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Hypertension and obesity; no known seizure disorder, head injury, or major neurological illness."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 4 mg nightly; amlodipine 5 mg daily",
+    "Duration": "Risperidone prescribed for 3 years; amlodipine for 2 years.",
+    "Compliance": "Taking risperidone inconsistently for approximately 2 months; reports generally taking amlodipine daily.",
+    "Effect": "Risperidone previously reduced voices and suspiciousness, though social withdrawal persisted.",
+    "Side effect": "Reports daytime sedation and weight gain on risperidone."
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle was treated for schizophrenia; mother has a history of depression.",
+    "Substance use": "Father had alcohol use disorder."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Stable housing with occasional conflict related to father's drinking; no reported abuse.",
+     "Members of family": "Raised by both parents with one younger sister; remains close to his sister.",
+     "Social environment": "Quiet and somewhat shy, with a few friends; developmental milestones were reportedly typical."
+    },
+    "School history": "Completed high school with average grades; left community college during his early twenties as concentration and social functioning declined.",
+    "Work history": "Previously worked in a warehouse; stopped working at 27 after repeated absences and increasing suspiciousness. Lives alone in supported housing and sees his sister weekly."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 45, single, and living alone in supported housing. I grew up with my parents and my younger sister. We always had a place to live, although there were arguments when my father drank too much. He had a drinking problem, but I don’t remember being abused. My mother had periods of depression, and one of her brothers was treated for schizophrenia. My sister and I have stayed close; she visits about once a week.\n\nI was a quiet, shy kid, but I had a few friends. My family told me I reached the usual childhood milestones on time. I got average grades and finished high school. I went to community college for a while, but in my early twenties I started having trouble concentrating and felt increasingly uncomfortable around people. I stopped going before I finished.\n\nI worked at a warehouse, mostly packing and moving stock. At first I got along well enough with my coworkers and supervisors, even if I kept to myself. When I was about 23, I started hearing voices and thinking coworkers were watching me and reporting on what I did. I became tense at work and started calling in sick. A supervisor tried to talk with me about my absences, but by then I didn’t trust what people said. I was diagnosed with schizophrenia at 24, and I stopped working at 27. I haven’t worked since and receive disability benefits.\n\nI’ve been in the hospital twice for my mental health, most recently when I was 38, after I stopped taking medication and the voices and suspicion got worse. I’ve attended outpatient appointments on and off. For the past three years I’ve been prescribed risperidone, 4 mg at night. When I took it regularly, the voices were quieter and I worried less, though I still tended to stay home and had trouble getting motivated. Quiet surroundings and talking with my sister helped too. The medicine made me feel sluggish during the day, and I gained weight. I have obesity and high blood pressure, and I’ve been taking amlodipine, 5 mg daily, for about two years. I generally remember that one. I’ve never had seizures, a head injury, or a major neurological illness that I know of.\n\nAbout two months ago, I started missing risperidone doses because I was worried about how sluggish it made me. Then I had an argument with a neighbor about noise. Over the past six weeks, I’ve been hearing voices more often, and I’m convinced the neighbors are talking about me through the walls. I lie awake listening and can’t sleep. When I’m tired, or when the building gets noisy or crowded, it’s harder to cope. I’ve been avoiding people and letting chores pile up, and my sister has noticed I’m more on edge. I sometimes feel discouraged, but I don’t have a plan to hurt myself, and I’ve never tried to take my life or hurt myself. I haven’t been violent toward anyone, and I don’t want to hurt my neighbors.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "45-year-old man who appears tired and guarded but remains cooperative. He intermittently glances toward the door or walls and becomes more watchful when discussing his neighbors.",
+   "Mood": "Anxious and discouraged: \"I can't sleep because I keep listening.\"",
+   "Affect": "Restricted and tense, with limited facial expression; more visibly uneasy when discussing the voices.",
+   "Spontaneity": "Limited; tends to wait for questions and gives more detail with gentle prompting.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and subdued, occasionally more tense when describing his neighbors.",
+   "Social judgement": "Compromised by suspiciousness and social withdrawal; avoids neighbors and has allowed chores to pile up, though he remains connected to his sister.",
+   "Insight": "Partial: recognizes that risperidone previously reduced the voices and that he has missed doses because of sedation, but remains convinced that his neighbors are talking about him.",
+   "Reliability": "Generally forthcoming about his history and medication use, though accounts of neighbors' intentions are influenced by persecutory beliefs.",
+   "Perception": "Reports hearing voices more frequently over the past six weeks; may pause and appear to listen during the interview.",
+   "Thought process": "Generally coherent and goal-directed, though preoccupied with voices and suspiciousness.",
+   "Thought content": "Persecutory belief that neighbors are talking about him through the walls: \"They're talking about me.\" Reports occasional discouragement but no suicide plan or past attempts, and says he does not want to hurt his neighbors."
+  }
+ },
+ "C03_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "45세",
+    "Sex": "남성",
+    "Marital status": "Married",
+    "Occupation": "소매점 운영"
+   },
+   "Chief complaint": "혼자 있으면 목소리가 들려 손님을 응대하기 어렵고 잠도 잘 못 자겠습니다.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "환청, 피해적 사고, 수면장애 및 사회적 위축. 혼자 가게에 있거나 밤에 쉬고 있을 때 자신을 비난하거나 가게를 감시한다고 말하는 낯선 목소리가 들린다. 목소리에 주의가 빼앗겨 손님의 말을 놓치고 응대를 피한다. 목소리가 실제 사람에게서 나오는지 확신하지 못하며, 최근 도움을 받고자 자발적으로 내원했다.",
+     "Length": "정신병적 증상은 약 4년 전 시작되었으며, 치료 후 호전되었다가 최근 3개월간 다시 심해졌다. 최근 한 달간 수면과 손님 응대에 뚜렷한 어려움이 생겼다.",
+     "Alleviating factor": "가족과 대화하거나 함께 시간을 보내면 목소리에 대한 불안이 줄어든다. 과거 약물 치료 중에도 증상이 감소했다.",
+     "Exacerbating factor": "혼자 있는 시간, 수면 부족, 가게가 바쁜 상황",
+     "Triggering factor": "약 6개월 전 증상이 호전되었다고 판단해 약물과 외래 방문을 중단한 뒤 점차 악화되었다.",
+     "Stressor": "work"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "있음",
+    "Description": "약 4년 전 환청과 피해적 사고로 조현병 진단을 받고 외래 치료를 받았다. 약물 복용 중 목소리가 줄고 가게 일을 계속할 수 있었다. 정신과 입원과 자살 시도는 없었다. 조증이나 주요 우울 삽화의 병력은 보고하지 않는다."
+   },
+   "Past medical history": {
+    "Presence": "특이 병력 없음",
+    "History": "알려진 신경계 질환, 두부 외상 또는 만성 신체질환은 없다. 현재 음주나 불법 약물 사용은 부인한다."
+   },
+   "Current medication": {
+    "Medication name": "현재 복용 중인 약물 없음; 과거 리스페리돈 복용",
+    "Duration": "리스페리돈을 약 3년간 복용했으며 약 6개월 전 중단",
+    "Compliance": "치료 초기에는 대체로 규칙적으로 복용했으나, 증상 호전과 졸림을 이유로 임의 중단",
+    "Effect": "복용 중 환청과 불안이 감소하고 업무 수행이 개선됨",
+    "Side effect": "주간 졸림과 가벼운 체중 증가를 경험함"
+   },
+   "Family history": {
+    "Diagnosis": "가족 중 알려진 정신병적 장애나 기분장애 진단은 없다.",
+    "Substance use": "부친의 음주가 잦았으나 알려진 물질사용장애 진단은 없다."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "경제적으로 넉넉하지는 않았으나 기본적인 돌봄을 받으며 성장했다.",
+     "Members of family": "부모와 누나 한 명과 함께 자랐다. 현재는 아내와 자녀 한 명과 산다.",
+     "Social environment": "어릴 때부터 조용하고 친한 친구가 적었지만 심각한 발달 지연은 알려져 있지 않다."
+    },
+    "School history": "고등학교를 졸업했다. 학업 성적은 중간 정도였고 발표나 단체 활동을 부담스러워했다.",
+    "Work history": "소매업에 종사하다가 자신의 가게를 운영하게 되었다. 가족의 도움을 받으며 계속 가게를 운영하고 있으나 최근 환청과 수면 부족으로 손님 응대가 어려워졌다."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 45 years old and live with my wife and our child. I grew up with my parents and older sister. Money was often tight, but we had what we needed. My father drank frequently, though I don’t know of him ever being diagnosed with a drinking problem. As far as I know, no one in my family has been diagnosed with an illness like mine or a mood disorder.\n\nI was a quiet child and had only a few close friends. I got through school without any major problems, and my grades were about average. Speaking in front of the class and taking part in large group activities made me uncomfortable. After graduating from high school, I worked in retail. I got along reasonably well with my coworkers and supervisors, although I usually kept to myself. Over time, I learned enough to open a small shop of my own. My family sometimes helps me run it.\n\nAbout four years ago, when I was alone in the shop, I began hearing unfamiliar voices criticizing me and saying the shop was being watched. I would look around, but I couldn’t tell where the voices were coming from. I became uneasy with customers and worried that someone might be keeping an eye on me. My wife encouraged me to see a doctor, and I was diagnosed with schizophrenia. I went to outpatient appointments and took risperidone for about three years. The voices and my anxiety lessened, and I was able to keep working. The medicine made me sleepy during the day, though, and I gained a little weight.\n\nAbout six months ago, I felt better and thought I no longer needed treatment, so I stopped the medicine and appointments on my own. Gradually, the voices returned, and they have become noticeably worse over the past three months. They bother me most when I’m alone at the shop or resting at night. I still can’t be sure whether they come from real people. When the shop is busy or I haven’t slept, it’s harder to ignore them. Over the past month, I’ve missed what customers were saying and sometimes avoided serving them. I’ve also had trouble sleeping and have spent less time around other people.\n\nTalking with my wife or spending time with my family helps me feel less frightened, and they’ve been helping more at the shop. I’m worried about how this is affecting them and our livelihood, so I came for help myself. I haven’t been admitted to a psychiatric hospital or tried to take my life, and I don’t have a plan to hurt myself or anyone else. I don’t drink alcohol or use illegal drugs now, and I’m not aware of any major physical illness, head injury, or neurological condition.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 45-year-old man who presents voluntarily for help. He is somewhat reserved but cooperative, with an uneasy demeanor when discussing the voices and his shop.",
+   "Mood": "Anxious and worried: \"I’m worried about my family and the shop.\"",
+   "Affect": "Mildly constricted and anxious, congruent with the topics discussed.",
+   "Spontaneity": "Initially somewhat reserved, but answers questions willingly and describes his concerns without extensive prompting.",
+   "Verbal productivity": "Normal",
+   "Tone of voice": "Quiet and measured.",
+   "Social judgement": "Recognizes that symptoms are interfering with customer interactions and seeks help voluntarily; relies appropriately on family support.",
+   "Insight": "Partial: recognizes that the voices and poor sleep are causing difficulties and that medication previously helped, but remains uncertain about the source of the voices. \"I can’t tell if they come from real people.\"",
+   "Reliability": "Provides a coherent, consistent account; uncertainty about the source of the voices is acknowledged.",
+   "Perception": "Reports unfamiliar voices criticizing him and saying the shop is being watched, especially when alone or resting at night. Attention may be diverted by the voices; their presence during the interview is not established.",
+   "Thought process": "Generally coherent, organized and goal-directed, though attention may be interrupted by the reported voices.",
+   "Thought content": "Preoccupied with voices, possible surveillance of his shop, sleep and the effect on his livelihood. \"I worry someone may be watching the shop.\" He reports no plan to harm himself or anyone else."
+  }
+ },
+ "C04_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "26",
+    "Sex": "Female",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; formerly a retail assistant"
+   },
+   "Chief complaint": "My neighbors are talking about me through the vents.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Schizophrenia: recurrent auditory hallucinations, persecutory delusions, social withdrawal, reduced motivation, and intermittently disorganized speech. She hears two voices commenting on her actions and believes neighbors monitor her apartment. Symptoms have impaired work and relationships; she has limited insight. No sustained mood episode or substance-related onset is reported.",
+     "Length": "Gradual functional decline over 3 years, with active psychotic symptoms for approximately 18 months; worsening over the past 6 weeks.",
+     "Alleviating factor": "Consistent antipsychotic treatment, a predictable routine, and support from her mother previously reduced the voices and distress.",
+     "Exacerbating factor": "Missed medication, poor sleep, and isolation.",
+     "Triggering factor": "Recent medication discontinuation after concerns about weight gain; no clear trigger for initial onset.",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Hospitalized once at age 25 for escalating paranoia and auditory hallucinations; improved with risperidone and outpatient follow-up. No known suicide attempts or history of violence. Denies alcohol or illicit drug misuse."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Overweight; no known neurological illness or other major medical conditions."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 2 mg nightly, prescribed",
+    "Duration": "Prescribed for 12 months; stopped taking it approximately 6 weeks ago.",
+    "Compliance": "Previously inconsistent; currently not taking.",
+    "Effect": "Previously reduced the intensity of voices and suspiciousness.",
+    "Side effect": "Weight gain and daytime sedation, contributing to discontinuation."
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle diagnosed with schizophrenia; mother has a history of depression.",
+    "Substance use": "Father has alcohol use disorder; no other known family substance use disorders."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Generally stable, although parental conflict related to her father's drinking was stressful.",
+     "Members of family": "Raised by both parents with one younger brother; remains closest to her mother.",
+     "Social environment": "Quiet child with a few close friends; no reported developmental delays."
+    },
+    "School history": "Completed high school and one year of community college; withdrew as concentration and attendance worsened.",
+    "Work history": "Worked in retail until 18 months ago; left after increasing suspiciousness and difficulty interacting with customers. Lives alone, with practical support from her mother."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 26, single, and living alone. I grew up with my parents and my younger brother. Most of the time home was steady, but my father drank too much, and my parents argued about it. I was a quiet child and had a few close friends. My mother and I have always been close. She’s told me she’s had depression, and that her brother has schizophrenia. I don’t remember having any problems with my early development.\n\nI did reasonably well in high school, especially when I could work on my own. After graduating, I went to community college for a year. Around three years ago, I started having more trouble concentrating and getting myself to class. I fell behind and eventually withdrew. I couldn’t point to one thing that caused it; I just felt overwhelmed more often and started spending less time with friends.\n\nI worked as a retail assistant for a while. At first I got along with my coworkers and my supervisor said I was reliable. Later, I began to feel that customers were whispering about me, and I had trouble following conversations or keeping up with tasks. I got tense with coworkers when they asked what was wrong, and I started missing shifts. About 18 months ago, I left the job. Around then, I also began hearing two voices commenting on what I was doing, even when I was alone.\n\nLast year, when I was 25, I became very frightened because I thought people were watching me, and the voices were getting louder. My mother helped me get to the hospital, where I stayed for a while. They prescribed risperidone, 2 milligrams at night, and I continued with outpatient appointments afterward. When I took it regularly, the voices were quieter and I worried less. Having a routine helped too, and my mother brought groceries and checked in on me. I still think the neighbors are involved, though; I don’t know why else I would hear them.\n\nThe medicine made me sleepy during the day, and I gained weight, which really bothered me. I sometimes missed doses, then stopped taking it about six weeks ago. Since then I’ve been sleeping badly and keeping to myself more. The two voices comment on ordinary things, like what I’m eating or whether I’ve left the apartment. I’m sure my neighbors are talking about me through the vents and monitoring me. My mother says she can’t hear them, and we’ve argued about it. Sometimes I lose my train of thought when I try to explain what’s happening, and I have days when even getting dressed or making food feels like too much.\n\nI’ve felt frightened and discouraged, but I haven’t made plans to kill myself or ever tried to. I haven’t hurt myself or anyone else, and I don’t want to. I don’t misuse alcohol or drugs. Apart from being overweight, I don’t know of any major medical problems, and I’ve never been told I have a neurological illness. My mother is still the person I trust most, even when we disagree about the voices.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 26-year-old woman who appears guarded and intermittently distracted, but engages with gentle questioning. She may pause and glance toward the vents as if listening.",
+   "Mood": "Reports feeling \"frightened and discouraged,\" particularly about the voices and perceived monitoring.",
+   "Affect": "Constricted and anxious, with increased tension when discussing her neighbors.",
+   "Spontaneity": "Initially reserved, offering more detail when asked about the voices and her concerns.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Generally quiet, becoming tense when describing the neighbors.",
+   "Social judgement": "Suspiciousness has strained relationships and contributed to withdrawal; she continues to accept practical support from her mother.",
+   "Insight": "Limited: acknowledges that risperidone previously quieted the voices but maintains, \"I still think the neighbors are involved.\" She stopped medication because of weight gain and sedation.",
+   "Reliability": "Generally able to recount her history, although accounts of being monitored reflect fixed beliefs and may be affected by distraction.",
+   "Perception": "Reports hearing two voices commenting on ordinary actions, including when she is alone; intermittently pauses as if attending to them.",
+   "Thought process": "Mostly understandable but intermittently loses her train of thought and becomes difficult to follow when explaining her concerns.",
+   "Thought content": "Persecutory beliefs that neighbors monitor her and talk about her through the vents: \"My neighbors are talking about me through the vents.\" Denies plans to kill herself, prior attempts, self-harm, or intent to hurt others."
+  }
+ },
+ "C04_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "26세",
+    "Sex": "여성",
+    "Marital status": "Single",
+    "Occupation": "대학원생, 현재 휴학 중"
+   },
+   "Chief complaint": "집에서도 누군가 내 이야기를 하는 소리가 들리고, 하루를 정리하기가 어려워요.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "약 10개월 전부터 주변 사람들이 자신을 감시하고 있다는 의심과 자신에 대해 말하는 목소리가 시작되었다. 최근 6개월 이상 목소리가 자주 들리고 의심이 지속되어 연구실 출석과 과제 수행이 어려워졌고 결국 휴학했다. 가족은 대화가 길어지고 주제에서 벗어나며 일상 정리를 어려워한다고 말한다. 수면은 불규칙하고 친구들과의 연락도 줄었다. 뚜렷한 조증이나 주요 우울 삽화는 보고하지 않으며, 증상과 관련된 물질 사용은 부인한다.",
+     "Length": "약 10개월, 뚜렷한 정신병적 증상은 6개월 이상 지속",
+     "Alleviating factor": "조용한 환경에서 신뢰하는 가족과 시간을 보내고 규칙적으로 잠을 자면 불안이 다소 줄어든다.",
+     "Exacerbating factor": "수면 부족, 사람들의 수군거림, 학업 관련 압박",
+     "Triggering factor": "대학원 연구와 발표 부담이 커지던 시기에 증상이 점차 시작됨",
+     "Stressor": "school"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "있음",
+    "Description": "약 4개월 전 불면과 불안으로 정신건강의학과 외래를 방문해 항정신병약을 처방받았다. 입원력과 자살 시도력은 없다."
+   },
+   "Past medical history": {
+    "Presence": "특이 병력 없음",
+    "History": "알려진 신경학적 질환이나 만성 신체질환은 없으며, 음주와 약물 사용은 드물거나 없다고 보고한다."
+   },
+   "Current medication": {
+    "Medication name": "리스페리돈 2mg/일",
+    "Duration": "약 4개월 전 처방",
+    "Compliance": "졸림과 약에 대한 의심으로 복용을 자주 빠뜨림",
+    "Effect": "규칙적으로 복용할 때 목소리와 불안이 다소 감소했다고 보고함",
+    "Side effect": "낮 시간 졸림"
+   },
+   "Family history": {
+    "Diagnosis": "가족 중 알려진 정신병적 장애는 없음. 어머니가 과거 불안 증상으로 상담받은 적이 있음.",
+    "Substance use": "가족 중 알려진 물질 사용 장애는 없음."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "대체로 안정적인 가정에서 성장했으며 특별한 발달 지연은 알려지지 않음.",
+     "Members of family": "부모와 남동생이 있으며, 현재 부모 및 남동생과 함께 지냄.",
+     "Social environment": "어릴 때는 조용한 편이었지만 소수의 친구와 관계를 유지함."
+    },
+    "School history": "학부를 마치고 대학원에 진학했다. 증상 발생 후 집중력과 연구 수행이 저하되어 현재 휴학 중이다.",
+    "Work history": "학부 시절 단기 아르바이트를 한 적이 있으며, 현재 별도의 직업은 없다."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 26 and single. I’m on leave from graduate school and living with my parents and younger brother. We were a fairly stable family when I was growing up. I was quiet, but I had a few close friends, and as far as I know, I reached my childhood milestones on time. My mother once had counseling for anxiety. I don’t know of anyone in my family who has had experiences like mine or problems with drugs or alcohol.\n\nAt school I generally did well, although I was never very comfortable speaking in front of a group. I finished college and went on to graduate school because I enjoyed research. During college I had a couple of short-term part-time jobs. I usually showed up on time and got along with my coworkers and supervisors, though I was reserved. Those jobs ended as planned, and I haven’t had a separate job while in graduate school.\n\nAbout ten months ago, when my research workload and the pressure to give presentations were increasing, I started feeling as though people around me were watching me. Sometimes I heard voices talking about me. At first it happened only now and then, and I tried to dismiss it, but for more than six months now the voices have been frequent and the feeling of being watched has stayed with me. Hearing people whisper or not getting enough sleep makes me more anxious. Sometimes I hear the voices even when I’m at home, and I’m not always sure where they’re coming from.\n\nI began having trouble concentrating on papers and keeping up with assignments. Going to the lab became difficult because I worried about what people were saying, and eventually I took leave. Since then, I’ve found it hard to organize my day, and my sleep has become irregular. My family says that when I try to explain something, I sometimes go on for a long time and drift away from the point. I’ve also stopped contacting friends as much. Being somewhere quiet with my family, especially when I’ve slept regularly, helps me feel a little less anxious.\n\nAbout four months ago, I went to a mental health clinic because I couldn’t sleep and felt so anxious. I was prescribed risperidone, 2 mg a day. When I take it regularly, the voices and anxiety seem to ease somewhat, but it makes me sleepy during the day, and sometimes I worry about what the medicine is doing, so I often miss doses. I’ve never been hospitalized for this. I don’t have any known chronic illness or neurological condition, I rarely drink, and I don’t use drugs. I haven’t had a period of unusually high energy or a major spell of depression. I’ve felt overwhelmed, but I haven’t made plans to end my life or tried to hurt myself, and I don’t want to hurt anyone else.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 26-year-old woman who is reserved but participates in the interview; she may appear watchful when discussing being monitored.",
+   "Mood": "Anxious and overwhelmed: \"I worry about what people are saying.\"",
+   "Affect": "Constricted and anxious, particularly when discussing voices and being watched.",
+   "Spontaneity": "Responds to questions and can describe her experiences, though she is initially reserved.",
+   "Verbal productivity": "Increased",
+   "Tone of voice": "Generally quiet and hesitant, becoming more concerned when describing perceived surveillance.",
+   "Social judgement": "Judgment is affected by suspiciousness, contributing to withdrawal from the laboratory and reduced contact with friends.",
+   "Insight": "Partial: recognizes distress and some benefit from medication but remains uncertain about the voices and suspicious of medication: \"I worry about what the medicine is doing.\"",
+   "Reliability": "Generally able to provide a coherent history, although suspicious interpretations and a tendency to drift from the point may complicate clarification.",
+   "Perception": "Reports frequent voices talking about her, including at home, with uncertainty about their source: \"I’m not always sure where they’re coming from.\"",
+   "Thought process": "Often understandable but can be lengthy and tangential, requiring gentle redirection.",
+   "Thought content": "Persistent suspicion that others are watching her or talking about her: \"I feel like people are watching me.\" She reports no suicide plan or attempt and no wish to harm others."
+  }
+ },
+ "C05_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "31",
+    "Sex": "Male",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; formerly a warehouse worker"
+   },
+   "Chief complaint": "The neighbors are talking about me through the walls, and I can't sleep.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Auditory hallucinations, persecutory delusions, social withdrawal, reduced motivation, and disrupted sleep. He hears voices commenting on his actions and believes neighbors are monitoring him. Speech is occasionally tangential; affect is constricted. He has limited insight and attributes his experiences to the neighbors.",
+     "Length": "Psychotic symptoms began at age 23, with functional decline over several years. Current worsening has lasted approximately two months.",
+     "Alleviating factor": "Consistent antipsychotic treatment, a quiet environment, and support from his mother have previously reduced distress.",
+     "Exacerbating factor": "Missed medication, poor sleep, and social isolation.",
+     "Triggering factor": "Stopped taking medication regularly three months ago because he felt slowed down and doubted he needed it.",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Diagnosed with schizophrenia at age 24 after hospitalization for paranoia and voices. A second hospitalization at age 28 followed medication discontinuation. Outpatient follow-up has been inconsistent. No known manic episodes, suicide attempts, or history of violence. Denies current alcohol or illicit drug use; occasional cannabis use in his early twenties preceded, but does not account for, the persistent symptoms."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Overweight; no known seizures, head injury, or other significant chronic illness."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 3 mg nightly",
+    "Duration": "Prescribed for approximately two years",
+    "Compliance": "Irregular for the past three months; often misses several doses per week.",
+    "Effect": "Previously reduced voices and suspiciousness, though social withdrawal persisted.",
+    "Side effect": "Daytime sedation and weight gain."
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle had schizophrenia; mother has a history of depression.",
+    "Substance use": "Father had alcohol use disorder; no other known family substance use disorders."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Raised in a stable home, though his father's drinking sometimes led to arguments.",
+     "Members of family": "Grew up with both parents and a younger sister. Now lives with his mother and maintains occasional contact with his sister.",
+     "Social environment": "Quiet and somewhat solitary as a child, with a few close friends; no reported developmental delays."
+    },
+    "School history": "Completed high school with average grades. Began community college but withdrew at age 23 as concentration and attendance deteriorated.",
+    "Work history": "Worked intermittently in retail and a warehouse. Has not held a job for three years because of suspiciousness, difficulty concentrating, and reduced motivation."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 31, single, and living with my mother. I grew up with both my parents and my younger sister. Most of the time home was steady, although my father drank too much and sometimes he and my mother argued. My mother has had periods of depression, and one of her brothers was diagnosed with schizophrenia. I was a quiet kid who liked spending time alone, but I had a few close friends. I didn’t have any problems learning to talk or getting around when I was little.\n\nI got average grades and finished high school. I wasn’t the most outgoing person, but I got along with people well enough. I started community college and thought I might find a better job afterward. Around 23, though, I began having trouble concentrating and missed more and more classes. I started hearing people commenting on what I was doing, even when I couldn’t see anyone nearby. I also felt like people were watching me. I stopped going to college because I couldn’t keep up and didn’t feel comfortable there.\n\nI worked on and off in retail and later at a warehouse. When things were quieter, I could follow instructions and get the work done, and my supervisors didn’t have many complaints. Over time I became more suspicious of coworkers and had trouble focusing on what I was supposed to do. I sometimes thought people were talking about me, so I kept to myself and avoided breaks with them. Getting up and going in became harder, too. I haven’t held a job for about three years.\n\nWhen I was 24, I ended up in the hospital because I was frightened by the voices and thought people were after me. The doctors said I had schizophrenia, although I’ve never been sure that explains what I hear. I was hospitalized again at 28 after I stopped taking my medication. I’ve had outpatient appointments, but I haven’t always kept them. In my early twenties I smoked cannabis occasionally, but I don’t use it now, and the voices continued long after I stopped. I don’t drink alcohol or use other drugs now.\n\nFor about two years I’ve been prescribed risperidone, 3 milligrams at night. When I took it regularly, the voices and the feeling that people were watching me were less upsetting, though I still tended to stay home and keep to myself. It made me sleepy during the day, and I put on weight. About three months ago I started missing doses because I felt slowed down and wasn’t convinced I needed it; lately I’ve missed several doses most weeks. Over the past two months, things have gotten worse. I hear the neighbors talking about me through the walls, sometimes commenting on whatever I’m doing, and I think they’re monitoring me. I stay awake listening, and the less I sleep, the harder it is to cope. I’ve pulled away from people, and even small disagreements with my mother can leave me feeling more on edge. A quiet room and her support have helped before, though sometimes I just want to be left alone. I still speak to my sister occasionally.\n\nI’m overweight, but I haven’t had seizures, a serious head injury, or other major health problems that I know of. I’ve felt worn down and discouraged, but I don’t have a plan to hurt myself and have never attempted suicide or harmed myself. I haven’t been violent toward anyone, and I don’t want to hurt anybody. What I want most is to sleep and feel comfortable in my own home again.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "31-year-old overweight man who appears tired and guarded, with limited eye contact. He is generally cooperative but intermittently attentive to sounds around him.",
+   "Mood": "Describes feeling \"worn down\" and on edge, with distress about poor sleep.",
+   "Affect": "Constricted and congruent with his expressed distress.",
+   "Spontaneity": "Offers limited information spontaneously but elaborates when asked, particularly about his neighbors and sleep.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet, with relatively little variation in tone.",
+   "Social judgement": "Impaired by suspiciousness and withdrawal; interpersonal disagreements can heighten his sense of threat.",
+   "Insight": "Limited; doubts that schizophrenia explains his experiences and attributes the voices to neighbors. Acknowledges that medication previously made them less upsetting but reports missing doses because of sedation and uncertainty about needing it.",
+   "Reliability": "Generally able to recount his history and medication use, though his account of perceived monitoring is influenced by persecutory beliefs.",
+   "Perception": "Reports hearing voices commenting on his actions, which he believes come from neighbors through the walls; may pause as if listening.",
+   "Thought process": "Generally understandable and goal-directed, with occasional tangential responses and distraction by perceived voices.",
+   "Thought content": "Preoccupied with the belief that neighbors are talking about and monitoring him: \"They’re talking about me through the walls.\" Reports feeling discouraged but no plan to harm himself, and denies wanting to harm anyone else."
+  }
+ },
+ "C05_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "31세",
+    "Sex": "남성",
+    "Marital status": "Single",
+    "Occupation": "물류 업무 종사자, 현재 휴직 중"
+   },
+   "Chief complaint": "동생이 대화 중 내 생각이 자꾸 다른 방향으로 흘러 내용을 따라가기 어렵다고 한다.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "연상의 이완과 와해된 언어, 타인이 자신을 감시한다는 믿음, 다른 사람에게 들리지 않는 목소리, 사회적 위축 및 의욕 저하",
+     "Length": "약 3년 전부터 증상이 이어졌으며, 최근 3개월 동안 말의 와해와 의심이 악화되어 휴직함",
+     "Alleviating factor": "규칙적인 약물 복용, 충분한 수면, 조용한 환경과 동생의 지지",
+     "Exacerbating factor": "수면 부족, 업무 압박 및 약물 복용 중단",
+     "Triggering factor": "최근 업무량 증가와 불규칙한 근무로 수면이 줄었고, 이후 약 복용도 불규칙해짐",
+     "Stressor": "work"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "있음",
+    "Description": "28세에 환청, 피해적 믿음 및 기능 저하로 조현병 진단을 받고 외래 치료를 시작했다. 당시 약물 치료 후 증상이 일부 호전되었으며, 정신과 입원력은 없다."
+   },
+   "Past medical history": {
+    "Presence": "특이 병력 없음",
+    "History": "알려진 만성 신체질환이나 중대한 두부 외상, 발작 병력은 없다."
+   },
+   "Current medication": {
+    "Medication name": "리스페리돈 2mg 취침 전",
+    "Duration": "약 2년간 처방받음",
+    "Compliance": "최근 3개월간 졸림과 병식 부족으로 자주 복용을 빠뜨림",
+    "Effect": "규칙적으로 복용할 때 환청과 의심이 감소하고 대화가 더 일관적이었음",
+    "Side effect": "낮 시간 졸림과 경미한 체중 증가를 호소함"
+   },
+   "Family history": {
+    "Diagnosis": "알려진 조현병이나 기타 정신질환의 가족력은 없음",
+    "Substance use": "아버지가 가끔 음주하나 알려진 물질사용장애 가족력은 없음"
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "부모와 동생이 함께 지냈고 기본적인 돌봄은 안정적으로 제공되었다.",
+     "Members of family": "부모와 남동생이 있으며, 현재는 동생과 함께 산다.",
+     "Social environment": "어릴 때부터 조용한 편이었으나 소수의 친구와 관계를 유지했고 발달 지연은 보고되지 않았다."
+    },
+    "School history": "고등학교를 졸업했다. 학업 성적은 중간 수준이었고 뚜렷한 행동 문제는 없었다.",
+    "Work history": "성인기부터 물류 업무를 해왔으나 최근 집중력 저하와 대화의 와해로 업무 수행에 어려움을 겪어 휴직했다."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 31, single, and currently on leave from my logistics job. I live with my younger brother. Growing up, we lived with our parents, who made sure we had what we needed. I was quiet but had a few friends I stayed close to. My family never mentioned any delays in my development. As far as I know, no one in my family has had schizophrenia or another mental illness. My father drinks occasionally, but I don’t know of anyone in the family with a substance problem.\n\nI finished high school with average grades. I wasn’t especially outgoing, but I got along with classmates and didn’t get into much trouble. After school, I started working in logistics, sorting goods and checking orders. I worked at more than one warehouse over the years. I usually kept to myself, but I could ask coworkers for help and follow my supervisors’ instructions. I liked knowing what needed to be done each day.\n\nAround age 28, I began hearing voices that other people said they couldn’t hear. Sometimes I thought people at work were watching me or talking about me. I became distracted and started avoiding others. My brother noticed I wasn’t managing as well and encouraged me to see a psychiatrist. I was told I had schizophrenia and began outpatient treatment. I’ve never been admitted to a psychiatric hospital. Treatment helped somewhat, although I haven’t always been sure that what I experienced was an illness.\n\nFor about two years, I’ve been prescribed risperidone, 2 mg at bedtime. When I take it regularly, get enough sleep, and have a quiet place to rest, the voices and the feeling of being watched tend to ease. My brother says it’s easier to follow what I’m saying then, too. The medicine makes me sleepy during the day, though, and I’ve gained a little weight. I don’t have any known chronic physical illness, and I haven’t had a serious head injury or seizures.\n\nOver the past three months, work got busier and my shifts became irregular. I slept less, and then I started missing my medication more often—partly because of the sleepiness and partly because I wasn’t convinced I needed it. I became more suspicious again and had trouble concentrating on orders and following conversations at work. My supervisor pointed out mistakes, and I eventually took leave. At home, I’ve been less motivated to go out or see friends. My brother says that when I’m explaining something, my thoughts keep moving in another direction and he loses track of what I mean. He helps me keep things calm and reminds me about sleep and medication.\n\nThere have been times when I’ve felt discouraged about being off work and needing help, but I haven’t made plans to end my life or attempted suicide. I haven’t hurt myself, and I don’t want to hurt anyone else. I’d like to feel steady enough to talk with people comfortably and eventually return to work.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "31-year-old man who is initially guarded but engages with the interviewer. He is socially withdrawn and occasionally distracted during conversation.",
+   "Mood": "Discouraged about being on leave and needing help: \"I want to feel steady enough to return to work.\"",
+   "Affect": "Restricted, with limited emotional expression; congruent with his reported discouragement and apprehension.",
+   "Spontaneity": "Offers some information when asked but is generally reserved; may need gentle prompts to return to the topic.",
+   "Verbal productivity": "Normal",
+   "Tone of voice": "Generally quiet and even.",
+   "Social judgement": "Partly impaired by suspiciousness and difficulty following conversations, though he accepts support from his brother and has sought outpatient care.",
+   "Insight": "Partial and inconsistent: recognizes difficulties with concentration and conversation but is unsure that his experiences are an illness. \"I'm not always sure I need the medication.\"",
+   "Reliability": "Provides a broadly coherent history, though distractibility and loose associations can make details difficult to follow.",
+   "Perception": "Reports hearing voices that others cannot hear; may pause or appear distracted when discussing them. Their content is not specified.",
+   "Thought process": "Loose associations and disorganized speech, with shifts away from the question; can return to the topic with prompting.",
+   "Thought content": "Expresses a belief that others at work watch or talk about him: \"Sometimes I think they're watching me.\" Reports occasional discouragement but no suicide plan or attempt, self-injury, or wish to harm others."
+  }
+ },
+ "C06_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "39",
+    "Sex": "Female",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; formerly a grocery store clerk"
+   },
+   "Chief complaint": "My neighbors are listening through the walls and commenting on everything I do.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Persecutory delusions, auditory hallucinations, social withdrawal, reduced motivation, and intermittently disorganized speech",
+     "Length": "Psychotic symptoms began at age 25; worsening over the past 3 months",
+     "Alleviating factor": "Consistent antipsychotic treatment, a predictable routine, and support from her sister",
+     "Exacerbating factor": "Missed medication, poor sleep, and social isolation",
+     "Triggering factor": "Stopped taking medication regularly after becoming concerned that it was harmful",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Diagnosed with schizophrenia at age 26 after more than a year of hallucinations, suspiciousness, and declining work function. Two psychiatric hospitalizations, most recently at age 35. No known manic episodes or sustained major depressive episodes. No history of suicide attempts or self-injury."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Obesity and hypertension; no known seizure disorder or major neurological illness."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 3 mg nightly",
+    "Duration": "Prescribed for 4 years",
+    "Compliance": "Irregular for the past 3 months; misses several doses weekly",
+    "Effect": "Previously reduced voices and suspiciousness when taken consistently",
+    "Side effect": "Reports weight gain and daytime fatigue"
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle diagnosed with schizophrenia; mother has a history of depression.",
+    "Substance use": "Father had alcohol use disorder; no known family history of other substance use disorders."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Generally stable, though father was intermittently emotionally unavailable during periods of heavy drinking.",
+     "Members of family": "Raised by both parents with one younger sister; remains close to her sister.",
+     "Social environment": "Quiet but had a small group of friends; no known developmental delays."
+    },
+    "School history": "Completed high school with average grades and attended community college for one year.",
+    "Work history": "Worked in retail until age 29; left after increasing suspiciousness and difficulty concentrating. Lives alone with financial and practical support from her sister."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 39 and single. I grew up with my parents and my younger sister. Home was mostly steady, although my dad drank heavily at times and would become distant and hard to talk to. My mother has struggled with depression, and her brother was diagnosed with schizophrenia. I was a quiet child, but I had a few friends, and as far as I know I reached my childhood milestones on time. My sister and I were close, and she’s still the person I trust most.\n\nI got average grades and finished high school. I wasn’t especially outgoing, but I got along with a small group of classmates. I went to community college for a year, then left because I wasn’t sure what I wanted to study and needed to earn money. I worked in retail, eventually as a grocery store clerk. At first I liked having a routine and got along all right with my coworkers and supervisors, even though I preferred keeping to myself.\n\nWhen I was about 25, I began hearing people commenting when nobody seemed to be there. Around the same time, I started feeling that coworkers were talking about me or watching me. I had trouble concentrating and sometimes lost track of what I was saying. My supervisor noticed I was making mistakes, and I became uncomfortable around the other staff. After more than a year of this, I was diagnosed with schizophrenia at 26. I kept working for a while, but by 29 I was too suspicious and distracted to manage the job, so I left.\n\nI’ve been in a psychiatric hospital twice, most recently when I was 35. Treatment and a regular routine have helped at times. I’ve been prescribed risperidone, 3 mg at night, for four years; when I took it consistently, the voices were quieter and I felt less watched. But I’ve gained weight and feel tired during the day. I also have high blood pressure. I haven’t had seizures or any major neurological illness that I know of.\n\nFor the past three months, I’ve been missing several doses a week because I started worrying the medication was harming me. Around that time, I had a disagreement with a neighbor, and things have gotten worse. I believe my neighbors are listening through the walls and commenting on everything I do. When I hear them, I sometimes stay up trying to work out what they mean, and after a poor night’s sleep it gets harder to think straight. I go out less, put off chores, and sometimes my thoughts get tangled when I try to explain what’s happening. I live alone, but my sister helps me with money, shopping, and appointments; things tend to feel more manageable when she helps me keep a routine.\n\nI get frightened and discouraged, but I haven’t had a long period of severe depression or a time when I felt unusually energetic and needed very little sleep without feeling tired. I don’t have a plan to kill myself, and I’ve never tried to do that or hurt myself. I don’t want to hurt my neighbors or anyone else—I mostly want the listening and comments to stop.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 39-year-old woman who is guarded but cooperative, with intermittent glances toward the wall and a tendency to listen as though distracted by voices.",
+   "Mood": "Reports feeling frightened and discouraged: \"I mostly want the listening and comments to stop.\"",
+   "Affect": "Constricted and anxious, particularly when discussing her neighbors.",
+   "Spontaneity": "Initially reserved, but speaks more readily when asked about her concerns; may pause to listen or gather her thoughts.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Generally quiet and hesitant, becoming more tense when describing the perceived surveillance.",
+   "Social judgement": "Affected by suspiciousness and withdrawal; avoids neighbors and relies on her sister for practical support.",
+   "Insight": "Partial: recognizes that medication previously quieted the voices, but believes her neighbors are listening and worries that risperidone is harming her. \"It helped before, but I worry it's harmful.\"",
+   "Reliability": "Generally able to describe her history, although her account of neighbors' actions is influenced by fixed persecutory beliefs.",
+   "Perception": "Reports hearing voices commenting on her actions; may briefly pause and appear to listen during the interview.",
+   "Thought process": "Mostly understandable but intermittently tangential or disorganized, especially when explaining the perceived listening; may lose her train of thought.",
+   "Thought content": "Preoccupied with the belief that neighbors listen through the walls and comment on her activities: \"They listen to everything I do.\" Denies a suicide plan or desire to harm others; no history of suicide attempts or self-injury."
+  }
+ },
+ "C06_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "39",
+    "Sex": "Female",
+    "Marital status": "Married",
+    "Occupation": "프리랜서 그래픽 디자이너"
+   },
+   "Chief complaint": "작업 진행 상황이나 집안일을 설명하려고 하면 이야기의 흐름을 유지하기 어려워요.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "사고 및 언어의 와해, 환청, 관계망상, 의욕 저하. 면담에 참여하려 하나 답변이 자주 곁길로 새고 질문을 반복해야 한다. 이웃이 자신을 감시한다는 생각과 혼자 있을 때 자신을 비판하는 목소리를 듣는 경험을 보고한다. 최근 작업 마감과 가사 수행이 어려워졌다.",
+     "Length": "정신병적 증상은 약 8년 전 시작되어 지속되었으며, 최근 3개월간 언어 와해와 기능 저하가 악화됨.",
+     "Alleviating factor": "규칙적인 약물 복용, 충분한 수면, 배우자의 차분한 도움과 조용한 환경.",
+     "Exacerbating factor": "수면 부족, 복잡한 질문, 여러 작업을 동시에 처리해야 하는 상황.",
+     "Triggering factor": "최근 수주한 작업의 마감이 겹치고 약물 복용을 자주 빠뜨린 뒤 증상이 심해짐.",
+     "Stressor": "work"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "있음",
+    "Description": "31세에 환청과 피해적 사고로 조현병 진단을 받고 입원 치료를 받았다. 이후 외래 치료로 호전되었으나 간헐적으로 복약을 중단하며 증상이 재발했다. 자살 시도나 폭력 행동의 과거력은 보고하지 않는다."
+   },
+   "Past medical history": {
+    "Presence": "특이 병력 없음",
+    "History": "알려진 신경계 질환이나 중대한 만성 신체질환은 없다."
+   },
+   "Current medication": {
+    "Medication name": "리스페리돈 3 mg 취침 전",
+    "Duration": "약 2년간 처방받음",
+    "Compliance": "최근 3개월 동안 주 2~3회 복용을 빠뜨림",
+    "Effect": "규칙적으로 복용할 때 환청과 감시당한다는 생각이 줄어듦",
+    "Side effect": "졸림과 체중 증가를 호소하며, 이 때문에 복용을 꺼리기도 함"
+   },
+   "Family history": {
+    "Diagnosis": "모친에게 우울증 치료력이 있으며, 알려진 가족 내 조현병 병력은 없음.",
+    "Substance use": "부친은 과거 음주량이 많았으나 알코올 사용장애 진단 여부는 알려지지 않음."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "경제적으로 안정적이었으나 감정 표현이 적은 가정에서 성장함.",
+     "Members of family": "부모와 남동생 한 명.",
+     "Social environment": "친한 친구는 소수였고 혼자 그림을 그리는 시간을 즐겼다. 발달 지연은 보고되지 않음."
+    },
+    "School history": "대학에서 디자인을 전공하고 졸업했다. 학업 성취는 대체로 양호했으나 대인관계에서 다소 내성적이었다.",
+    "Work history": "디자인 회사에서 근무한 뒤 프리랜서로 일해 왔다. 최근 집중과 의사소통의 어려움으로 작업이 지연되고 수입이 줄었다. 배우자와 함께 살며 가사에 도움을 받고 있다."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 39, married, and work as a freelance graphic designer. I grew up with my parents and younger brother. We were financially comfortable, but we didn’t talk much about our feelings. My mother was treated for depression, and my father used to drink heavily, though I don’t know whether he was ever diagnosed with a drinking problem. As far as I know, no one else in my family has had schizophrenia. I developed normally as a child and liked spending time alone drawing, although I had a few close friends.\n\nI generally did well at school, but I was quiet and found it easier to listen than to join a large group. I studied design at university and graduated. Afterward, I worked at a design company. My supervisors usually seemed pleased with my work, although I sometimes needed time to organize my thoughts before meetings. I got along with my coworkers, but I wasn’t especially outgoing. Eventually I began freelancing, which gave me more control over my schedule.\n\nWhen I was 31, I started hearing a voice criticizing me when I was alone. I also became frightened that people were watching me. The experiences became hard to manage, and I was admitted to a hospital, where I was diagnosed with schizophrenia. Afterward, I continued treatment as an outpatient. I improved, though the voice and suspicious thoughts didn’t disappear completely, and they became worse at times when I stopped taking my medication.\n\nFor about two years, I’ve been prescribed risperidone, 3 mg at bedtime. When I take it regularly, the voice is quieter and I worry less that my neighbors are monitoring me. But it makes me sleepy, and I’ve gained weight, so sometimes I hesitate to take it. Over the past three months, I’ve missed it two or three times a week. Around the same time, several work deadlines came together, and I started sleeping less. Since then, the voice and my worries about the neighbors have become harder to ignore.\n\nLately, I lose the thread when I try to explain how a project is going or what I’ve done around the house. I want to answer questions, but I drift onto something else and sometimes need the question repeated. It’s worse when someone asks several things at once or I’m trying to handle multiple tasks. My work has been delayed, my income has fallen, and even starting chores can feel difficult. My spouse helps with the housework and is patient when I need to slow down. A quiet room, enough sleep, and taking my medication regularly make things easier. I’ve felt discouraged, but I don’t have a plan to hurt myself and have never attempted suicide. I’ve never been violent toward anyone.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "39-year-old woman who is willing to participate in the interview but may need questions repeated or simplified when she loses track.",
+   "Mood": "Discouraged: \"I've been having trouble keeping up.\"",
+   "Affect": "Somewhat subdued, consistent with her reported discouragement and worry.",
+   "Spontaneity": "Attempts to answer and describe her difficulties, though she may pause to organize her thoughts.",
+   "Verbal productivity": "Normal",
+   "Tone of voice": "Generally quiet and conversational.",
+   "Social judgement": "Seeks treatment and accepts her spouse's help, though suspiciousness and difficulty organizing tasks interfere with daily functioning.",
+   "Insight": "Partial: recognizes difficulty keeping her train of thought and that regular medication reduces the voice and worries, but hesitates to take it because of sleepiness and weight gain.",
+   "Reliability": "Generally cooperative and able to provide a history, although tangential answers may require clarification and repeated questions.",
+   "Perception": "Reports hearing a critical voice when alone: \"It criticizes me.\" The experience has become harder to ignore recently.",
+   "Thought process": "Frequently tangential and difficult to follow, particularly when explaining work or household tasks; loses the thread and responds better to simple, repeated questions.",
+   "Thought content": "Expresses concern that neighbors are monitoring her: \"I think my neighbors are watching me.\" Reports no plan to harm herself, no history of suicide attempts, and no history of violence toward others."
+  }
+ },
+ "C07_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "28",
+    "Sex": "Male",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; formerly a warehouse worker"
+   },
+   "Chief complaint": "“My neighbors are talking about me through the walls.”",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Auditory hallucinations, persecutory delusions, social withdrawal, reduced motivation, and diminished emotional expression. He hears voices commenting on him and believes neighbors are monitoring him. Speech is occasionally tangential; he neglects bathing and meal preparation.",
+     "Length": "Psychotic symptoms began at age 23, with persistent functional decline and intermittent exacerbations; current worsening over 6 weeks.",
+     "Alleviating factor": "Antipsychotic treatment, regular sleep, and support from his mother have previously reduced distress.",
+     "Exacerbating factor": "Medication interruption, poor sleep, and social stress.",
+     "Triggering factor": "Stopped risperidone 2 months ago because of sedation; voices and suspiciousness subsequently intensified.",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Yes",
+    "Description": "Diagnosed with schizophrenia at 24 after a psychiatric hospitalization for hallucinations and persecutory beliefs. One further admission at 26 after stopping medication. No history of mania or sustained major depressive episodes. Denies suicide attempts and self-injury."
+   },
+   "Past medical history": {
+    "Presence": "Yes",
+    "History": "Obesity; no known neurological disorder or seizure history. No reported alcohol or illicit drug use."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 3 mg nightly, prescribed",
+    "Duration": "Approximately 2 years at current dose; stopped taking it 2 months ago.",
+    "Compliance": "Currently nonadherent.",
+    "Effect": "Previously reduced voices and suspiciousness, though social withdrawal persisted.",
+    "Side effect": "Daytime sedation and weight gain."
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle diagnosed with schizophrenia; mother has a history of depression.",
+    "Substance use": "Father had alcohol use disorder; no other known family substance use disorders."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Stable home with no reported abuse or neglect.",
+     "Members of family": "Raised by both parents with one younger sister; currently lives with his mother.",
+     "Social environment": "Quiet child with a few friends; became increasingly isolated in late adolescence."
+    },
+    "School history": "Completed high school with average grades; left community college during his first year as concentration and attendance declined.",
+    "Work history": "Worked intermittently in retail and at a warehouse; left his last job at 25 because of suspiciousness, difficulty concentrating, and absences."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 28, single, and living with my mother. I grew up with both my parents and my younger sister. Home was stable, and nobody abused or neglected me. My father had a problem with alcohol, but I remember him being around while I was growing up. My mother has dealt with depression, and her brother has schizophrenia. I was a quiet kid with a few friends. By my late teens, I was spending more time alone and stopped keeping up with people as much.\n\nI got average grades and finished high school. I started community college, but during the first year I had trouble concentrating and began missing classes, so I left. I worked on and off in retail and later at a warehouse. When I was doing well, I could get through my shifts, although I mostly kept to myself. Sometimes I had trouble following instructions, and I worried my coworkers were criticizing me. My supervisor talked to me about missing work. By 25, I was so distracted and suspicious that I kept calling out, and I left the warehouse job. I haven’t worked since.\n\nWhen I was about 23, I started hearing voices commenting on what I was doing. At first I thought people nearby were talking, but it kept happening when I couldn’t see anyone. I also began to feel like people were watching me. When I was 24, things got bad enough that I went into the hospital, and the doctors told me I had schizophrenia. I went back to the hospital at 26 after I stopped taking my medicine and the voices and fears got worse. I’ve never had a period where I felt unusually energized or needed hardly any sleep for days, or a long stretch of feeling deeply depressed.\n\nFor about two years I was prescribed risperidone, 3 milligrams at night. It made the voices quieter and helped me feel less suspicious, though I still didn’t spend much time with people. My mother’s support and keeping a regular sleep schedule helped too. The medicine made me sleepy during the day, and I gained weight. I stopped taking it about two months ago because I was tired of feeling sedated. Over the past six weeks, the voices have gotten louder, and I’ve been sleeping badly. After some tension with people nearby, I started feeling that my neighbors were monitoring me. I hear them talking about me through the walls, commenting on what I do.\n\nLately I stay in my room a lot. My mother asks me to shower or make something to eat, but sometimes I can’t get myself started, so I skip it or just eat whatever is easy. She says my face looks blank and that I jump from one subject to another when I talk. I know she worries, though sometimes I get frustrated when she checks on me. I’m overweight, but I don’t know of any neurological problems, and I’ve never had a seizure. I don’t drink or use illicit drugs. I haven’t tried to kill myself or hurt myself, and I don’t have a plan to do that. I don’t want to hurt anyone else either; mostly I just want the voices to stop and to feel comfortable at home.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "28-year-old man with obesity and reduced grooming, consistent with reported difficulty bathing. Withdrawn and somewhat guarded, but engages with questioning; may pause and appear distracted by voices.",
+   "Mood": "Distressed and uneasy: \"I just want the voices to stop and to feel comfortable at home.\"",
+   "Affect": "Constricted, with diminished facial expression despite discussing distressing experiences.",
+   "Spontaneity": "Reduced; tends to answer questions briefly rather than volunteer information, although he can elaborate when prompted.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and relatively monotonous.",
+   "Social judgement": "Impaired by suspiciousness and withdrawal; avoids social contact and has difficulty maintaining work and daily self-care.",
+   "Insight": "Partial: recognizes his diagnosis and that risperidone previously quieted the voices, but remains convinced neighbors are monitoring him. \"I stopped taking it because it made me sleepy.\"",
+   "Reliability": "Able to provide a coherent personal and treatment history, although interpretations of neighbors' actions are influenced by persecutory beliefs.",
+   "Perception": "Reports auditory experiences of voices commenting on his actions: \"I hear them talking about me through the walls.\"",
+   "Thought process": "Generally understandable but occasionally tangential, shifting away from the question before returning with prompting.",
+   "Thought content": "Preoccupied with the belief that neighbors are monitoring and talking about him. Denies wanting to hurt anyone and reports no suicidal plan, suicide attempts, or self-injury."
+  }
+ },
+ "C07_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "28세",
+    "Sex": "남성",
+    "Marital status": "Single",
+    "Occupation": "구직 중"
+   },
+   "Chief complaint": "“사람들이 저를 감시하는 것 같고 가끔 저에 대해 말하는 소리가 들려요.”",
+   "Present illness": {
+    "Symptom": {
+     "Name": "약 10개월 전부터 의욕과 대인관계가 감소하고 구직 활동을 지속하기 어려워졌다. 최근 4개월간 이웃이 자신을 감시한다는 믿음과 혼자 있을 때 자신을 비난하는 목소리가 나타났다. 말수가 줄고 감정 표현이 제한되어 있으며, 간혹 질문에 답할 때 주제가 벗어난다. 부모의 권유로 내원했다. 일상 사건에 대한 기억과 지남력은 유지된다. 뚜렷한 조증이나 지속적인 주요 우울 삽화는 없으며, 증상은 물질 사용과 관련되지 않는다.",
+     "Length": "기능 저하 약 10개월, 뚜렷한 환청과 피해망상 약 4개월",
+     "Alleviating factor": "조용하고 익숙한 집에서 부모와 함께 있을 때 불안이 다소 줄어든다.",
+     "Exacerbating factor": "낯선 사람과 접촉하거나 주변에서 수군거리는 소리를 들을 때 경계심이 심해진다.",
+     "Triggering factor": "구직 과정에서 반복적으로 불합격한 뒤 사회적 위축이 시작되었으나, 정신병적 증상의 단일 원인은 불분명하다.",
+     "Stressor": "work"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "없음",
+    "Description": "이전 정신건강의학과 진료나 입원, 자살 시도는 없다."
+   },
+   "Past medical history": {
+    "Presence": "특이 병력 없음",
+    "History": "알려진 신경계 질환, 두부 손상 또는 만성 신체 질환은 없다. 정신병 증상의 의학적 원인에 대한 평가는 아직 받지 않았다."
+   },
+   "Current medication": {
+    "Medication name": "없음",
+    "Duration": "해당 없음",
+    "Compliance": "해당 없음",
+    "Effect": "해당 없음",
+    "Side effect": "해당 없음"
+   },
+   "Family history": {
+    "Diagnosis": "알려진 정신병적 장애나 기분장애의 가족력은 없다.",
+    "Substance use": "알려진 가족의 물질사용장애는 없다."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "대체로 안정적인 가정에서 성장했으며 학대나 방임은 보고하지 않는다.",
+     "Members of family": "부모와 함께 살고 있으며 형제자매는 없다.",
+     "Social environment": "어릴 때부터 조용한 편이었지만 소수의 친구와 관계를 유지했다."
+    },
+    "School history": "발달 지연 없이 학교를 다녔고 대학을 졸업했다. 학업 성적은 대체로 보통 수준이었다.",
+    "Work history": "졸업 후 사무직으로 약 2년 근무했고 1년 전 퇴사했다. 이후 구직 중이나 최근 집중력과 의욕 저하로 지원이 줄었다. 음주는 가끔 소량이며 대마초를 포함한 불법 약물 사용은 부인한다."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 28, single, and living with my parents while I look for work. I’m an only child. Home was generally stable when I was growing up, and I wasn’t abused or neglected. I’ve always been fairly quiet, but I had a few close friends. As far as I know, nobody in my family has had a serious mental illness or a problem with alcohol or drugs.\n\nI did reasonably well at school, though I was usually somewhere in the middle of the class. I didn’t have any developmental problems that I know of. I wasn’t the most outgoing person, but I got along with classmates and kept in touch with a small group of friends through university. I graduated and later found an office job. I worked there for about two years, mostly handling documents and routine administrative tasks. My supervisor sometimes told me to speak up more, but I generally got along with coworkers and managed the work. I left about a year ago because I wanted to find a position with better prospects.\n\nAfter several job applications and rejections, I started spending more time at home. About ten months ago, it became harder to motivate myself, and I had trouble concentrating on applications. I gradually stopped replying to friends and going out as much. I still remember what I’ve done during the day and can keep track of dates, but even ordinary tasks seem to take more effort. Sometimes I feel discouraged about work, although I haven’t felt deeply depressed all the time, and I haven’t had periods when I felt unusually energized or needed very little sleep.\n\nAbout four months ago, I began feeling that some of the neighbors were watching me. When I hear people whispering outside or have to deal with strangers, I get tense and wonder if they’re talking about me. When I’m alone, I sometimes hear voices criticizing me, even when I can’t see anyone there. It’s unsettling, and I’ve become more reluctant to leave home. I feel somewhat calmer in the quiet of the house when my parents are around. They say I’ve been speaking less and don’t show much expression. Sometimes, when they ask me something, I find myself talking about something else without meaning to.\n\nMy parents encouraged me to come in because they were worried about how much I’d withdrawn. I haven’t seen a mental health professional or been hospitalized before, and I’m not taking any medication. I haven’t had a serious head injury, a known neurological condition, or a chronic illness, though I haven’t yet been checked for a medical cause of these experiences. I drink a small amount occasionally and haven’t used cannabis or other illegal drugs. I’ve had moments of feeling that things are difficult, but I don’t have a plan to harm myself, and I’ve never attempted suicide or hurt myself. I don’t want to hurt anyone else.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 28-year-old man who is quiet and guarded with an unfamiliar interviewer but engages in the interview. He becomes more watchful when discussing strangers or whispering.",
+   "Mood": "Reports feeling tense and unsettled, with occasional discouragement about work: \"It’s been difficult.\"",
+   "Affect": "Restricted emotional expression, with tension apparent when discussing perceived surveillance.",
+   "Spontaneity": "Reduced; offers limited spontaneous detail but responds to questions.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and subdued.",
+   "Social judgement": "Social engagement is reduced; perceived surveillance contributes to avoiding others and leaving home less often. He attended at his parents’ encouragement.",
+   "Insight": "Partial; recognizes that the voices and withdrawal are distressing but remains concerned that neighbors are watching him: \"I feel like they’re watching me.\"",
+   "Reliability": "Generally able to provide a coherent account of daily events and symptom chronology, though suspicious interpretations require corroboration.",
+   "Perception": "Reports intermittently hearing critical voices when alone, without a visible speaker; does not necessarily appear to be hearing them during the interview.",
+   "Thought process": "Generally understandable but occasionally drifts away from the question before returning to the topic.",
+   "Thought content": "Preoccupied with the belief that neighbors watch him and that people whisper about him: \"I wonder if they’re talking about me.\" Reports no suicide plan or wish to harm others."
+  }
+ },
+ "C08_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "51",
+    "Sex": "Female",
+    "Marital status": "Divorced",
+    "Occupation": "Unemployed; receives disability benefits"
+   },
+   "Chief complaint": "The neighbors are sending messages through my walls again.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Persecutory delusions, auditory hallucinations, social withdrawal, reduced motivation, and decline in self-care",
+     "Length": "Psychotic symptoms began in her mid-20s; worsening over the past 3 months",
+     "Alleviating factor": "Consistent antipsychotic treatment, a predictable routine, and support from her sister",
+     "Exacerbating factor": "Missed medication, poor sleep, and isolation",
+     "Triggering factor": "Stopped taking medication regularly after worrying it was being tampered with",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Diagnosed with schizophrenia at age 27 after hearing voices and developing beliefs that coworkers were monitoring her. Two psychiatric hospitalizations, most recently at age 44. Symptoms improved with antipsychotic treatment, though social withdrawal and limited motivation persisted. No known manic episodes, sustained major depressive episodes, suicide attempts, or substance use disorder."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Hypertension and obesity; receives intermittent primary care. No known seizure disorder or major neurological illness."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 3 mg nightly; amlodipine 5 mg daily",
+    "Duration": "Risperidone prescribed for 5 years; amlodipine for 3 years",
+    "Compliance": "Previously consistent with sister's reminders; has missed most risperidone doses over the past 3 months",
+    "Effect": "Risperidone reduced voices and suspiciousness when taken consistently; amlodipine has helped control blood pressure",
+    "Side effect": "Reports weight gain and mild daytime sedation with risperidone"
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle had a history of psychosis; mother was treated for depression.",
+    "Substance use": "Father had alcohol use disorder; no known substance use disorder in other close relatives."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Generally stable, though strained at times by father's drinking; no reported abuse.",
+     "Members of family": "Raised by both parents with one younger sister; remains in contact with her sister.",
+     "Social environment": "Quiet and somewhat shy, but had a few friends and participated in family activities."
+    },
+    "School history": "Completed high school with average grades; no known learning disability or developmental delay.",
+    "Work history": "Worked as a receptionist through her late 20s; repeated symptom exacerbations and difficulty maintaining attendance led to leaving employment. Lives alone in subsidized housing, with practical support from her sister."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 51 and live alone in a subsidized apartment. I grew up with my parents and my younger sister. Our home was mostly steady, although things could get tense when my father drank. I don’t remember being abused. My mother was treated for depression, and I was told that one of her brothers had trouble with psychosis. I was a quiet, shy child, but I had a few friends and joined in family outings. At school I got mostly average grades. I finished high school without any particular learning problems, though I was never comfortable being the center of attention.\n\nAfter school, I worked as a receptionist. I liked having a regular routine and was generally able to handle the phones and appointments. I got along with my supervisors, even if I kept to myself around coworkers. In my mid-20s, I began hearing voices when no one seemed to be speaking. I also became convinced that people at work were watching me and passing information about me to each other. I started calling in sick because I was frightened and exhausted, and my attendance got worse whenever the symptoms returned. I was diagnosed with schizophrenia at 27 and left receptionist work in my late 20s. I haven’t been able to keep working and now receive disability benefits.\n\nI was married for a while, but we divorced after years of strain. It was hard for my husband to understand why I avoided people or became suspicious, and I often felt that he wasn’t listening to me. I’ve been hospitalized twice because of my symptoms, most recently when I was 44. Treatment helped quiet the voices and made me less suspicious, although even when I felt better, I still tended to stay home and had trouble finding the motivation to do things. My sister has stayed in touch and helps with shopping, appointments, and reminders about medicine.\n\nI’ve been prescribed risperidone, 3 mg at night, for five years. It helped when I took it regularly, though I gained weight and sometimes felt sleepy during the day. About three months ago, after a disagreement with a neighbor, I began worrying that someone had tampered with my pills. I’ve missed most of my risperidone since then. The neighbors are sending messages through my walls again, and I hear voices commenting on what I’m doing. I sleep poorly, keep the curtains closed, and sometimes go days without showering or cleaning. Being alone seems to make it worse, even though I’m uneasy about letting people in. I do better with a predictable routine and when my sister checks on me.\n\nI also have high blood pressure and have taken amlodipine, 5 mg a day, for three years; it has helped, though I don’t always keep up with primary care visits. I know my weight is a concern too. I’ve had frightening and discouraging days, but I haven’t tried to kill or hurt myself, and I don’t have a plan to do so. I don’t want to hurt anyone else. I’ve never had a period of being unusually energized or needing very little sleep while feeling on top of the world, and I haven’t had a long spell of depression or a problem with alcohol or drugs. Right now I mostly want to feel safe in my apartment and get some sleep.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 51-year-old woman with reduced attention to grooming. She is guarded but engages with the interviewer, appearing wary when discussing her neighbors and medication.",
+   "Mood": "Frightened and discouraged; says, \"I mostly want to feel safe in my apartment and get some sleep.\"",
+   "Affect": "Constricted, with visible anxiety when discussing perceived threats.",
+   "Spontaneity": "Offers brief responses initially and elaborates with gentle prompting, particularly about her concerns at home.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and subdued, becoming more tense when discussing her neighbors.",
+   "Social judgement": "Impaired by suspiciousness and withdrawal; missed medication and difficulty maintaining self-care have contributed to worsening symptoms, though she accepts practical help from her sister.",
+   "Insight": "Partial; recognizes that risperidone previously reduced voices and suspiciousness but believes her pills may have been tampered with.",
+   "Reliability": "Generally able to recount her history and treatment, though reports concerning perceived threats are influenced by persecutory beliefs.",
+   "Perception": "Reports hearing voices commenting on her actions when no one is speaking; may briefly pause as if attending to a sound.",
+   "Thought process": "Generally coherent and goal-directed, though preoccupied with concerns about safety and her neighbors.",
+   "Thought content": "Persecutory beliefs that neighbors send messages through her walls and that her medication may have been tampered with. Denies a plan to harm herself and says, \"I don't want to hurt anyone else.\""
+  }
+ },
+ "C08_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "51세",
+    "Sex": "여성",
+    "Marital status": "Single",
+    "Occupation": "세탁 업무 시간제 근로자"
+   },
+   "Chief complaint": "최근 말수가 줄고 여가 활동을 거의 하지 않아요.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "조현병 치료 중 나타난 의욕 및 자발적 대화 감소. 최근 뚜렷한 환청이나 피해망상은 부인함.",
+     "Length": "최근 약 3개월 동안 점진적으로 두드러짐",
+     "Alleviating factor": "가족의 부드러운 권유와 일정한 일과",
+     "Exacerbating factor": "피로와 대인 접촉이 많은 상황",
+     "Triggering factor": "명확한 유발 사건은 확인되지 않음",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "있음",
+    "Description": "20대 후반 환청과 피해망상으로 조현병 진단을 받고 입원 치료를 받았다. 이후 외래 치료를 지속하며 증상이 호전되었으나 사회적 위축이 일부 남았다. 최근 지속적인 우울감은 부인하며, 수면과 식사는 대체로 일정하다."
+   },
+   "Past medical history": {
+    "Presence": "특이 병력 없음",
+    "History": "알려진 만성 신체질환이나 수술력은 없으며 정기적인 신체검진을 받고 있다."
+   },
+   "Current medication": {
+    "Medication name": "리스페리돈 3 mg, 취침 전 경구 복용",
+    "Duration": "현재 용량으로 약 2년",
+    "Compliance": "대체로 규칙적으로 복용하며 가족이 가끔 확인함",
+    "Effect": "환청과 피해망상이 감소하고 시간제 근무를 유지할 수 있게 됨",
+    "Side effect": "가벼운 졸림을 호소하며, 최근 활동 감소와 약물의 관련성은 평가가 필요함"
+   },
+   "Family history": {
+    "Diagnosis": "가족 중 알려진 정신질환 진단 없음",
+    "Substance use": "가족 중 알려진 알코올 또는 약물 사용장애 없음"
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "경제적으로 넉넉하지 않았으나 대체로 안정적인 가정에서 성장함",
+     "Members of family": "부모와 남동생 한 명과 함께 자람. 현재는 어머니와 남동생 가족과 거주함",
+     "Social environment": "어릴 때부터 조용한 편이었으나 소수의 친구와 관계를 유지함"
+    },
+    "School history": "고등학교를 졸업했으며 학업 성적은 보통이었다. 청소년기에는 수줍음이 있었으나 학교생활에 큰 어려움은 없었다.",
+    "Work history": "과거 판매 및 단순 서비스 업무를 했으며, 발병 후 근무가 중단된 시기가 있었다. 현재는 가족과 생활하면서 세탁 업무를 주 3일 시간제로 수행한다."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 51, single, and I live with my mother and my younger brother’s family. Growing up, I lived with my parents and brother. We didn’t have much money, but home was generally steady. I was a quiet child and usually had just a few friends. As far as I know, no one in my family has been diagnosed with a mental illness or had a problem with alcohol or drugs.\n\nI was shy at school, especially when I had to speak in front of the class, but I got along with a small group of friends. My grades were average, and I graduated from high school without any major problems. Afterward, I worked in shops and did other service jobs. I could manage the work, though I sometimes found it tiring to deal with customers and talk to coworkers all day.\n\nIn my late twenties, I began hearing voices and became afraid that people were talking about me and trying to harm me. It became hard to concentrate at work or trust the people around me. I was admitted to hospital and was told I had schizophrenia. I stopped working for a time. Afterward, I kept going to outpatient appointments, and the voices and fears gradually became much less troubling. I still tended to keep to myself, but over time I was able to work again.\n\nFor the past two years, I’ve taken risperidone, 3 mg, by mouth at bedtime. I usually remember it myself, and my family checks on me occasionally. The medicine has helped me stay well enough to work three days a week doing laundry. My supervisor generally explains what needs doing, and I can get through my tasks, although I don’t talk much with the other workers. I sometimes feel a little sleepy, and I’m not sure whether the medicine has anything to do with my recent lack of energy.\n\nOver the last three months, I’ve gradually had less desire to do things. I used to watch programs or go for short walks in my free time, but lately I mostly sit at home. My family has noticed that I speak less and rarely start conversations. I can’t point to anything in particular that set this off. Being around a lot of people and trying to make conversation can wear me out, especially when I’m tired. It helps when my family gently suggests something to do and when I keep to a regular routine. I haven’t been hearing clear voices lately or feeling that people are trying to harm me. I don’t feel sad all the time, and I’m sleeping and eating about as usual.\n\nI haven’t had a plan to end my life or ever tried to do so. I don’t want to hurt myself or anyone else. I have no known chronic physical illness or history of surgery, and I go for regular physical checkups.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 51-year-old woman who is quiet and socially withdrawn but cooperative with the interview. She participates more readily with gentle prompting and maintains part-time laundry work.",
+   "Mood": "Reports reduced motivation and energy but denies persistent sadness: \"I don't feel sad all the time.\"",
+   "Affect": "Constricted, with limited facial and emotional expressiveness.",
+   "Spontaneity": "Rarely initiates conversation and gives more information when gently prompted.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet, even and subdued.",
+   "Social judgement": "Generally adequate in familiar, structured settings; maintains work and family relationships but finds extensive interpersonal contact tiring.",
+   "Insight": "Recognizes her schizophrenia and the benefit of treatment, as well as her recent reduction in activity; uncertain whether medication contributes: \"I'm not sure if it's the medicine.\"",
+   "Reliability": "Appears reasonably reliable; her account is coherent and consistent, though she may need prompting to elaborate.",
+   "Perception": "Denies recent clear auditory hallucinations: \"I haven't been hearing voices lately.\"",
+   "Thought process": "Coherent, relevant and goal-directed, though responses are brief and minimally elaborated.",
+   "Thought content": "Focused on reduced activity and conversation. Denies current persecutory beliefs and thoughts of harming herself or others; no suicidal plan or past attempt reported."
+  }
+ },
+ "C09_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "36",
+    "Sex": "Male",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; previously worked in a warehouse"
+   },
+   "Chief complaint": "“The neighbors are talking about me through the walls.”",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Auditory hallucinations, persecutory delusions, social withdrawal, reduced motivation, and neglect of hygiene. Speech is occasionally tangential. He denies current suicidal or homicidal thoughts and denies that voices command him to harm anyone.",
+     "Length": "Psychotic symptoms began at age 24, with intermittent exacerbations and persistent functional impairment. Current worsening has developed over approximately 6 weeks.",
+     "Alleviating factor": "Consistent antipsychotic treatment, a predictable routine, and support from his sister.",
+     "Exacerbating factor": "Missed medication, poor sleep, and social isolation.",
+     "Triggering factor": "Stopped taking medication regularly after becoming concerned that it was making him gain weight.",
+     "Stressor": "home"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Yes",
+    "Description": "Diagnosed with schizophrenia at age 25 after a psychiatric hospitalization for voices and persecutory beliefs. A second admission occurred at age 31 after stopping medication. No known suicide attempts. Psychotic symptoms have also occurred outside mood episodes."
+   },
+   "Past medical history": {
+    "Presence": "Yes",
+    "History": "Obesity and hypertension; no known seizure disorder or significant head injury."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 3 mg nightly",
+    "Duration": "Prescribed for the past 2 years",
+    "Compliance": "Irregular over the past 2 months; reports missing several doses each week.",
+    "Effect": "Previously reduced voices and suspiciousness when taken consistently.",
+    "Side effect": "Weight gain and daytime sedation."
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle reportedly had schizophrenia; mother has a history of depression.",
+    "Substance use": "Father had alcohol use disorder."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Raised in a stable but financially strained household; no reported abuse.",
+     "Members of family": "Grew up with both parents and a younger sister; currently lives alone and sees his sister weekly.",
+     "Social environment": "Quiet child with a few friends; became more socially withdrawn in late adolescence."
+    },
+    "School history": "Completed high school with average grades; started community college but withdrew at age 21.",
+    "Work history": "Held several warehouse jobs; stopped working at age 27 as voices, suspiciousness, and difficulty concentrating interfered with attendance."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 36, single, and I live alone. I grew up with my parents and my younger sister. Money was often tight, but we had a stable home, and I don’t remember being abused. My father had a drinking problem, and my mother has had depression. I’ve also been told that one of my mother’s brothers had schizophrenia. I was a quiet kid with a few friends. By my late teens, I was spending more time by myself.\n\nI got average grades and finished high school. I wasn’t much of a talker in class, but I got along with people well enough. I started community college, though I never felt very sure about what I wanted to do, and I left at 21. After that I had several warehouse jobs. I liked having clear tasks, and at first I could get along with supervisors and coworkers, even if I mostly kept to myself.\n\nWhen I was about 24, I started hearing voices and feeling as though people were talking about me. I’d notice coworkers whispering and become convinced it was about me. I had trouble concentrating and started missing work. The voices happened even when I wasn’t feeling especially sad or high. At 25, things got bad enough that I was admitted to a psychiatric hospital, where I was told I had schizophrenia. Treatment helped, but I still struggled, and by 27 I’d stopped working. At 31, I stopped my medication and ended up in the hospital again.\n\nFor the past two years I’ve been prescribed risperidone, 3 milligrams at night. When I take it regularly, the voices and suspicious feelings are quieter. It also makes me sleepy during the day, though, and I’ve worried about gaining weight. I already have obesity and high blood pressure. About two months ago I started missing several doses a week because of the weight gain. I haven’t had a seizure or a significant head injury.\n\nOver the past six weeks, things at home have gotten harder. I hear the neighbors talking about me through the walls. Sometimes I stay awake listening, trying to make out what they’re saying, and then I’m exhausted the next day. I’ve been staying inside, showering less, and letting things pile up because it’s hard to get started. Being alone and not sleeping seem to make everything louder. My sister visits about once a week, and it helps when she checks in and I keep a regular routine. I don’t have thoughts of killing myself or anyone else, and I’ve never tried to kill myself. The voices don’t tell me to hurt anyone.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "36-year-old man with obesity, somewhat unkempt appearance and reduced hygiene. Quiet and guarded but cooperative; occasionally appears distracted as if listening.",
+   "Mood": "Describes feeling tired and worried: \"I stay awake listening, and then I’m exhausted.\"",
+   "Affect": "Constricted, with subdued emotional expression; mildly anxious when discussing his neighbors.",
+   "Spontaneity": "Limited spontaneous elaboration; responds to questions and offers more detail with gentle prompting.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet, subdued, and generally even.",
+   "Social judgement": "Impaired by suspiciousness and withdrawal; spends much of his time inside, though he maintains contact with his sister.",
+   "Insight": "Partial: recognizes that consistent risperidone previously reduced voices and suspiciousness, but remains concerned about weight gain and describes the voices as neighbors talking through the walls. \"The medicine made the voices quieter, but I worried about gaining weight.\"",
+   "Reliability": "Generally consistent when recounting his history and medication use, though interpretations of events are affected by persecutory beliefs and auditory hallucinations.",
+   "Perception": "Reports hearing voices he attributes to neighbors talking about him through the walls; denies that they command him to harm anyone.",
+   "Thought process": "Generally understandable and goal-directed, with occasional tangential responses that can be redirected.",
+   "Thought content": "Preoccupied with a persecutory belief that neighbors discuss him through the walls: \"The neighbors are talking about me.\" Denies current suicidal or homicidal thoughts."
+  }
+ },
+ "C09_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "36",
+    "Sex": "Male",
+    "Marital status": "Single",
+    "Occupation": "Restaurant worker, currently on leave"
+   },
+   "Chief complaint": "I don't do much during the day, and I don't have much to say.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Reduced initiation of speech and activity, social withdrawal, and diminished motivation. Previously prominent auditory hallucinations and persecutory beliefs are now less frequent; he occasionally hears indistinct voices but does not report commands.",
+     "Length": "Psychotic symptoms began approximately 8 years ago; reduced speech and activity have persisted for about 2 years and worsened over the past 6 months.",
+     "Alleviating factor": "Regular treatment, a predictable routine, and gentle family support.",
+     "Exacerbating factor": "Stress, poor sleep, and crowded or noisy settings.",
+     "Triggering factor": "Increased workplace stress and disrupted sleep preceded the initial psychotic episode.",
+     "Stressor": "work"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Diagnosed with schizophrenia after a first episode at age 28 involving voices, persecutory beliefs, and marked functional decline. One psychiatric hospitalization occurred at that time. He attends regular outpatient appointments and has had no reported suicide attempts."
+   },
+   "Past medical history": {
+    "Presence": "No major condition reported",
+    "History": "No known chronic medical illness or seizure history. Weight has increased since starting antipsychotic treatment; metabolic monitoring is ongoing."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 4 mg nightly",
+    "Duration": "Approximately 3 years at the current dose",
+    "Compliance": "Generally takes it daily, with occasional reminders from family.",
+    "Effect": "Marked reduction in voices and persecutory beliefs; low motivation and reduced spontaneous speech persist.",
+    "Side effect": "Mild weight gain and occasional morning drowsiness; no reported stiffness or tremor."
+   },
+   "Family history": {
+    "Diagnosis": "No known family history of psychotic disorders; mother has a history of depression.",
+    "Substance use": "Father drinks alcohol occasionally; no known family history of substance use disorder."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Stable home without reported abuse or neglect.",
+     "Members of family": "Raised by both parents with one younger sister; currently lives with his parents.",
+     "Social environment": "Quiet child with a few close friends; no reported developmental delay."
+    },
+    "School history": "Completed high school with average grades. He was generally reserved but maintained a small group of friends.",
+    "Work history": "Worked in restaurant service for several years. Increasing difficulty sustaining concentration and interacting with customers contributed to his current leave of absence."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 36 and live with my parents. I grew up with them and my younger sister in a steady home. There wasn’t any abuse or neglect. I was a quiet kid, but I had a few close friends, and I didn’t have any problems with my development that I know of. My mother has had depression. I don’t know of anyone in the family who has had problems like hearing voices. My father has a drink occasionally, but I don’t know of anyone in the family with a drinking or drug problem.\n\nI finished high school with average grades. I wasn’t the kind of person who spoke up much in class, but I got along with a small group of friends. After school, I worked at a few restaurants, doing things like serving customers and helping with orders. For a long time, I could keep up with the work. I got along reasonably well with my coworkers, and my supervisors generally found me dependable, though I was never very talkative. I’m single.\n\nWhen I was about 28, work got more stressful, and I started sleeping badly. I began hearing voices and felt that people were talking about me or trying to cause me harm. It became hard to concentrate, and I started struggling at work and pulling away from people. My family noticed how much I had changed. I was hospitalized once, and that was when I was told I had schizophrenia. Since then, I’ve been going to regular appointments.\n\nThe voices and fears have eased a lot with treatment. I still sometimes hear indistinct voices, especially when I’m stressed or haven’t slept well, but they don’t tell me to do things. Crowded, noisy places can make me uncomfortable too. I take risperidone, 4 mg at night, and I’ve been on that dose for about three years. I usually remember it myself, though my family sometimes reminds me. I’ve gained some weight and occasionally feel drowsy in the morning. I haven’t noticed stiffness or shaking. My doctors keep an eye on my weight and health; I don’t have any major medical conditions or a history of seizures that I know of.\n\nFor about two years, I’ve had less motivation and haven’t been saying much unless someone talks to me first. It’s gotten worse over the past six months. I was having more trouble concentrating and talking with customers, and I’m on leave from the restaurant now. Most days I stay at home, sit around, and don’t do much. My parents try to encourage me gently, and having a regular routine helps. I’ve drifted away from some friends because I don’t reach out much, even though I don’t dislike them. Sometimes I feel discouraged about how little I do, but I haven’t made plans to hurt myself or attempted suicide, and I don’t want to hurt anyone else.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "36-year-old man who is quiet and cooperative, with limited social engagement and little self-initiated activity during the interview.",
+   "Mood": "Describes feeling occasionally discouraged: \"I don't do much during the day.\"",
+   "Affect": "Constricted, with limited emotional expressiveness.",
+   "Spontaneity": "Rarely initiates conversation or elaborates without gentle prompting.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet, with little variation in tone.",
+   "Social judgement": "Generally appropriate; participates in outpatient care and accepts family support, though reduced motivation and concentration have affected work and social contact.",
+   "Insight": "Recognizes his diagnosis and the benefit of treatment: \"The voices and fears have eased a lot.\" Acknowledges persistent low motivation and reduced speech.",
+   "Reliability": "Provides a coherent account when prompted; responses are brief but consistent.",
+   "Perception": "Reports occasional indistinct voices, particularly with stress or poor sleep; says they do not give commands. No clear response to internal stimuli during the interview.",
+   "Thought process": "Generally linear and coherent, though answers are brief and require prompting.",
+   "Thought content": "Previously feared that people were talking about or trying to harm him; these fears have diminished with treatment. Expresses discouragement about inactivity, without reported suicidal plan or intent to harm others."
+  }
+ },
+ "C10_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "24",
+    "Sex": "Female",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; formerly a retail associate"
+   },
+   "Chief complaint": "The neighbors are sending messages through the walls, and I can't concentrate.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Schizophrenia: auditory hallucinations, persecutory delusions, disorganized speech, social withdrawal, and diminished motivation",
+     "Length": "Gradual functional decline over 18 months; persistent psychotic symptoms for 10 months, worse over the past 6 weeks",
+     "Alleviating factor": "Symptoms previously decreased with consistent risperidone use, a quiet environment, and support from her mother.",
+     "Exacerbating factor": "Missed medication, poor sleep, and crowded or noisy settings intensify suspiciousness and voices.",
+     "Triggering factor": "No clear initial trigger; recent worsening followed stopping medication because of sedation.",
+     "Stressor": "work"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "First evaluated 10 months ago after reporting voices commenting on her actions and beliefs that coworkers were monitoring her. Brief psychiatric hospitalization followed; schizophrenia was diagnosed after longitudinal assessment. No history of manic episodes or sustained major depressive episodes. Denies suicide attempts or self-injury. No current or past substance use reported."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Mild asthma treated intermittently with an albuterol inhaler. No known neurological illness or head injury. Medical evaluation during her first psychotic episode did not identify a contributing condition."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 3 mg nightly, prescribed; albuterol inhaler as needed",
+    "Duration": "Risperidone prescribed for 8 months",
+    "Compliance": "Stopped risperidone approximately 6 weeks ago because of sedation; has not discussed this with her prescriber.",
+    "Effect": "When taken consistently, voices and suspiciousness decreased, though social withdrawal persisted.",
+    "Side effect": "Daytime sedation and mild weight gain; no reported movement symptoms."
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle diagnosed with schizophrenia; mother has a history of anxiety.",
+    "Substance use": "Father has alcohol use disorder; no other known family substance use disorders."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Raised in a stable household with intermittent tension related to her father's drinking; no reported abuse.",
+     "Members of family": "Lives with her mother and younger brother; maintains occasional contact with her father.",
+     "Social environment": "Had a few close friends and was generally reserved. Increasingly isolated in early adulthood as symptoms developed."
+    },
+    "School history": "Completed high school with average grades and began community college, but withdrew at age 23 as concentration and attendance deteriorated.",
+    "Work history": "Worked in retail for two years; left eight months ago after increasing difficulty concentrating and growing suspicion of coworkers."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 24 and live with my mom and younger brother. Growing up, things were mostly stable, although my dad’s drinking sometimes caused arguments and made the house tense. No one abused me. I still talk to Dad occasionally. My mom has struggled with anxiety, and her brother has schizophrenia. I’ve always been fairly quiet, but I had a few close friends when I was younger.\n\nI got average grades in high school and finished on time. I started community college afterward, hoping to figure out what kind of work I wanted to do. Around a year and a half ago, I began having more trouble concentrating. I missed classes, fell behind, and withdrew when I was 23. I also stopped answering friends’ messages as much. Even simple things like getting dressed or starting chores began to feel like too much.\n\nI worked in retail for about two years. At first, I got along reasonably well with my coworkers and supervisor, even though busy shifts could be tiring. Later, I started losing track of what customers asked for and worrying that coworkers were watching me or reporting on me. My supervisor asked if something was wrong because I seemed distracted. About ten months ago, I began hearing voices commenting on what I was doing. I told my mom, and she helped me get evaluated. I spent a short time in the hospital, and after the doctors followed me over time, they told me I had schizophrenia. I left my job about eight months ago and haven’t worked since.\n\nI was prescribed risperidone 3 mg at night about eight months ago. When I took it regularly, the voices became quieter and I felt less suspicious, especially when I was somewhere quiet and my mom was nearby. I still kept to myself, though. The medicine made me sleepy during the day, and I gained a little weight, so I stopped taking it about six weeks ago without telling my prescriber. I haven’t noticed any unusual movements. Since stopping, the voices and worries have gotten worse. I think the neighbors are sending messages through the walls, and I can’t concentrate. If I don’t sleep or I’m somewhere noisy and crowded, it’s harder to make sense of things. Sometimes I start explaining what’s happening and lose my train of thought.\n\nI’ve had frightening days, but I don’t have a plan to hurt myself, and I’ve never tried to kill myself or deliberately injured myself. I don’t want to hurt anyone else. I haven’t had periods of feeling unusually energetic or needing very little sleep while feeling on top of the world, or long stretches of deep depression. I don’t use alcohol or drugs. I have mild asthma and use an albuterol inhaler when I need it; I haven’t had a head injury or a known neurological illness. The doctors checked for medical causes when I first got sick and didn’t find one. My mom still tries to help, though I sometimes pull away because I’m unsure whom I can trust.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 24-year-old woman who appears withdrawn and guarded, with limited eye contact. She is generally cooperative but may pause and appear distracted during the interview.",
+   "Mood": "Reports feeling frightened and unable to concentrate: \"I've had frightening days.\"",
+   "Affect": "Constricted and apprehensive, consistent with her reported concerns.",
+   "Spontaneity": "Reduced; tends to wait for questions and offers limited detail unless prompted.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and subdued, occasionally hesitant.",
+   "Social judgement": "Impaired by suspiciousness and withdrawal; she pulls away from others when uncertain whom to trust.",
+   "Insight": "Partial: recognizes that risperidone reduced the voices but stopped it because of sedation and has not discussed this with her prescriber. She remains convinced that neighbors are sending messages through the walls.",
+   "Reliability": "Generally able to describe her history, though distraction and fixed suspicious beliefs may affect the accuracy of her account.",
+   "Perception": "Reports auditory hallucinations of voices commenting on her actions, worse since stopping medication. May pause as if listening.",
+   "Thought process": "Intermittently disorganized and tangential, with loss of train of thought; can return to the topic with prompting.",
+   "Thought content": "Persecutory beliefs that neighbors send messages through the walls and that coworkers monitored her. Says, \"I think the neighbors are sending messages through the walls.\" Denies a plan to hurt herself and says she does not want to hurt anyone else."
+  }
+ },
+ "C10_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "24",
+    "Sex": "Female",
+    "Marital status": "Single",
+    "Occupation": "University student"
+   },
+   "Chief complaint": "Attending follow-up after returning to university; concerned about managing academic stress.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Schizophrenia, currently stable on treatment; past auditory hallucinations, persecutory beliefs, and social withdrawal",
+     "Length": "Symptoms began approximately 2 years ago; markedly improved over the past year.",
+     "Alleviating factor": "Regular medication, consistent sleep, family support, and outpatient follow-up.",
+     "Exacerbating factor": "Sleep loss and heavy academic demands previously increased anxiety and suspiciousness.",
+     "Triggering factor": "Initial deterioration occurred during a stressful semester with prolonged sleep disruption; no definite precipitant identified.",
+     "Stressor": "school"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "At age 22, she developed voices commenting on her actions, beliefs that classmates were monitoring her, reduced speech, and declining academic function. Disturbance persisted for over 6 months and led to a leave of absence and a brief psychiatric admission. She improved with antipsychotic treatment. She now understands the past voices as symptoms, denies current hallucinations or fixed persecutory beliefs, and continues regular outpatient care."
+   },
+   "Past medical history": {
+    "Presence": "No significant history",
+    "History": "No known chronic medical illness, seizures, or major head injury."
+   },
+   "Current medication": {
+    "Medication name": "Aripiprazole 10 mg orally once daily",
+    "Duration": "Approximately 18 months",
+    "Compliance": "Reports taking it regularly, with occasional family reminders.",
+    "Effect": "Sustained reduction in psychotic symptoms and improved daily functioning.",
+    "Side effect": "Mild initial restlessness, now resolved; no current troublesome adverse effects reported."
+   },
+   "Family history": {
+    "Diagnosis": "No known family history of psychotic disorders; mother has a history of anxiety.",
+    "Substance use": "No known family history of substance use disorder."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Generally stable and supportive, with no reported abuse or major developmental concerns.",
+     "Members of family": "Lives with her parents and younger brother.",
+     "Social environment": "Had a small group of friends and was somewhat reserved but maintained age-appropriate relationships."
+    },
+    "School history": "Previously performed well; academic functioning declined during the psychotic episode. After treatment and a leave of absence, she returned to university with a manageable course load and maintains regular study and sleep routines.",
+    "Work history": "Brief part-time retail work before her illness; currently focuses on university. Denies illicit drug use and reports infrequent alcohol use."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 24 and a university student. I live with my parents and younger brother, and I’m single. Growing up, home was generally calm and supportive. My mother has dealt with anxiety, but I don’t know of anyone in my family who has had experiences like mine or a substance use disorder. I was a quiet child, though I had a few close friends and got along with other kids. I don’t remember any major problems growing up or being hurt at home.\n\nI usually did well at school. I liked having a routine and could be hard on myself when I didn’t meet my own expectations. I wasn’t the most outspoken person in class, but I had friends I could study and spend time with. Before I became ill, I worked part-time in a shop for a while. I was reliable and got along reasonably well with my supervisor and coworkers, although I was sometimes nervous dealing with difficult customers. I eventually left to focus on university, and I haven’t worked since.\n\nWhen I was 22, I was struggling through a demanding semester and sleeping very little. I became increasingly anxious and started feeling that classmates were watching or monitoring me. I also began hearing voices commenting on what I was doing. At the time, they felt real, and I was frightened and embarrassed. I stopped talking as much, avoided friends, and found it hard to concentrate on assignments. My grades fell, and my family noticed that I was spending more time alone. Things went on for more than six months. I can’t say exactly why it happened, although the stress and lack of sleep seemed to make it worse.\n\nEventually, I took a leave from university and spent a short time in a psychiatric hospital. Treatment helped, and over the past year I’ve improved a lot. I now understand the voices I heard as symptoms of my illness. I’m not hearing them now, and I no longer believe my classmates are monitoring me. I’ve been taking aripiprazole, 10 mg once a day, for about a year and a half. I felt a little restless when I first started it, but that went away. I usually remember it myself, though my family occasionally reminds me.\n\nI’ve returned to university with a lighter course load and try to keep regular study and sleep routines. I’m still rebuilding my confidence with friends and classes, and I worry about what might happen if school becomes overwhelming again. That’s something I’m discussing at my regular follow-up appointments. My family’s support helps. I drink alcohol only occasionally and haven’t used illicit drugs. I haven’t had any major physical health problems, seizures, or serious head injuries. Even when I was frightened and withdrawn, I never made a plan to end my life or attempted it, and I haven’t hurt myself or wanted to hurt anyone else.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 24-year-old woman who presents as reserved but cooperative and engaged in the follow-up interview; no apparent psychomotor agitation.",
+   "Mood": "Mildly anxious about academic demands: \"I worry about what might happen if school becomes overwhelming again.\"",
+   "Affect": "Calm, mildly anxious and appropriate to the topics discussed.",
+   "Spontaneity": "Somewhat reserved initially, but answers questions openly and contributes relevant details.",
+   "Verbal productivity": "Normal",
+   "Tone of voice": "Quiet, clear and conversational.",
+   "Social judgement": "Appears intact; maintains a manageable course load, regular sleep and follow-up, and accepts family support.",
+   "Insight": "Good; recognizes past voices as symptoms and identifies sleep loss and stress as warning factors: \"I understand the voices as symptoms of my illness.\"",
+   "Reliability": "Appears reliable; provides a coherent account of symptoms, treatment and functioning.",
+   "Perception": "Denies current hallucinations; describes past voices commenting on her actions as experiences associated with her illness.",
+   "Thought process": "Logical, coherent and goal-directed.",
+   "Thought content": "Focused on managing academic stress and maintaining recovery. Denies current fixed beliefs that classmates are monitoring her: \"I no longer believe my classmates are monitoring me.\" No reported current suicidal or homicidal intent; no history of suicide attempts or self-harm."
+  }
+ },
+ "C11_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "47",
+    "Sex": "Male",
+    "Marital status": "Single",
+    "Occupation": "Unemployed; receives disability benefits"
+   },
+   "Chief complaint": "My neighbors are monitoring me, and I keep hearing them talk about me.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Persecutory delusions, auditory hallucinations, social withdrawal, reduced motivation, and intermittent difficulty organizing thoughts",
+     "Length": "Psychotic symptoms began at age 23; worsening over the past 6 weeks",
+     "Alleviating factor": "Consistent antipsychotic treatment, regular sleep, and support from his sister",
+     "Exacerbating factor": "Missed medication, poor sleep, and prolonged isolation",
+     "Triggering factor": "Stopped taking medication regularly after becoming suspicious that it was being used to control him",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Yes",
+    "Description": "Diagnosed with schizophrenia at age 24 after an initial hospitalization for voices and persecutory beliefs. Two subsequent psychiatric admissions, most recently at age 42 after stopping medication. Symptoms and functioning improved with treatment, although social withdrawal persisted. No history of manic episodes, suicide attempts, or violence."
+   },
+   "Past medical history": {
+    "Presence": "Yes",
+    "History": "Hypertension and obesity; no known seizure disorder or major neurological illness."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 4 mg nightly; amlodipine 5 mg daily",
+    "Duration": "Risperidone prescribed for 5 years; amlodipine for 3 years",
+    "Compliance": "Risperidone taken inconsistently over the past 6 weeks; reports taking amlodipine most days",
+    "Effect": "Risperidone previously reduced voices and suspiciousness",
+    "Side effect": "Weight gain and mild daytime sedation attributed to risperidone"
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle had a history of psychosis; mother had depression.",
+    "Substance use": "Father had alcohol use disorder; no known family history of other substance use disorders."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Raised in a stable but emotionally reserved household; father drank heavily at times.",
+     "Members of family": "Grew up with both parents and one younger sister; remains close to his sister.",
+     "Social environment": "Quiet child with a few friends; no reported developmental delays or childhood abuse."
+    },
+    "School history": "Completed high school with average grades; withdrew from community college after psychotic symptoms emerged.",
+    "Work history": "Previously worked in warehouse and stocking jobs; recurrent symptoms and difficulty concentrating led to job loss in his early thirties. Lives alone with practical support from his sister."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 47, single, and I live alone. I grew up with my parents and my younger sister. We had a steady home, although we weren’t a family that talked much about feelings. My father drank heavily at times, and I learned to keep to myself when he did. My mother had periods of depression, and I later learned that her brother had experienced psychosis. I was a quiet kid with a few friends. I don’t remember having trouble developing or being abused.\n\nI got average grades and finished high school. I wasn’t especially outgoing, but I got along with most people. I took some community college classes while working stocking and warehouse jobs. Around age 23, I started hearing voices when nobody seemed to be there. I thought people were talking about me and watching what I did. It became hard to follow my classes, and I withdrew. At 24, after the voices and my fears got worse, I went into the hospital for the first time and was told I had schizophrenia.\n\nI later returned to warehouse and stocking work. I liked having a routine, and some supervisors said I was dependable when I was doing well. But when the voices came back, I had trouble concentrating and sometimes thought coworkers were criticizing me. I became quieter and had misunderstandings with people at work. I lost a job in my early thirties and haven’t been able to hold steady employment since. I receive disability benefits now.\n\nI’ve been hospitalized twice more, most recently at 42 after I stopped taking my medication. Treatment has helped me before: the voices became quieter and I felt less suspicious, though I still tended to stay home and avoid people. I’ve been prescribed risperidone, 4 mg at night, for five years. I think it has made me gain weight and feel a little sleepy during the day. I also have high blood pressure and take amlodipine, 5 mg daily, which I’ve been on for three years and take most days. I’ve never had a seizure or been told I have a serious neurological illness.\n\nOver the past six weeks, things have gotten worse. I’d been having difficulties with neighbors, and I began to feel that my medication might be a way to control me. I started taking the risperidone only now and then. I’m hearing my neighbors talk about me, and I believe they’re monitoring me. I’ve been sleeping badly, staying inside, and sometimes losing track of what I’m trying to say. Even small chores feel hard to start. My sister checks on me and helps with shopping and appointments; when I sleep regularly, take my medicine, and let her help, things usually feel more manageable.\n\nI’ve felt discouraged and lonely, but I haven’t made plans to kill myself or tried to do so. I don’t hurt myself, and I don’t want to hurt anyone else. I’ve never been violent, and I don’t recall having periods when I felt unusually energized or needed very little sleep while feeling on top of the world.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 47-year-old man who appears guarded but generally cooperative. He is socially withdrawn and may glance toward the door or pause as if listening.",
+   "Mood": "Reports feeling \"discouraged and lonely\" and describes feeling fearful about his neighbors.",
+   "Affect": "Constricted, with visible apprehension when discussing his neighbors and medication.",
+   "Spontaneity": "Offers limited spontaneous detail initially but becomes more forthcoming with gentle, direct questions.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Generally quiet and subdued, becoming more tense when discussing perceived monitoring.",
+   "Social judgement": "Judgment is affected by suspiciousness and withdrawal; he has taken risperidone inconsistently but accepts practical support from his sister.",
+   "Insight": "Partial: recognizes that treatment previously quieted the voices, but remains concerned that medication may be used \"to control me.\"",
+   "Reliability": "Generally able to recount his history, though reports about neighbors and medication are influenced by persecutory beliefs; concentration difficulties may limit detail.",
+   "Perception": "Reports hearing neighbors talking about him when others do not appear to be present; may briefly pause or appear distracted while listening.",
+   "Thought process": "Mostly understandable and goal-directed, with intermittent difficulty maintaining his train of thought and occasional need for redirection.",
+   "Thought content": "Preoccupied with the belief that neighbors are monitoring him: \"They keep talking about me.\" He has been suspicious that his medication is intended to control him. Denies wanting to hurt others and reports no suicidal plan, prior suicide attempt, or self-harm."
+  }
+ },
+ "C11_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "47",
+    "Sex": "Male",
+    "Marital status": "Married",
+    "Occupation": "Former pharmacy assistant; currently works part-time in pharmacy inventory"
+   },
+   "Chief complaint": "I have been stable, but I want to continue treatment and prevent a relapse.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Schizophrenia with past persecutory delusions and auditory hallucinations; currently no overt psychotic symptoms, with mild residual social withdrawal",
+     "Length": "Psychotic symptoms began at age 25; stable for approximately three years",
+     "Alleviating factor": "Regular antipsychotic treatment, adequate sleep, structured routine, and support from his spouse",
+     "Exacerbating factor": "Sleep deprivation, sustained stress, and missed medication",
+     "Triggering factor": "Initial episode followed several months of occupational stress and poor sleep; no recent trigger",
+     "Stressor": "none"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Diagnosed with schizophrenia at age 25 after hearing voices commenting on him and believing coworkers were monitoring him. Hospitalized for three weeks, then continued outpatient treatment. At age 32, symptoms recurred after he stopped medication because of weight gain; he resumed treatment after a brief hospitalization. He remembers the episodes and medication changes in detail and recognizes the earlier beliefs as symptoms. No history of suicide attempts."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Dyslipidemia managed with diet and primary care follow-up. No known seizure disorder or major neurological illness."
+   },
+   "Current medication": {
+    "Medication name": "Aripiprazole 15 mg orally once daily",
+    "Duration": "Five years at the current dose",
+    "Compliance": "Reports taking it daily; uses a pill organizer and attends regular follow-up",
+    "Effect": "No persistent hallucinations or persecutory beliefs for approximately three years; functioning and sleep are stable",
+    "Side effect": "Mild initial restlessness that resolved; currently denies significant adverse effects"
+   },
+   "Family history": {
+    "Diagnosis": "Maternal aunt reportedly received treatment for schizophrenia; no other known psychiatric diagnoses",
+    "Substance use": "Father drank heavily in the past; no known family history of other substance use disorders"
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Generally stable, although his father's drinking sometimes caused tension",
+     "Members of family": "Raised by both parents with one younger sister",
+     "Social environment": "Quiet child with a few close friends; no known developmental delays"
+    },
+    "School history": "Completed secondary school and vocational training related to pharmacy work; maintained average to good grades",
+    "Work history": "Worked in pharmacy support roles for many years and has practical knowledge of medications. Reduced his hours during periods of illness and now manages part-time inventory work. Lives with his spouse, who is supportive of treatment."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 47, and I live with my wife. I grew up with both parents and my younger sister. Home was generally stable, though my father drank heavily at times, and that could make things tense. I was a quiet child with a few close friends. As far as I know, I developed normally. I later learned that one of my mother’s sisters had been treated for schizophrenia.\n\nI did reasonably well at school, usually earning average to good grades. I wasn’t very outgoing, but I got along with people and preferred a small circle of friends. After secondary school, I completed vocational training related to pharmacy work. I liked the practical side of it and became familiar with medicines through years of working as a pharmacy assistant. Before I became ill, my supervisors generally found me reliable, and I got along with my coworkers.\n\nWhen I was 25, work had been stressful for several months, and I was sleeping badly. I began hearing voices commenting on what I was doing, and I became convinced that my coworkers were monitoring me. I started avoiding them and had trouble concentrating at work. My family could see that something was wrong, although at the time I was sure my concerns were real. I spent three weeks in the hospital and was diagnosed with schizophrenia. Afterward, I continued treatment as an outpatient and gradually returned to work, though I reduced my hours during periods when I wasn’t doing well.\n\nAt 32, I stopped taking my medication because I had gained weight and was frustrated by it. The voices and suspicions came back, and I was briefly hospitalized before restarting treatment. I remember those episodes and the changes in my medication fairly clearly. Looking back, I can see that what I believed about my coworkers was part of the illness. I’ve never attempted suicide or made a suicide plan, and I haven’t harmed myself or wanted to hurt anyone else.\n\nI’ve taken aripiprazole, 15 mg once a day, at the same dose for five years. I felt a little restless when I first started it, but that went away, and I don’t notice significant side effects now. For about three years, I haven’t had persistent voices or beliefs that people are monitoring me. I still tend to keep to myself socially, but my sleep and day-to-day life are stable. I work part-time in pharmacy inventory now, and the routine suits me. My wife supports my treatment, and I use a pill organizer and keep my appointments. I also follow up with my primary care doctor about my cholesterol and try to manage it through diet. I feel stable and don’t have any particular stressor at present, but I know missed medication, too little sleep, and prolonged stress can make things worse. I want to stay in treatment and prevent another relapse.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 47-year-old man who is calm, cooperative, and somewhat reserved, engaging appropriately throughout the interview.",
+   "Mood": "Reports feeling stable: \"I've been doing well and want to prevent a relapse.\"",
+   "Affect": "Mildly constricted but appropriate to the topics discussed.",
+   "Spontaneity": "Responds readily to questions and offers relevant details, though he is not especially outgoing.",
+   "Verbal productivity": "Normal",
+   "Tone of voice": "Calm and even, with clear, measured speech.",
+   "Social judgement": "Intact in everyday situations; maintains part-time work, uses a pill organizer, and attends treatment appointments.",
+   "Insight": "Good; recognizes his past voices and beliefs about coworkers as symptoms and identifies missed medication, poor sleep, and stress as relapse risks. \"I know those beliefs were part of my illness.\"",
+   "Reliability": "Appears reliable, providing a coherent and detailed account of past episodes, treatment changes, and current medication use.",
+   "Perception": "Describes past voices commenting on his actions; reports no persistent voices for approximately three years and shows no overt response to internal stimuli.",
+   "Thought process": "Linear, organized, and goal-directed, with coherent descriptions of his history and treatment.",
+   "Thought content": "Focused on maintaining stability and preventing relapse. Recognizes past persecutory beliefs as symptoms and reports no current belief that coworkers are monitoring him. \"I want to stay in treatment.\" No reported suicide plan, past attempt, self-harm, or desire to harm others."
+  }
+ },
+ "C12_A": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "58",
+    "Sex": "Female",
+    "Marital status": "Divorced",
+    "Occupation": "Unemployed; receives disability benefits, previously worked as a grocery cashier"
+   },
+   "Chief complaint": "The neighbors are talking about me through the walls, and I cannot sleep.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "Auditory hallucinations, persecutory delusions, social withdrawal, and reduced self-care. She hears several voices commenting on her activities and believes neighbors are monitoring her apartment. Speech is occasionally tangential; affect is constricted. She denies commands to harm herself or others and has limited insight into her symptoms.",
+     "Length": "Psychotic symptoms began in her late 20s; current worsening over the past 6 weeks.",
+     "Alleviating factor": "Consistent antipsychotic treatment, regular sleep, and support from her sister.",
+     "Exacerbating factor": "Missed medication, isolation, and poor sleep.",
+     "Triggering factor": "Stopped taking risperidone regularly 2 months ago because of sedation; symptoms intensified after a dispute with a neighbor.",
+     "Stressor": "interpersonal difficulty"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "Present",
+    "Description": "Diagnosed with schizophrenia at 29 after a first psychiatric hospitalization for voices and persecutory beliefs. Two later hospitalizations followed medication discontinuation, most recently 5 years ago. No history of sustained manic episodes or major depressive episodes independent of psychosis. Denies prior suicide attempts or self-injury."
+   },
+   "Past medical history": {
+    "Presence": "Present",
+    "History": "Hypertension and type 2 diabetes, followed in primary care. No known seizure disorder, major head injury, or substance use disorder. Denies current alcohol or illicit drug use."
+   },
+   "Current medication": {
+    "Medication name": "Risperidone 3 mg nightly; metformin 500 mg twice daily; lisinopril 10 mg daily",
+    "Duration": "Risperidone prescribed for 5 years at the current dose; metformin and lisinopril for approximately 4 years.",
+    "Compliance": "Previously took risperidone regularly but has missed most doses over the past 2 months. Reports taking medical medications consistently.",
+    "Effect": "Risperidone previously reduced voices and suspiciousness, though mild residual voices persisted.",
+    "Side effect": "Morning sedation and weight gain attributed to risperidone; no reported abnormal movements."
+   },
+   "Family history": {
+    "Diagnosis": "Maternal uncle reportedly had schizophrenia; mother had recurrent depression.",
+    "Substance use": "Father had alcohol use disorder; no known substance use disorders in siblings."
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "Raised in a modest, generally stable home; father was intermittently emotionally unavailable when drinking.",
+     "Members of family": "Lived with both parents and a younger sister. Parents are deceased; sister remains her main support.",
+     "Social environment": "Quiet and somewhat shy, with a few close friends; no reported childhood abuse."
+    },
+    "School history": "Completed high school with average grades; no known developmental delays or special education.",
+    "Work history": "Worked as a cashier until her early 30s, when recurrent psychotic symptoms disrupted attendance. Has not worked regularly since. Lives alone in subsidized housing; divorced in her 30s and has no children."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 58, divorced, and I live alone in a subsidized apartment. I grew up with my parents and my younger sister. We didn’t have much money, but things were mostly steady at home. My father drank too much, and when he did, he could be distant and hard to talk to. My mother had spells of depression. I was never abused. I’ve heard that my mother’s brother had schizophrenia, though the family didn’t talk about it much. Both my parents have died, and my sister is the person I’m closest to now.\n\nI was a quiet, shy child. I had a few good friends rather than a big group, and I did about average in school. I finished high school without any special classes. Afterward, I worked as a grocery cashier. I liked having a routine, and for the most part I got along with my coworkers and supervisors. I wasn’t the sort to chat a lot, but I could do the job and liked seeing familiar customers.\n\nIn my late twenties, I began hearing voices and feeling that people were talking about me or watching me. I became frightened and had trouble concentrating at work. When I was 29, I went into the hospital for the first time and was told I had schizophrenia. I managed to keep working for a while, but the voices and my worry about other people came back, and I started missing shifts. My supervisor tried to be patient, but I left the job in my early thirties and haven’t worked regularly since. My marriage became strained as I withdrew and found it harder to trust people. We divorced in my thirties, and I don’t have children. I receive disability benefits now.\n\nI’ve been hospitalized twice more after stopping my medicine, most recently five years ago. Since then, I’ve been prescribed risperidone, 3 milligrams at night. When I took it regularly, the voices got quieter and I felt less on edge, though they never went away completely. My sister helps by checking in and encouraging me to keep a routine. I also have diabetes and high blood pressure; my primary care doctor follows those. I take metformin twice a day and lisinopril daily, and I’ve kept taking those. I haven’t had seizures or a major head injury, and I don’t drink or use drugs now.\n\nAbout two months ago, I began missing most of my risperidone because I was so groggy in the mornings, and I think it made me gain weight. I haven’t noticed any unusual movements. Then I had an argument with a neighbor about noise. For the past six weeks or so, things have gotten worse. I hear several voices commenting on what I’m doing, and I believe the neighbors are talking about me through the walls and monitoring my apartment. I know the doctors have called these experiences symptoms, but they sound real to me. I lie awake listening, and when I don’t sleep, it gets harder to cope. I’ve stopped going out much, and some days I don’t wash or change my clothes. When my sister visits or I get some proper sleep, I feel a little calmer, but lately I’ve been keeping to myself.\n\nThe voices haven’t told me to hurt myself or anyone else. I haven’t tried to end my life or hurt myself, and I don’t have a plan to do so. I don’t want to hurt anyone. I’ve felt frightened and worn down by all this, but I haven’t had long periods of feeling unusually high and full of energy, or a prolonged depression separate from these experiences. I mostly want to feel safe in my home and get some sleep.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 58-year-old woman who appears tired and somewhat disheveled, with reduced attention to grooming. She is guarded but cooperative, occasionally pausing as if listening.",
+   "Mood": "Frightened and worn down: \"I just want to feel safe and get some sleep.\"",
+   "Affect": "Constricted, with visible anxiety when discussing her neighbors.",
+   "Spontaneity": "Initially reserved; answers questions and becomes more forthcoming with gentle prompting.",
+   "Verbal productivity": "Decreased",
+   "Tone of voice": "Quiet and subdued, occasionally tense when discussing the voices.",
+   "Social judgement": "Impaired by suspiciousness and withdrawal; she has isolated herself and missed most risperidone doses because of sedation, although she accepts support from her sister.",
+   "Insight": "Limited: acknowledges that doctors call the experiences symptoms and that medication previously helped, but maintains, \"They sound real to me.\"",
+   "Reliability": "Generally forthcoming about her history and medication use, although her interpretation of events is influenced by persecutory beliefs.",
+   "Perception": "Reports hearing several voices commenting on her activities: \"They talk about what I'm doing.\" Denies commands to harm herself or others.",
+   "Thought process": "Generally understandable and goal-directed, with occasional tangentiality, particularly when discussing the neighbors.",
+   "Thought content": "Preoccupied with the belief that neighbors are talking about her through the walls and monitoring her apartment. Denies a plan to harm herself and says, \"I don't want to hurt anyone.\""
+  }
+ },
+ "C12_B": {
+  "MFC-Profile": {
+   "Identifying data": {
+    "Age": "58",
+    "Sex": "Female",
+    "Marital status": "Married",
+    "Occupation": "은퇴한 도서관 직원"
+   },
+   "Chief complaint": "가끔 예전에 들리던 것과 비슷한 목소리가 느껴지지만 대처할 수 있어요.",
+   "Present illness": {
+    "Symptom": {
+     "Name": "간헐적인 잔여 환청과 경미한 사회적 위축",
+     "Length": "조현병 발병 후 약 25년; 현재의 간헐적 환청은 최근 수년간 지속",
+     "Alleviating factor": "규칙적인 복약, 충분한 수면, 주의 전환과 가족에게 경험을 이야기하기",
+     "Exacerbating factor": "수면 부족, 피로와 스트레스",
+     "Triggering factor": "최근 가족의 건강 문제를 걱정하며 잠을 설친 뒤 목소리가 일시적으로 더 뚜렷해짐",
+     "Stressor": "home"
+    }
+   },
+   "Past psychiatric history": {
+    "Presence": "있음",
+    "Description": "30대 초반 목소리가 자신을 험담한다는 경험과 피해 믿음으로 일상 기능이 저하되어 조현병 진단 및 입원 치료를 받았다. 이후 외래 치료를 지속하며 호전되었고, 수년간 입원 없이 지냈다. 현재 목소리는 간헐적이고 명령성은 없으며, 증상의 일부일 수 있음을 인식한다."
+   },
+   "Past medical history": {
+    "Presence": "있음",
+    "History": "고혈압으로 정기 진료 중이며, 알려진 발작이나 중대한 신경계 질환은 없다."
+   },
+   "Current medication": {
+    "Medication name": "리스페리돈 3 mg 취침 전; 암로디핀 5 mg 매일",
+    "Duration": "리스페리돈은 현재 용량으로 약 4년, 암로디핀은 약 3년",
+    "Compliance": "대체로 규칙적으로 복용하며 외래 진료를 지속함",
+    "Effect": "피해 믿음이 완화되고 환청의 빈도와 강도가 감소하여 일상생활을 유지함",
+    "Side effect": "가벼운 졸림과 체중 증가를 경험하여 외래에서 경과 관찰 중"
+   },
+   "Family history": {
+    "Diagnosis": "가족 중 알려진 조현병 진단은 없으며, 어머니에게 우울증 치료력이 있음",
+    "Substance use": "부친은 생전에 음주가 잦았으나 알려진 알코올 사용장애 진단은 없음"
+   },
+   "Developmental/social history": {
+    "Childhood history": {
+     "Home environment": "경제적으로 넉넉하지 않았으나 대체로 안정적인 가정에서 성장함",
+     "Members of family": "부모와 남동생 한 명과 함께 자람",
+     "Social environment": "조용한 성격으로 소수의 친구와 친밀하게 지냈으며 알려진 발달 지연은 없음"
+    },
+    "School history": "고등학교를 졸업했으며 성적은 보통 수준이었다. 독서와 도서 정리를 즐겼다.",
+    "Work history": "도서관 직원으로 오래 근무했으며 치료와 가족의 도움을 받으며 업무를 유지하다 은퇴했다. 현재 남편과 성인 딸과 함께 살며 집안일과 독서를 한다."
+   },
+   "Impulsivity": {
+    "Suicidal ideation": "Low",
+    "Suicidal plan": "Absence",
+    "Suicidal attempt": "Absence",
+    "Self-mutilating behavior risk": "Low",
+    "Homicide risk": "Low"
+   }
+  },
+  "MFC-History": "I’m 58, married, and retired from working at a library. I live with my husband and adult daughter. Growing up, I lived with my parents and younger brother. We didn’t have much money, but home was generally stable. My father drank often, though I never knew him to be diagnosed with an alcohol problem. My mother was treated for depression, but as far as I know, no one else in my family has been diagnosed with schizophrenia.\n\nI was a quiet child and kept a few close friends rather than a large group. School was all right for me; my grades were average, and I graduated from high school. I especially liked reading and putting books in order. I sometimes felt shy speaking up in class, but I had friends I could spend time with and didn’t have any serious problems at school.\n\nI found work at a library and stayed in that line of work for many years. I liked the routine of shelving books and helping people find what they needed. In my early thirties, though, I began hearing voices that seemed to be talking badly about me. I became convinced that people around me wanted to harm me, and I grew frightened and suspicious, even at work. I had trouble concentrating and started avoiding coworkers. My husband noticed how much I was struggling, and eventually I went into hospital, where I was diagnosed with schizophrenia.\n\nAfterward, I continued treatment as an outpatient. It took time, but the voices became less frequent and my fears eased. With my family’s support and some understanding from my supervisor, I returned to my library work and gradually settled back into a routine. I wasn’t especially social with coworkers, but I got along with them and was able to keep working until I retired. I’ve gone several years without needing to return to hospital.\n\nFor the past few years, I’ve occasionally sensed voices like the ones I used to hear, especially when I’m tired, stressed, or haven’t slept well. Recently, I worried about a family member’s health and lost sleep; the voices became clearer for a while, and I withdrew a little. They don’t tell me to do things, and I can recognize that they may be part of my illness. Resting, taking my medicine regularly, distracting myself with a book, and telling my husband or daughter what I’m experiencing help me cope. I still do housework and enjoy reading, though I sometimes prefer to stay home rather than socialize.\n\nI take risperidone, 3 mg at bedtime, and have been on that dose for about four years. It helps me keep my daily life on track, although I’ve noticed some mild sleepiness and weight gain, which I discuss at my appointments. I also take amlodipine, 5 mg daily, for high blood pressure and have done so for about three years. I haven’t had seizures or any major nervous system illness that I know of. There have been difficult times when I felt discouraged, but I’ve never made a suicide plan or attempted suicide, and I haven’t hurt myself or wanted to hurt anyone else.",
+  "MFC-Behavior": {
+   "General appearance/attitude/behavior": "A 58-year-old woman who presents calmly and cooperatively, with a somewhat reserved manner. She engages with the interviewer and describes maintaining household activities and reading.",
+   "Mood": "Generally stable, with worry about a family member’s health: \"I was worried and couldn’t sleep well.\"",
+   "Affect": "Mildly constricted but responsive and congruent with the topics discussed.",
+   "Spontaneity": "Initially somewhat quiet, but answers readily and offers relevant details when encouraged.",
+   "Verbal productivity": "Normal",
+   "Tone of voice": "Soft, steady, and conversational.",
+   "Social judgement": "Preserved in daily life; she maintains family relationships, continues treatment, and seeks support when symptoms recur.",
+   "Insight": "Fair to good; she recognizes that the voices may be symptoms of her illness and values medication, rest, and family support. \"It could be part of my illness.\"",
+   "Reliability": "Appears reliable; her account is coherent and consistent regarding symptoms, treatment, and daily functioning.",
+   "Perception": "Reports occasional residual voices, more noticeable with stress or poor sleep, without commands. No clear response to unseen stimuli during the interview.",
+   "Thought process": "Linear, organized, and goal-directed.",
+   "Thought content": "Recently preoccupied with a family member’s health; past persecutory beliefs have eased, with no current fixed persecutory belief evident. \"Sometimes I hear something like the old voices, but I can cope.\" She reports no suicide plan or attempt, self-injury, or desire to harm others."
+  }
+ }
+}

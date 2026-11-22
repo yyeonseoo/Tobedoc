@@ -1,0 +1,1802 @@
+{
+ "C01_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "음, 이웃들이 벽 너머로 제 얘기를 하고 있는 것 같아요. 제 행동을 다 지켜보고 있는 것 같고요. 그래서 안전하지가 않아서요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "그 사람들이 제 얘기하는 소리 듣는 게요. 집에서 안전하다고 느끼기가 힘들어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 7개월 전쯤이요. 처음에는 밖에 있는 사람들이 얘기하는 줄 알았는데, 아무도 없을 때도 계속 들리더라고요. 요즘은 다시 더 힘들어진 것 같아요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "음, 엄마는 이웃들이 제 얘기하는 소리 못 듣겠다고 하시는데, 저는 벽 너머로 들려요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 뭘 하고 싶은 마음도 별로 없고, 친구들도 거의 안 만나게 됐어요. 사람들하고 있으면 불안해져요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "거의 집에만 있어요. 학교도 안 가고, 일도 그만뒀어요. 사람들이 저를 지켜보는 것 같아서요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "음, 어제는 거의 하루 종일 집에 있었어요. 방에 좀 있었고... 벽 너머로 소리가 들렸어요. 그 외에는 잘 기억이 안 나요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "방에 있었는데 이웃들이 제가 뭐 하는지 얘기하는 소리가 들렸어요. 엄마는 못 듣겠다고 하셨는데... 저는 들렸어요. 그래서 좀 불안했어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구들이랑 시간 보내곤 했어요. 요즘은 거의 안 만나요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "엄마랑 이웃들 얘기했어요. 엄마는 소리 안 들린다고 하셨어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "그 목소리요? 한 7개월 전쯤이요. 처음에는 밖에서 사람들이 얘기하는 줄 알았어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "이웃들이 제 얘기하는 거요. 언제 듣고 있는지 모르겠고, 그냥 안전하게 지내고 싶어요."
+  }
+ ],
+ "C01_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "음, 혼자 있을 때 저를 비난하는 목소리가 들려서요. 수업에 집중도 잘 안 되고, 잠도 거의 못 자고 있어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "목소리요, 아마도. 집중하기 힘들고, 혼자 있으면 더 심해져요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "지난 학기쯤부터 시작됐어요. 처음에는 그냥 집중이 잘 안 됐는데, 목소리가 점점 심해졌어요. 최근 몇 달 동안은 거의 매일 들려요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "음… 가끔 누가 저를 지켜보는 것 같은 느낌이 들어요, 누군지는 모르겠는데요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 간단한 과제도 시작하기가 힘들어요. 친구들이랑도 예전만큼 얘기 안 하게 됐어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "수업도 빠지고, 성적도 떨어졌어요. 요즘은 거의 혼자 지내요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "음… 잠을 거의 못 자고 일어났어요. 하루 종일 방에만 있었고, 과제하려고 했는데 집중이 안 됐어요. 저녁에도 거의 혼자 있었어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "방에서 과제하려고 했는데, 같은 문장만 계속 읽고 내용이 안 들어왔어요. 그러다가 목소리가 제가 다 잘못하고 있다고 해서, 그 뒤로는 과제 못 했어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구들이랑 더 많이 어울리고, 같이 밥 먹거나 공부도 했어요. 요즘은 딱히 뭘 하고 싶지가 않아요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 친구랑 얘기했는데, 그냥 수업 얘기랑 어떻게 지내는지 그런 거였어요. 얘기할 때는 목소리가 좀 덜 신경 쓰였어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 지난 학기쯤, 이미 집중이 잘 안 되기 시작한 뒤에 들리기 시작했어요. 정확히 언제인지는 잘 모르겠어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리요. 혼자 있을 때 특히 무시하기 힘들고, 해야 할 일에 집중이 안 돼요."
+  }
+ ],
+ "C01_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "혼자 있을 때 목소리가 들려요. 쓸모없다거나 제가 뭘 잘못하고 있다고 해요. 요즘 더 심해져서 수업에 집중도 안 되고 잠도 잘 못 자요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "목소리인 것 같아요. 계속 저를 비난해서 아무것도 집중이 안 돼요. 누가 저를 보고 있는 것 같기도 해서 불안해요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "지난 학기 초쯤, 한 8개월 전쯤부터였어요. 점점 심해졌는데 최근 두 달 사이에 더 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "네. 혼자 있을 때 목소리가 들려요. 쓸모없다거나 뭘 잘못하고 있다고 해요. 그리고 가끔 누가 저를 보고 있는 것 같은데 누군지는 모르겠어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네, 수업도 더 많이 빠지고 성적도 떨어졌어요. 친구들도 잘 안 만나게 됐고요. 그냥 좀 벅차요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "수업에 집중이 안 되고 더 많이 빠지게 됐어요. 성적도 떨어졌고 잠도 덜 자고 친구들도 덜 만나게 됐어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "음, 잠을 많이 못 자서 일어나기가 힘들었어요. 공부에 집중도 잘 안 되고 방에서 혼자 있는 시간도 있었어요. 그때 목소리가 들렸어요. 뭘 했는지 다 기억은 잘 안 나요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 방에서 혼자 공부하려고 했는데 목소리가 다 잘못하고 있다고 했어요. 그 뒤로는 집중이 잘 안 됐어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구들이랑 더 자주 만났어요. 요즘은 거의 안 만나게 됐어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 친구랑 수업 얘기랑 어떻게 지내는지 얘기했어요. 그때는 목소리가 덜 신경 쓰였던 것 같아요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 지난 학기 초쯤, 한 8개월 전쯤부터였어요. 점점 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리요. 너무 힘들고, 특히 혼자 있을 때 집중이 안 돼요."
+  }
+ ],
+ "C02_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "잠을 못 자겠어요. 이웃들이… 벽을 통해서 메시지를 보내는 것 같아요. 요즘 더 시끄러워졌어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "밤에 혼자 있는 게 제일 힘들어요. 그 사람들이 얘기하는 소리가 들려서 잠을 못 자요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "목소리는 몇 년 전, 제가 한 스물다섯 살쯤에 시작됐어요. 근데 최근 한 6주 정도는 더 시끄러워졌고, 잠도 더 못 자고 있어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "두 명이서 제가 뭘 하는지 얘기하는 목소리가 들려요. 다른 사람들은 못 듣는 것 같아요. 이웃들이 벽을 통해서 듣고 있는 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 더 집에만 있어요. 가끔은 밥도 못 해 먹고 씻는 것도 힘들어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "잠을 못 자서 항상 피곤해요. 거의 집에만 있고, 뭘 하기가 힘들어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "음… 잠을 거의 못 자서 늦게 일어났어요. 하루 종일 거의 집에만 있었고, 별로 한 게 없어요. 저녁에는 또 목소리가 들렸어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 밤에 집에서 자려고 누워 있었어요. 벽 너머로 두 사람이 저에 대해 얘기하는 소리가 들렸어요. 한참 누워서 듣다가, 진정이 안 됐어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 책 읽는 걸 좋아했어요. 도서관에서 잠깐 일한 적도 있어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "동생이 집에 와서 어떻게 지내냐고 물어봤어요. 잠을 잘 못 잔다고 얘기했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 제가 스물다섯 살쯤에 처음 들리기 시작했어요. 밤에 혼자 있는 게 더 힘들어진 건 최근 6주 정도, 목소리가 더 커진 이후부터예요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리요. 그게 잠을 못 자게 하고, 이웃들이 듣고 있는 것 같아서 무서워요."
+  }
+ ],
+ "C02_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "가족들이 저를 걱정해서요. 회사에서 자꾸 실수를 하고, 동료들이 저를 지켜보고 있는 것 같아요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "주로 일이요. 다들 제가 실수하는지 지켜보는 것 같으니까 집중하기가 힘들어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 1년 반 전쯤이요, 책임이 더 많아진 다음에요. 처음에는 그냥 저한테 신경을 쓰는 것 같았는데, 점점 더 확실히 지켜보는 것 같아졌고, 실수도 더 많이 하고 피하게 됐어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "음... 가끔 아무도 근처에서 말 안 하는데도, 누가 제가 하는 일에 대해 말하는 소리가 들려요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 더 혼자 지내요. 특히 점심시간에 회사 사람들하고 말하는 걸 피해요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "회사에서 집중하기가 더 힘들고, 자꾸 뭔가를 놓쳐요. 동료들이랑도 거의 안 어울려요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "아침에 일어나서 출근했어요. 집중이 잘 안 되고, 거의 혼자 있었어요. 퇴근하고 집에 가서 저녁 내내 집에 있었어요. 그게 더 조용했어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 회사에서 뭔가 하다가 세부사항을 놓쳤어요. 동료들이 쳐다보는 게 보여서, 제가 실수하는 걸 보는 것 같았어요. 그 뒤로 집중이 잘 안 됐어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구 몇 명이랑 더 자주 만났어요. 요즘은 거의 안 봐요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 동생이랑 일 얘기했어요. 동생이 저를 걱정하는데, 동생이랑 얘기하면 조금은 마음이 편해져요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "1년 반 전쯤이요. 그때 회사에서 책임이 더 많아졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "회사 사람들이 저를 지켜보는 거요. 그게 집중을 어렵게 하고, 실수를 더 할까 봐 걱정돼요."
+  }
+ ],
+ "C02_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "가족이 오라고 해서 왔어요. 요즘 회사에서 일이 힘들고, 자꾸 실수하게 되고, 동료들이 저를 지켜보고 있는 것 같아요. 점점 감당이 안 되는 느낌이에요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "아마 출근하는 게 제일 힘든 것 같아요. 다들 제가 실수하는지 지켜보는 것 같아서, 그 생각 때문에 더 실수하게 돼요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 1년 반 전쯤부터요. 처음엔 그냥 그런 느낌이었는데, 몇 달 전부터는 진짜로 다들 저를 보고 있는 것 같아요. 가끔은 목소리도 들려요, 제가 뭘 하는지 말하는 소리요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "가끔 누가 제가 뭘 하는지 말하는 소리가 들리는데, 둘러보면 아무도 말 안 하고 있어요. 다른 사람들은 못 듣는 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "회사에서 사람들 더 피하게 됐어요. 말도 별로 하고 싶지 않고, 특히 누가 저를 보고 있다고 생각할 때는 더 그래요. 출근하는 것도 더 힘들어졌어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "일이 정말 힘들어졌어요. 실수도 많아지고, 동료들도 피하게 되고요. 잠을 잘 못 자면 더 피곤해요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "아침에 일어나서 출근했어요. 집중이 잘 안 되고, 사람들이 저를 보는 것 같아서 계속 신경 쓰였어요. 퇴근하고 집에 가서 뭐 좀 먹고, 거의 집에만 있었어요. 잠도 잘 못 잤어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 회사에서 서류 정리하다가 중요한 걸 빼먹은 걸 알았어요. 근처에 동료들이 있었는데, 분명히 그 사람들이 알아챈 것 같았어요. 너무 긴장돼서 마무리하는 것도 힘들었어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 책도 더 많이 읽고, 친구들이랑 커피 마시러 나가기도 했어요. 요즘은 그런 거 잘 안 하게 됐어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 동생이랑 회사 얘기했어요. 제가 너무 스트레스 받아 보여서 병원에 가서 상담 받아보라고 했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "동료들이 저를 지켜보는 것 같은 느낌은 1년 반 전쯤부터 시작됐어요. 회사에서 일이 더 많아지고 책임이 늘어난 뒤로 더 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "회사 일인 것 같아요. 계속 실수해서 일자리 잃을까 봐 걱정돼요."
+  }
+ ],
+ "C03_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이 벽 너머로 저에 대해 얘기하고 있어요. 계속 듣게 되고, 잠을 못 자겠어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "잠을 못 자는 게 제일 힘든 것 같아요. 계속 이웃들이 저에 대해 얘기하는 소리가 들려요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 6주 전부터 더 심해졌어요. 요즘은 더 자주 들리고, 특히 시끄러울 때 더 그래요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "이웃들이 벽 너머로 저에 대해 얘기하는 소리가 들려요. 제 동생은 그런 소리 안 들린다고 해요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "사람들을 더 피하게 됐어요. 집안일도 밀리고 있어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "계속 피곤하고, 거의 집에만 있어요. 집안일도 제대로 못 하고 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 늦게 일어났어요. 피곤해서 거의 집에만 있었고, 뭐 좀 먹고 TV도 조금 봤는데, 별로 한 게 없어요. 저녁에는 계속 이웃들 소리 듣고 있었어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 이웃이랑 소음 문제로 다툰 적이 있어요. 그 이후로 이웃들이 저에 대해 더 많이 얘기하는 소리가 들리기 시작했어요. 집에 있으면 안 들으려고 해도 힘들어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 TV도 더 많이 보고, 친구들이랑도 좀 만났었어요. 지금은 거의 안 해요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "동생이 집에 왔었어요. 제가 좀 예민해 보인다고, 어떻게 지내냐고 물어봤어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 제가 23살쯤부터 들리기 시작했어요. 최근 6주 동안, 이웃이랑 다툰 뒤로 더 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "이웃들이 저에 대해 얘기하는 게 제일 힘들어요. 계속 듣게 돼서 편하게 쉴 수도 없고, 잠도 못 자겠어요."
+  }
+ ],
+ "C03_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "요즘 다시 목소리가 들려서요. 주로 가게에서 혼자 있을 때나 밤에 쉬려고 할 때 많이 들려요. 최근에는 잠도 잘 못 자고, 손님들이 하는 말을 놓칠 때도 있어요. 가게랑 가족이 걱정돼서, 도움을 받아야 할 것 같아서 왔어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "가게에서 일하는 게 제일 힘든 것 같아요. 목소리 때문에 자꾸 산만해지고, 집중이 안 돼서 손님들이랑 대화하는 것도 피하게 돼요. 그게 가족이랑 가게에 어떤 영향을 줄까 걱정돼요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "목소리가 처음 들리기 시작한 건 한 4년 전쯤이에요. 약 먹을 때는 좀 나아졌는데, 한 6개월 전쯤에 괜찮아진 것 같아서 약을 끊었어요.\n\n근데 최근 몇 달 사이에 다시 심해졌어요. 특히 지난 한 달 동안은 잠도 잘 못 자고, 손님 상대하는 것도 힘들었어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "음, 그 목소리들이 가게가 누군가한테 감시당하고 있다고 하거나 저를 비난하는 말을 해요. 둘러봐도 어디서 들리는 건지 모르겠고, 진짜 누가 그런 말을 하는 건지 아닌지도 잘 모르겠어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 더 혼자 있으려고 하고, 목소리 때문에 산만해서 손님들도 피하게 돼요. 그래도 가게는 계속 하려고 노력하고 있어요. 아내랑 가족이랑 얘기하면 좀 덜 불안해져요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "가게 운영하는 게 힘들어졌어요. 손님들이 하는 말을 놓치기도 하고, 아예 응대도 피할 때가 있어요. 잠도 잘 못 자서 더 지치고, 가족들이 가게 일도 더 도와주고 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 가게에 갔는데, 잠을 잘 못 자서 피곤했어요. 손님들한테 집중도 잘 안 되고, 가족들이 도와줬어요. 저녁에는 집에서 아내랑 아이랑 있었는데, 쉬려고 해도 잘 가라앉질 않았어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 가게에서 손님이랑 얘기하고 있었는데, 그때 목소리가 들려서 손님이 무슨 말을 하는지 놓쳤어요. 다시 한 번 말해달라고 했어요. 그때 좀 불편했고, 그 뒤로 계속 누가 가게를 보고 있는 건 아닌가 걱정이 됐어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "주로 가게 일하고 가족이랑 시간 보내는 게 다였어요. 딱히 취미라고 할 만한 건 지금은 생각이 안 나요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "아내랑 가게 일이 힘들다고 얘기했어요. 다시 목소리가 들리고 잠도 잘 못 잔다고 말했어요. 아내가 가게 일도 도와주고, 얘기하면 좀 덜 무서워져요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리가 처음 들리기 시작한 건 4년 전쯤, 가게에서 혼자 있을 때였어요. 치료받으면서 나아졌는데, 최근 3개월 사이에 다시 심해졌어요. 손님 상대하는 데 영향을 준 건 한 달 전부터 특히 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "아무래도 목소리인 것 같아요. 가게에서 집중도 안 되고, 잠도 못 자게 하니까요. 제가 제대로 일 못 하면 가족한테도 영향이 갈까 봐 걱정돼요."
+  }
+ ],
+ "C03_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "요즘 또 목소리가 들려서요, 특히 혼자 있거나 잠들려고 할 때요. 잠도 잘 못 자고, 최근에는 가게에서 손님 상대하는 것도 힘들어졌어요. 점점 더 심해지는 것 같아서 걱정돼요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "목소리 들리는 거랑 잠 못 자는 거요. 손님 상대하는 게 점점 힘들어지고, 가게 계속 할 수 있을지 걱정돼요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "목소리 처음 들리기 시작한 건 한 4년 전쯤이에요. 약 먹을 때는 좀 나아졌는데, 한 6개월 전에 약 끊고 나서부터 서서히 다시 들리기 시작했어요. 최근 3개월 동안 더 심해졌고, 지난 한 달은 잠도 더 못 자고 손님 상대하는 것도 많이 힘들었어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "가끔 낯선 목소리가 들려요, 주로 혼자 있거나 밤에 쉬려고 할 때요. 저를 비난하거나 누가 가게를 지켜보고 있다고 해요. 진짜 사람 목소리인지 아닌지 잘 모르겠어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "아직 가게는 계속 하려고 하는데, 잠 못 자면 사람들 상대하는 게 더 힘들어요. 가족들이 도와주고 있어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "잠을 잘 못 자고, 가게에서도 가끔 손님이 하는 말을 놓칠 때가 있어요. 가족들이 더 많이 도와줘야 하고, 가게 계속 할 수 있을지 걱정돼요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 가게에 가서 평소처럼 일하려고 했어요. 피곤하고 손님 상대하는 데 집중이 잘 안 돼서 가족이 도와줬어요. 저녁에는 집에 갔는데 또 잠을 잘 못 잤어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 가게에 혼자 있었는데, 누가 가게를 지켜보고 있다고 목소리가 들렸어요. 둘러봤는데 아무도 없었어요. 그때 좀 불안했고, 손님이 들어왔을 때 집중하기 힘들었어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 TV도 보고 가족이랑 산책도 했어요. 요즘은 그런 거 별로 하고 싶지가 않아요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "아내랑 가게 얘기랑 제가 잠을 거의 못 잔다고 얘기했어요. 아내도 걱정하고, 병원에 한번 가보자고 했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리 처음 들리기 시작한 건 한 4년 전쯤이에요. 약 먹을 때는 나아졌는데, 약 끊고 나서부터 서서히 다시 들리기 시작했어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리 들리는 게 제일요. 잠도 못 자고 일도 힘들어지고, 가게랑 가족이 어떻게 될지 걱정돼요."
+  }
+ ],
+ "C04_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이요... 환풍구로 저에 대해 얘기하고 있어요. 저를 지켜보고 있는 것 같기도 하고요. 무서웠어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "계속 그 소리가 들리는 거요. 집에 있어도 제대로 쉴 수가 없어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 1년 반 전쯤이요. 최근 몇 주 사이에 더 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "제가 혼자 있을 때도 두 개의 목소리가 제가 뭘 하는지 얘기하는 게 들려요. 엄마는 못 듣겠다고 하시고요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 어떤 날은 옷 입거나 밥 해먹는 것도 힘들어요. 거의 혼자 지내요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "밖에 잘 안 나가요. 피곤하고, 뭘 하기가 힘들어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "음... 어제는 거의 집에만 있었어요. 옷 입는 것도 힘들었고, 뭐 좀 먹었어요. 목소리들이 계속 저에 대해 얘기했어요. 어젯밤 잠도 잘 못 잤어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "엄마가 장 봐서 집에 오셨어요. 제가 이웃들이 환풍구로 얘기한다고 말했는데, 엄마는 못 듣겠다고 하셨어요. 그래서 저희가 다퉜어요. 엄마가 왜 그걸 못 듣는지 이해가 안 돼요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구들이랑 더 많이 어울렸어요. 요즘은 거의 집에만 있어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "엄마랑 목소리 얘기했어요. 엄마는 못 듣겠다고 하시고, 저희가 다퉜어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 1년 반 전쯤부터 들렸어요. 요즘 더 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리요. 혼자 있을 때도 들리고, 제 집에서도 안전하다고 느낄 수가 없어요."
+  }
+ ],
+ "C04_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "음… 집에 있어도 자꾸 누가 제 얘기하는 소리가 들려요. 어디서 들리는 건지 잘 모르겠는데, 그래서 사람들이 저를 보고 있거나, 제가 뭘 하는지 신경 쓰는 것 같아서요.\n\n집중도 잘 안 되고, 하루를 어떻게 보내야 할지도 잘 모르겠어요. 연구실도 안 나가게 되고, 학교도 휴학했어요. 집에 있으면 좀 나아질 줄 알았는데, 가끔은 괜찮은데 그래도 소리가 들릴 때가 있어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "사람들이 저에 대해 뭐라고 하는지, 그 소리가 어디서 들리는지 모르는 게 제일 힘든 것 같아요. 집에서도 쉴 수 있을 줄 알았는데, 거기서도 가끔 들리니까요. 그러면 계속 걱정하게 되고, 다른 거에 집중하기가 힘들어요. 하루가 그냥 흘러가고, 별로 한 게 없는 것 같아요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "음, 한 열 달 전쯤부터였던 것 같아요. 그때 연구실에서 일이 많았고, 발표도 걱정되고 그랬거든요. 처음에는 가끔씩만 사람들이 제 얘기하는 소리가 들렸고, 신경 안 쓰려고 했어요.\n\n근데 몇 달 사이에 점점 더 자주 들리고, 사람들이 저를 보는 것 같은 느낌이 계속 들어요. 연구실 가는 것도, 일하는 것도 점점 힘들어져서 결국 휴학했어요. 지금도 집에 있는데, 가끔 소리가 들려요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "네… 집에 있을 때도 가끔 누가 제 얘기하는 소리가 들리는데, 가족들은 못 듣는 것 같아요. 어디서 들리는 건지 잘 모르겠고요. 그리고 계속 누가 저를 보고 있는 것 같은 느낌이 들어요, 다른 사람들은 아무렇지도 않은데 저만 그런 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 하루에 뭘 제대로 하는 게 별로 없어요. 뭔가 하려고 앉아도, 뭘 하려고 했는지 잘 기억이 안 나고요. 친구들이랑도 연락을 잘 안 하게 됐어요. 연구실에서는 사람들이 저에 대해 뭐라고 할까 계속 신경 쓰여서, 사람들 만나는 것도 불편해지고, 그래서 더 안 나가게 됐어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "특히 학교 관련된 건 집중이 잘 안 돼요. 연구실 가도 사람들이 저에 대해 뭐라고 하는지 계속 신경 쓰이고, 결국 안 가게 되고 휴학했어요.\n\n지금은 거의 집에 있는데, 그래도 가끔 소리가 들려요. 해야 할 일도 잘 정리가 안 되고, 잠도 들쑥날쑥해요. 친구들이랑도 예전만큼 연락을 안 하게 됐고요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "음… 어제는 늦게 일어났던 것 같아요. 잠이 불규칙해서 아침이 좀 헷갈려요. 하루 종일 거의 집에 있었고요. 학교 관련해서 뭔가 정리하려고 했는데, 집중이 잘 안 되고 자꾸 딴 생각이 났어요.\n\n저녁에는 가족들이 집에 있었어요. 그때는 좀 조용해서 조금 나았던 것 같아요. 그래도 딱히 뭘 한 건 없어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 집에서 학교 과제 읽으려고 했는데, 누가 제 얘기하는 소리가 들렸어요. 그래서 읽던 걸 멈추고 어디서 들리는 건지 찾아봤어요. 가족들도 집에 있었는데, 아무도 못 들은 것 같았어요.\n\n집에 있으면 괜찮을 줄 알았는데, 그래서 더 불안했던 것 같아요. 그 뒤로는 다시 읽으려고 해도 잘 안 됐어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "원래는 연구하는 걸 진짜 좋아했어요. 뭔가 읽고, 스스로 궁금한 거 생각해보고 그런 거요. 그래서 대학원도 갔고요. 근데 요즘은 논문만 봐도 집중이 안 돼서 오래 못 보겠어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 엄마랑 제가 요즘 어떻게 지내는지 얘기했어요. 엄마가 제가 잠을 제대로 자는지 물어보셨거든요, 제가 밤늦게까지 깨어 있으니까요. 왜 잠들기 힘든지 설명하려고 했는데, 말이 길어졌던 것 같아요. 엄마가 가끔 제가 무슨 얘기하려고 했는지 잊어버리는 것 같다고 하셨어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "한 열 달 전쯤이요, 대학원에서 일이 많아지고 스트레스가 심해졌을 때요. 처음에는 가끔씩만 사람들이 저를 보는 것 같고, 제 얘기하는 소리가 들렸어요. 무시하려고 했는데, 그 뒤로 점점 더 자주 들렸어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "아무래도 그 소리요. 집에서도 들리고, 어디서 들리는 건지 모르니까요. 쉬려고 해도 불안해지고, 그러면 다른 거에 집중하기가 더 힘들어요."
+  }
+ ],
+ "C04_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "집에 있어도 자꾸 누가 제 얘기하는 소리가 들려요. 어디서 나는 건지 잘 모르겠고, 하루 보내는 게 힘들어요. 원래 연구해야 되는데, 논문이 옮겨져 있었어요. 제 동생은 버스 타고 다니는데, 버스 시간표가 바뀐 것 같아요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "아마 그 목소리요. 자꾸 무슨 얘기하는지 신경 쓰이고, 집중이 안 돼요. 그래서 학교도 잠깐 안 가고 있어요. 엄마가 우편물을 식탁에 두시는데, 그게 옮겨져서 어디 갔는지 모르겠어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 열 달 전쯤이요, 연구랑 발표가 많았을 때요. 처음엔 주로 주변에 사람이 있을 때 들렸는데, 이제는 집에서도 들려요. 잠을 못 자면 더 심해져요. 제 방 창문이 잘 안 닫혀서, 아빠가 본다고 하셨는데요. 아빠는 아침에 일하시는데, 예전엔 그랬어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "네, 저만 들리는 것 같은데 누가 제 얘기하는 소리가 들려요. 어디서 나는지 잘 모르겠고, 가끔 누가 저를 보고 있는 것 같아요. 가족들은 아무 소리도 안 들린대요. 동생 방이 제 방 옆인데, 신발은 아래층에 두고 다녀요. 신발이 길 막아서, 엄마가 옮기셨어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네, 요즘은 별로 하는 것도 없고, 친구들도 잘 안 만나요. 친구들이 제 얘기하는 것 같아서 걱정돼요. 지난주에 친구가 문자 보냈는데, 핸드폰 충전이 필요했어요. 충전기는 아마 부엌에 있었던 것 같아요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "집중이 잘 안 되고, 자꾸 멈추고 소리 듣게 돼요. 연구도 못 따라가서 학교 휴학했어요. 집에서는 방에만 많이 있어요. 동생이 아침에 부엌 쓰니까, 그릇이 가끔 그대로 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 늦게 일어나서 토스트 먹었어요. 또 누가 얘기하는 소리가 들려서 방에 좀 있었어요. 엄마는 장 보러 가셨는데, 우유는 이미 있었어요. 오후에 뭐 좀 읽으려고 했고, 지난주에 버스가 늦었어요. 자기 전에 TV 조금 봤던 것 같아요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 방에 있는데 누가 제 얘기하는 소리가 들렸어요. 확인하려고 나갔는데, 엄마는 아무 소리도 못 들으셨대요. 확실하지 않아서 두 번 물어봤던 것 같아요. 엄마는 밥 짓고 계셨고, 냄비가 예전이랑 달랐어요. 동생은 약속이 있었던 것 같은데, 시간이 바뀌었어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 소설 읽거나 친구들이랑 커피 마시러 나가는 거 좋아했어요. 요즘은 집중이 안 돼서 잘 안 해요. 학교 근처 카페도 영업시간이 바뀌었어요. 수업은 주로 오후였는데, 기차가 붐벼요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "어제 엄마랑 학교 다시 갈지 얘기했어요. 아직 준비가 안 됐다고 했고, 엄마는 약 먹는지 물어보셨어요. 약병은 책상 위에 있는데, 옛날 노트 옆에 있어요. 책상은 원래 창문 옆이었는데, 거기 너무 추웠어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 한 열 달 전쯤, 학교가 많이 힘들어질 때쯤 시작됐어요. 처음엔 그렇게 자주 들리진 않았어요. 발표는 화요일이었던 것 같은데, 그 방은 보통 잠겨 있었어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리가 제일 신경 쓰여요. 무슨 얘기하는지 계속 생각나고, 아무것도 잘 못 하겠어요. 어디서 나는 건지 모르겠어요. 엄마가 장 볼 거 적으라고 하셨는데, 계란은 이미 있었어요. 냉장고 뒤쪽에 있었어요."
+  }
+ ],
+ "C05_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이 벽 너머로 계속 저에 대해 얘기해요. 잠을 못 자겠어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "잠을 못 자는 거요. 계속 그 사람들이 저에 대해 얘기하는 걸 듣게 돼요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 두 달 전부터 더 심해졌어요. 전에도 들리긴 했는데, 요즘은 잠을 더 못 자겠어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "이웃들이 제가 혼자 있을 때도 제가 뭘 하는지 아는 것 같아요. 엄마는 그 사람들이 얘기하는 걸 못 듣는 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 거의 집에만 있고, 뭘 하고 싶은 마음도 별로 없어요. 사람들도 좀 피하게 돼요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "계속 피곤하고, 집중도 잘 안 돼요. 거의 집에만 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "집에 있었어요. 피곤해서 거의 앉아만 있었고요. 저녁에는 또 이웃들 소리가 들려서 잠을 잘 못 잤어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 밤에 방에서 자려고 했는데, 벽 너머로 이웃들이 저에 대해 얘기하는 소리가 들렸어요. 계속 듣고 있어서 잠을 못 잤어요. 저를 알고 있는 것 같은 느낌이었어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구 몇 명이랑 시간 보내곤 했어요. 그래도 원래 좀 조용한 편이었어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 엄마랑 얘기했어요. 다툼이 좀 있었고, 그 뒤로 좀 신경이 예민해졌어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 제가 23살쯤에 시작됐어요. 잠을 못 자는 건 최근 몇 달 사이에 더 심해졌고요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "이웃들이 얘기하는 거요. 계속 듣게 되고, 잠을 전혀 못 자겠어요."
+  }
+ ],
+ "C05_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "동생이 병원에 와보라고 해서 왔어요. 동생이 제가 말할 때 따라가기 힘들다고, 자꾸 다른 얘기로 새는 것 같다고 하더라고요. 저도 요즘 일할 때 집중이 잘 안 돼서, 지금은 휴직 중이에요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "아무래도 일을 쉬고 있는 게 제일 힘든 것 같아요. 예전에는 매일 뭘 해야 하는지 알았는데, 요즘은 그걸 잘 못 따라가겠어요. 그리고 가끔 회사 사람들이 저를 지켜보는 것 같은 느낌이 들어서 더 힘들어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "회사에서 사람들이 저를 지켜보는 것 같다는 느낌은 한 3년 전쯤부터 시작됐어요. 한동안 좀 나아졌었는데, 최근 몇 달 동안 일이 더 바빠지고 근무 시간도 계속 바뀌었거든요. 잠도 잘 못 자고, 그러다 보니까 또 실수도 하게 되고요. 주문서들이 다 비슷하게 보여서, 사람들이 계속 왔다 갔다 하고... 그래서 더 자주 지켜보는 것 같은 느낌이 들었어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "음... 가끔 아무도 못 듣는 소리가 들릴 때가 있어요. 어디서 나는 소리인지 잘 모를 때도 있고요. 잠을 잘 못 자면 더 그런 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 요즘은 밖에 나가거나 친구들 만나는 것도 별로 내키지 않아요. 동생이 저랑 얘기할 때 따라가기 힘들다고 해요. 저도 설명하려고 하는데, 얘기하다가 다른 생각이 들어서... 그러면 동생이 아까 무슨 얘기했냐고 물어봐요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "주문서도 잘 못 따라가고, 회사에서 사람들하고 얘기하는 것도 힘들어서 지금 휴직 중이에요. 집에서는 거의 혼자 지내요. 동생이 잠 자라고, 약 챙겨 먹으라고 자주 얘기해주는데, 가끔은 내가 꼭 약을 먹어야 하나 싶기도 해요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 일어나서 뭐 좀 먹고, 거의 집에만 있었어요. 뭘 좀 하려고 했는데, 자꾸 까먹고... 예전에는 주문서가 다 제자리에 있어서 쉬웠는데. 나중에 동생이 집에 와서 잠깐 얘기했어요. 밖에는 안 나갔어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "휴직하기 전에 회사에서, 상사가 주문서 실수했다고 지적한 적이 있어요. 라벨을 보면서 어디서 잘못됐는지 찾으려고 했는데, 자꾸 딴 생각이 들어서 집중이 안 됐어요. 뒤에서 사람들이 계속 움직이고 있어서, 누가 저를 보는 것 같은 느낌도 들고요. 라벨에 숫자가 다 적혀 있는데, 잠을 못 자면 숫자도 잘 안 보여요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 가끔 친구들이랑 만나서 그냥 같이 시간 보내곤 했어요. 요즘은 밖에 나가고 싶은 마음이 별로 없어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "동생이 저한테 회사 일에 대해 물어봤고, 저는 실수한 거 설명하려고 했어요. 그러다가 회사 사람들 얘기로 넘어가서, 누가 저를 보는 것 같다고 얘기했거든요. 동생은 무슨 말인지 잘 모르겠다고 했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "사람들이 저를 보는 것 같다는 느낌은 한 3년 전, 제가 스물여덟 살쯤에 시작됐어요. 일을 쉬게 된 건 더 최근이고요. 최근 몇 달 사이에 더 힘들어져서 휴직하게 됐어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "아무래도 일을 쉬고 있는 게 제일 큰 것 같아요. 집중도 잘 되고, 사람들하고 얘기할 때 헷갈리지 않고 다시 일하고 싶어요. 동생이 계속 뭘 챙겨줘야 하는 것도 싫고요."
+  }
+ ],
+ "C05_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "제 동생이 제가 하는 말을 잘 못 알아듣겠다고 해서요. 저도 요즘 일을 못 나가고 있는데, 뭔가 자꾸 놓치고, 음, 거기서 누가 저를 지켜보는 것 같았거든요. 근무 시간도 계속 바뀌고요. 동생이 열쇠는 있는데, 저는 보통 버스를 타고 다녔어요. 근데 시간표가 바뀐 것 같아요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "일을 못 나가는 게 제일 힘든 것 같아요. 다시 나가고 싶은데, 집중이 잘 안 되고, 가끔 아무도 없는데 누가 말하는 소리가 들릴 때가 있어요. 동생은 아침에 일찍 일어나요. 박스를 내보내야 하는데, 그걸 또 바꿔서 어디에 목록을 뒀는지 모르겠어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 3년 전쯤부터 말이 좀 꼬이기 시작했던 것 같아요. 최근 몇 달 사이에 더 심해졌고요. 일이 바빠지고 잠도 잘 못 자고, 약도 자꾸 까먹고요. 약 먹으면 졸린데, 근무 시간도 계속 바뀌었어요. 동생은 자기 방이 따로 있는데, 문이 잘 안 닫힐 때도 있어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "가끔 목소리가 들리는데, 동생은 안 들린대요. 회사에서도 누가 저를 지켜보거나 제 얘기를 하는 것 같았어요. 사무실이 2층에 있는데, 예전엔 불을 켜놓고 갔었어요. 그때는 근무표가 달랐던 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네, 요즘은 뭘 하고 싶은 마음이 별로 없어요. 거의 집에만 있고, 사람들하고 얘기하는 것도 힘들어요, 자꾸 놓쳐서요. 동생이 가끔 장도 봐요. 가게가 일찍 닫는데, 화요일이라고 했던 것 같아요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "지금은 일도 안 하고, 밖에도 잘 안 나가요. 뭘 하는지 기억하기도 힘들고, 가끔 목소리도 들려요. 동생이 이것저것 챙겨줘요. 동생은 근무 시간이 다르고, 부엌 불이 또 켜져 있었어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 늦게 일어나서 뭐 좀 먹었어요. 거의 집에만 있었고, TV도 좀 봤는데 잘 이해가 안 됐어요. 동생이 나중에 들어왔고요. 장 본 얘기를 했는데, 진열대를 옮겼다고 했던 것 같아요. 언제 잤는지는 기억이 안 나요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 동생이 저보고 가게에 다녀오라고 했어요. 갔는데 뭘 사야 하는지 까먹어서 전화했어요. 동생이 좀 짜증난 것 같았는데, 괜찮다고 했어요. 회사에서는 전화가 자주 울렸고, 제 책상도 옮겼어요. 번호가 그대로였는지는 모르겠어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 축구도 보고, 핸드폰으로 게임도 했어요. 요즘은 잘 안 해요. 동생도 축구 좋아하는데, 주말에 일할 때도 있어요. 근무표가 바뀌어서, 버스카드도 새로 만들었어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "동생이 며칠 전에 약 먹었냐고 물어봤어요. 제가 까먹었다고 했는데, 어차피 먹으면 졸려서요. 동생은 아침에 일찍 일어나야 해요. 항상 먼저 전화하는 건 아니고, 전화기가 부엌에 있었어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "뭔가를 놓치기 시작한 건 한 3년 전쯤이었던 것 같아요. 최근 몇 달 사이에 더 심해져서 일을 그만두게 됐고요. 그때는 근무표가 달랐어요. 동생은 차가 있는데, 저는 대부분 버스를 탔어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "일을 못 나가는 게 제일 큰 것 같아요. 다시 나가고 싶은데, 자꾸 놓치고 회사에서 누가 저를 지켜보는 것 같기도 해서요. 동생이 월세 자기 몫은 내고 있어요. 급여일도 한 번 바뀌었는데, 번호를 어딘가에 적어놨던 것 같아요."
+  }
+ ],
+ "C06_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이 벽 너머로 제 말을 듣고 있어요. 제가 하는 모든 일에 대해 얘기하고… 무서워요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "계속 그 소리가 들리는 게 제일 힘들어요. 집에 있어도 벗어날 수가 없는 것 같아요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "스물다섯 살쯤부터 사람들이 제 행동에 대해 얘기하는 소리가 들리기 시작했어요. 한동안은 좀 조용해졌는데, 최근 몇 달 사이에 이웃들이 더 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "제가 혼자 있을 때도 이웃들이 제가 뭘 하는지 얘기하는 소리가 들려요. 제 동생은 그런 소리 못 듣는 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 밖에 잘 안 나가요. 집안일도 미루고 있어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "가끔 밤새 듣고 있어요, 무슨 뜻인지 알아내려고요. 그러면 피곤해서 할 일을 잘 못 하겠어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 늦게 일어났어요. 하루 종일 거의 집에만 있었고, 별로 한 게 없어요. 저녁에는 또 그 소리가 들려서 한참 듣고 있었어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "몇 달 전에 이웃이랑 다툰 적이 있었어요. 그 뒤로 듣는 게 더 심해졌어요. 집에 있는데도 계속 그 사람들이 제가 뭘 하는지 얘기하는 소리가 들려요. 무슨 뜻인지 계속 생각하게 돼요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 규칙적으로 생활하는 거, 일하러 가고 몇몇 사람이랑 만나는 거 좋아했어요. 지금은 별로 하는 게 없어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 동생이랑 장보는 얘기했어요. 가끔 동생이 도와줘요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "그 목소리는 스물다섯 살쯤에 시작됐어요. 이웃들이 벽 너머로 듣는 건 최근 세 달 사이에 더 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "이웃들이 듣고 있다는 게 제일 힘들어요. 집에서도 편하게 못 쉬겠고, 그냥 그만됐으면 좋겠어요."
+  }
+ ],
+ "C06_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "제가 요즘 말을 하다가 자꾸 놓치고, 특히 일 설명할 때 더 그래요. 마감이 계속 쌓이고, 집에서 못 한 일들도 자꾸 생각나고요. 점점 밀려서, 감당하기가 힘들어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "아마 일 끝내는 게 제일 힘든 것 같아요. 앉아서 하려고 하면, 뭘 하고 있었는지 자꾸 잊어버려요. 마감은 계속 오고, 목소리도 요즘 더 무시하기 힘들어졌어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "목소리는 8년 전, 제가 서른한 살 때쯤 시작됐어요. 치료받으면서 좀 조용해졌었는데, 최근 한 3개월 정도 다시 무시하기 힘들어졌어요. 그때쯤 일 마감도 한꺼번에 몰렸고, 잠도 잘 못 잤어요. 생각도 더 자주 끊기고요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "음, 혼자 있을 때 저에 대해 비난하는 목소리가 들려요. 그리고 이웃들이 저를 지켜보는 것 같기도 한데, 배우자는 그런 거 못 느끼는 것 같아요. 요즘은 그런 생각을 더 떨치기 힘들어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "뭔가 시작하는 게 힘들어요, 간단한 집안일도요. 배우자가 도와줘서 고맙긴 한데, 제가 한 걸 설명하려고 하면 또 말이 끊겨요. 그리고 이웃들한테도 불편한 느낌이 들어요, 저를 지켜보는 것 같아서요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "일이 더 오래 걸리고, 마감도 놓쳐서 수입도 줄었어요. 집에서는 설거지 생각하다가 또 프로젝트 생각나고, 그리고... 무슨 말 하려고 했는지 잘 모르겠어요. 배우자가 집안일 더 많이 도와주고 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "아침에 일어나서 디자인 작업하려고 했는데, 뭘 해야 하는지 자꾸 놓쳤어요. 집안일도 있었고—설거지였던 것 같은데—계속 마감 생각만 났어요. 나중에 배우자가 도와줬고요. 저녁쯤엔 피곤했는데, 그래도 진정이 잘 안 됐어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "얼마 전에 배우자한테 디자인 일 어디까지 했는지 설명하려고 했어요. 클라이언트가 원하는 변경사항 얘기하다가, 또 다른 마감이랑 부엌 설거지가 생각났어요. 그래서 무슨 말 하고 있었는지 기억이 안 나서 멈췄어요. 배우자가 기다렸다가 다시 천천히 물어봤고요. 좀 창피했어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전엔 그림 그리는 걸 많이 했어요, 어릴 때부터요. 혼자서 하는 게 좋았어요. 그래서 디자인 공부도 했는데, 요즘은 일은 좀 달라요, 마감도 많고 그래서요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 배우자랑 디자인 일 마감이 밀린 거 얘기한 게 기억나요. 변경해야 할 부분 설명하려고 했는데, 또 다른 마감 생각이 나서 집중이 안 됐어요. 배우자가 다시 천천히 물어봤어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "일 따라가는 게 많이 힘들어진 건 한 3개월 전쯤, 마감이 한꺼번에 몰렸을 때예요. 목소리는 훨씬 전에, 서른한 살 때 시작됐는데, 요즘 다시 커졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "생각이 자꾸 끊기는 게 제일 큰 것 같아요. 일을 제대로 설명 못 하니까 더 밀리고요. 목소리도 집중을 더 어렵게 만들고요. 이렇게 계속 일 못 할까 봐 걱정돼요."
+  }
+ ],
+ "C06_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "요즘 일 따라가는 게 힘들어서요, 남편이 병원 가보라고 해서 왔어요. 약도 몇 번 빼먹었고, 혼자 있을 때 목소리가 더 무시하기 힘들어졌어요. 일도 늦어지고, 자꾸 확인하는 것 같아요. 복도 불도 또 켜져 있었는데, 누가 그거 전기세 내는지 모르겠어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "요즘은 일하는 게 제일 힘든 것 같아요. 뭔가 시작하면 계속 놓치고, 목소리가 제가 잘못하고 있다고 해요. 남편이 집안일을 더 많이 해주고 있어요. 이웃들도 자주 있고, 고지서가 월말에 와요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "목소리는 한 8년 전쯤부터였던 것 같아요. 최근 3개월 동안 더 힘들어졌고, 일이 더 밀리고 있어요. 마감이 몇 개 겹쳤는데 약도 자꾸 까먹었어요. 약 먹으면 졸리고, 이웃이 이제 차도 있어요. 어제도 차가 거기 있었는데, 부엌은 아직도 청소해야 돼요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "혼자 있으면 누가 저를 비난하는 소리가 들리는데, 남편은 그런 거 안 들린대요. 이웃들도 저를 지켜보는 것 같아요. 밖에 뭔가 바꾼 것 같고, 일 파일은 노트북에 있어요. 그거 정리해야지 하면서도 계속 미뤄요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 일 시작할 마음이 잘 안 생기고, 고객이랑 얘기하는 것도 힘들어요. 남편이 도와주긴 하는데, 이웃들 때문에 걱정돼요. 문 근처에 뭔가 옮겨놨고, 비누도 더 사야 돼요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "일이 훨씬 오래 걸리고, 그래서 돈도 좀 잃었어요. 남편이 집안일을 더 많이 해요. 혼자 있으면 목소리 때문에 집중이 안 되고, 이웃들이 저를 보는 것 같아서 걱정돼요. 창문도 닦아야 하는데, 비 온다고 했어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 일어나서 디자인 작업하려고 했는데, 계속 뭘 하고 있는지 놓쳤어요. 남편이 점심을 해줬던 것 같고, 남편 나가니까 목소리가 들렸어요. 이웃들도 있었고, 마감은 이미 지났어요. 밤에 약 먹었어요. 그거 먹으면 졸리고, 우유도 더 사야 돼요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 고객이 전화해서 아직 끝내지 못한 일에 대해 물어봤어요. 어디까지 했는지 설명하려다가 놓쳤고, 그분이 좀 짜증난 것 같았어요. 그 뒤에 노트북으로 다시 돌아갔는데, 목소리가 제가 망쳤다고 했어요. 남편이 고지서 비밀번호 갖고 있는데, 지난달에 그게 바뀐 것 같아요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 일 말고도 그냥 그림 그리는 걸 좋아했어요. 가끔은 그냥 구경하러 가게도 갔고요. 요즘은 남편이 주로 장을 보고, 이웃들은 거의 매일 아침에 배달이 와요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "어젯밤에 남편이 프로젝트에 대해 물어봤어요. 뭐가 남았는지 말하려다가 자꾸 전에 한 말을 까먹었어요. 남편이 저녁 도와주겠다고 했고, 프라이팬은 아직 싱크대에 있었어요. 쓰레기통은 목요일에나 가져가요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "일이 잘 안 되기 시작한 건 한 3개월 전부터 더 심해졌어요. 목소리는 그 전부터 몇 년 있었고, 약은 침실에 있었어요. 남편이 지난주에 침대 시트 갈았어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "일을 제대로 못 하는 게 제일 중요한 것 같아요, 자꾸 밀리고 수입도 줄어서요. 목소리도 방해되고, 이웃들이 저를 보는 것 같다는 생각도 계속 들어요. 남편이 도와주고 있는데, 남편 폰도 충전해야 돼요."
+  }
+ ],
+ "C07_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이 벽 너머로 저에 대해 얘기하고 있어요. 점점 더 심해지고 있어서, 그냥 그만됐으면 좋겠어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "그 사람들이 제가 뭘 하는지 얘기하는 거 듣는 게요. 집에 있어도 더 이상 편하지가 않아요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "처음 목소리 들은 건 한 스물셋쯤이었어요. 한동안 좀 조용해졌다가, 최근 한 6주 정도는 더 커졌어요. 이제는 이웃들이 저를 지켜보고 있는 것 같아요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "제가 혼자 방에 있어도 이웃들이 제가 뭘 하는지 얘기하는 소리가 들려요. 엄마는 아무 소리도 안 들린다고 해요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "방에만 많이 있어요. 가끔은 샤워나 밥도 못 챙겨 먹겠고요. 사람들하고도 별로 얘기 안 해요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "잠도 잘 못 자고, 거의 방에만 있어요. 뭘 하기가 힘들어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 아침에 거의 방에만 있었어요. 간단한 거 먹고, 계속 방에 있었어요. 엄마가 저 보러 오셨어요. 이웃들 얘기 소리가 들려서, 밤에도 진정이 잘 안 됐어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "방에 있었는데, 벽 너머로 이웃들이 제가 뭘 하는지 얘기하는 소리가 들렸어요. 멈추고 들어봤는데 계속 얘기하더라고요. 엄마는 아무 소리도 안 들린대요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구들이랑 좀 놀았어요. 지금은 별로 안 해요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "엄마가 저보고 샤워하라고 하셨어요. 엄마가 계속 저를 챙기셔서 좀 짜증났어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 제가 스물셋쯤에 시작됐어요. 벽 너머로 이웃들이 얘기하는 건 최근 6주가 더 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리요. 그 사람들이 저에 대해 얘기하는 게 들려서, 집에 있어도 편하지가 않아요."
+  }
+ ],
+ "C07_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "부모님이 걱정하셔서 오라고 하셨어요. 이웃들이 저를 지켜보는 것 같고, 가끔 사람들이 저에 대해 얘기하는 소리가 들려요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "아무래도 사람들이 저를 지켜보는 것 같다는 느낌이요. 그래서 밖에 나가는 게 힘들어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 네 달 전쯤부터요. 그때부터 더 예민해졌고, 밖에도 잘 안 나가게 됐어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "가끔 혼자 있을 때 목소리가 들려요. 저를 비난하는 소리인데, 눈에 보이는 사람은 없어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 의욕도 별로 없고, 친구들한테도 거의 답장 안 해요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "집에 더 많이 있고, 취업 준비도 집중이 잘 안 돼요. 평범한 일도 더 힘들게 느껴져요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "거의 집에만 있었어요. 구인 공고 좀 봤는데 오래 집중 못 했어요. 부모님이랑 밥 먹고 저녁에는 방에 있었어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 밖에서 누가 속삭이는 소리를 들었어요. 무슨 말인지는 잘 안 들렸는데, 저 얘기하는 것 같았어요. 긴장돼서 집에만 있었어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구들이랑 시간 보내곤 했어요. 요즘은 거의 안 만나요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "부모님이 취업 준비 어떻게 되고 있냐고 물어보셨어요. 구인 공고 좀 봤다고만 하고, 많이 지원은 못 했다고 했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "이웃들이 저를 지켜보는 것 같다는 느낌이 네 달 전쯤부터 시작됐어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "지켜보는 느낌이요. 그게 제일 긴장되고, 밖에 나가는 게 불편해져서요."
+  }
+ ],
+ "C07_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "사람들이 저를 보고 있는 것 같아요. 그리고, 음, 가끔 저에 대해 얘기하는 소리도 들려요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "사람들하고 같이 있는 게 제일 힘들어요. 계속 저에 대해 얘기하는 것 같아서요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "몇 달 전이요. 한 네 달쯤? 점점 사람들하고 같이 있는 게 더 힘들어졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "가끔 사람들이 저에 대해 얘기하는 소리가 들려요. 저 혼자 있을 때도요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 뭘 하고 싶은 마음이 별로 없어요. 거의 집에만 있어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "밖에 잘 안 나가요. 그리고 취업도 예전만큼 안 해요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 늦게 일어났어요. 거의 방에만 있었고요. 저녁은 부모님이랑 먹었어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "밖에서 누가 속삭이는 소리가 들렸어요. 저에 대해 얘기하는 것 같아서 다시 집에 들어갔어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 게임도 하고, 가끔 친구들이랑 나가기도 했어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "엄마가 취업 얘기하셨어요. 저한테 어디 지원했냐고 물어보셨는데, 아무 데도 안 했다고 했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "한 네 달 전쯤이요. 그때부터 사람들하고 같이 있는 게 힘들어졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "누가 저를 보는 것 같은 느낌이요. 그게 제일 힘들어서 밖에 나가기 어렵거든요."
+  }
+ ],
+ "C08_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이 또 제 벽을 통해서 메시지를 보내고 있어요. 집에 있으면 안전하지가 않아서요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "주로 목소리요. 그리고 안전하지 않아서 잠을 잘 수 없는 거요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "처음 목소리를 들은 건 제가 20대 때였어요. 한동안 좀 조용해졌었는데, 최근 몇 달 사이에 다시 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "벽을 통해서 오는 메시지요. 제 동생은 그걸 못 듣는 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "거의 집에만 있어요. 뭘 하기가 힘들고, 사람들하고 있으면 불안해요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "커튼을 계속 닫아놓고, 잠도 잘 못 자요. 어떤 날은 샤워도 안 해요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 거의 집에만 있었어요. 한 것도 별로 없고요. 커튼 닫아놓고 이웃들이 메시지 보내는지 계속 들었어요. 저녁쯤엔 피곤했는데 잠은 잘 못 잤어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "몇 달 전에 이웃이랑 다툰 적이 있었어요. 그 뒤로 누가 제 약에 손댄 것 같아서 걱정이 됐어요. 약이 안전한지 확신이 안 들어서, 그래서 요즘은 밤에 약을 거의 안 먹어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 가족들이랑 나들이 가는 걸 좋아했어요. 요즘은 거의 안 나가요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "동생이 전화해서 제 안부 물어봤어요. 마트에서 필요한 거 있냐고 물어봤고요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 제가 20대 중반쯤에 처음 들렸어요. 최근 3개월 동안 다시 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "이웃들이 보내는 메시지요. 그냥 제 집에서 안전하게 있고 싶고, 잠 좀 자고 싶어요."
+  }
+ ],
+ "C08_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "요즘은 뭘 하고 싶은 마음이 잘 안 들어요. 가족들도 제가 말이 줄었다고 해요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "에너지가 없어서 뭘 하는 게 제일 힘든 것 같아요. 집에만 주로 있어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 세 달 전쯤부터요. 천천히 그렇게 됐고, 그때부터 점점 덜 하게 됐어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "아니요, 그런 건 없는 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 뭘 하고 싶은 마음이 잘 안 들어요. 사람들하고 얘기하는 것도 피곤해서 그냥 혼자 있는 편이에요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "아직은 출근은 하지만, 집에서는 거의 그냥 앉아만 있어요. 산책도 잘 안 나가요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "아침에 일어나서 밥 먹었어요. 하루 종일 집에 있으면서 그냥 앉아 있었어요. 저녁 먹고 잤어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "잘 모르겠어요. 딱히 생각나는 건 없어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 프로그램도 보고, 짧게 산책도 했어요. 요즘은 그런 거 잘 안 해요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "가족이 산책 나가보라고 했어요. 그 외에는 잘 기억이 안 나요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "한 세 달 전쯤이었던 것 같아요. 점점 그렇게 됐어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "뭘 하고 싶은 마음이 없는 게 제일 큰 것 같아요. 집에서 그냥 앉아 있는 시간이 많아요."
+  }
+ ],
+ "C08_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "요즘 말을 잘 안 하게 됐어요. 그리고 이제는 별로 하는 것도 없고요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "잘 모르겠어요. 그냥 뭔가 하려고 하는 게 힘들어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 세 달 전쯤이요. 점점 더 심해진 것 같아요, 천천히요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "딱히 없어요, 아니요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 뭘 하고 싶은 마음이 별로 없어요. 말도 더 적게 하게 되고요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "거의 집에만 있어요. 그래도 일은 나가요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "일어나서 아침 먹었어요. 거의 집에만 있었고요. 그 외에는 잘 기억이 안 나요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "딱히 없어요. 생각나는 게 없어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 TV도 더 많이 봤고요. 가끔 산책도 했어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "엄마랑 얘기했어요. 그냥 저녁 뭐 먹을지 그런 거였던 것 같아요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "한 세 달 전쯤이요, 아마."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "뭘 안 하게 되는 거요. 그냥 힘이 없어요."
+  }
+ ],
+ "C09_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이 벽 너머로 계속 저에 대해 얘기해요. 밤새 듣느라 잠을 못 자서 너무 피곤해요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "집에서 그 소리 듣는 게요, 특히 밤에요. 잠을 전혀 못 자겠어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "그게 몇 년 전, 제가 스물네 살쯤에 시작됐어요. 약 먹으면서 좀 조용해졌었는데, 최근 한 6주 정도 다시 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "이웃들이 벽 너머로 저에 대해 얘기하는 소리가 들려요. 제 동생은 그 소리 못 듣는 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "거의 집에만 있어요. 뭘 하기가 힘들고, 샤워도 잘 못 하겠어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "밤새 듣느라 너무 피곤해요. 집안일도 쌓이고, 밖에도 잘 안 나가요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "아침에 일어났을 때부터 피곤했어요. 거의 집에만 있었고, 그냥 앉아만 있었어요. 저녁에는 또 그 소리가 들렸어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 집에 있는데 이웃들이 벽 너머로 저에 대해 얘기하는 소리가 들렸어요. 무슨 말 하는지 들으려고 밤새 깨어 있었어요. 다음 날 너무 지쳤어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 TV도 보고 친구들이랑도 좀 만났어요. 지금은 거의 혼자 있어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "지난주에 동생이 집에 왔었어요. 저한테 어떻게 지내는지, 잠은 자는지 물어봤어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "그 목소리가 처음 들리기 시작한 건 제가 스물네 살쯤이었어요. 최근 6주 동안 다시 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "이웃들이 저에 대해 얘기하는 게요. 밤마다 계속 듣게 되고, 그래서 너무 지쳐요."
+  }
+ ],
+ "C09_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "요즘 낮에 별로 하는 게 없어요. 말도 잘 안 하게 되고요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "뭔가를 하려고 하는 게 제일 힘든 것 같아요. 거의 집에만 있어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 2년 전쯤부터요. 최근 6개월 사이에 더 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "가끔 아직도 목소리가 들리긴 하는데, 무슨 말 하는지는 잘 모르겠어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "의욕이 별로 없어요. 친구들이랑도 좀 멀어진 것 같아요. 제가 먼저 연락을 잘 안 하니까요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "거의 집에만 있고, 별로 하는 게 없어요. 회사도 휴직 중이에요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 일어나서 아침 먹고, 거의 집에서 그냥 있었어요. 저녁은 부모님이랑 먹고, 그 다음에 잤어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "회사에서 손님이랑 얘기할 때가 기억나요. 집중이 잘 안 되고, 무슨 말을 해야 할지 모르겠더라고요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구들이랑 더 많이 어울렸어요. 그냥 같이 놀고 그랬어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "엄마가 저한테 어떻게 지내냐고 물어봤어요. 저는 그냥 오늘 별로 한 게 없었다고 했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "뭔가 하기가 힘들어진 건 2년 전쯤부터예요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "뭔가를 못 하겠는 게 제일 큰 것 같아요. 그게 좀 의욕이 꺾여서요."
+  }
+ ],
+ "C09_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "딱히 한 게 없어서요. 가족이 병원에 가보라고 해서 왔어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "뭔가를 하기가 힘든 거요, 아마도."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "몇 년 전부터요. 요즘 더 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "가끔 목소리가 들려요. 근데 또렷하진 않아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 뭘 하고 싶은 마음이 별로 없어요. 사람들이랑도 잘 안 얘기해요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "거의 집에만 있어요. 지금은 일도 안 하고 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "늦게 일어났어요. TV 좀 보고, 저녁 먹었어요. 그게 다예요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "엄마랑 같이 가게에 갔어요. 사람이 많았어요. 빨리 나가고 싶었어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전엔 영화 봤어요. 가끔 친구들이랑도 놀았고요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "엄마가 약 먹었냐고 물어봤어요. 먹었다고 했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "한 2년 전쯤이요, 아마."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "아무것도 안 하는 거요. 일하던 게 그리워요."
+  }
+ ],
+ "C10_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "음… 이웃들이 벽을 통해서 메시지를 보내고 있어요. 무섭고, 집중이 안 돼요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "목소리요, 아마도. 집중이 힘들고, 이웃들이 뭘 원하는지 모르겠어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "목소리가 들리기 시작한 건 한 열 달 전쯤이에요. 한동안 좀 조용해졌다가, 최근 6주 동안 다시 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "벽을 통해서 오는 메시지요. 엄마는 못 듣는 것 같아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "네. 뭔가 시작하는 게 힘들어요, 옷 입는 것도요. 그리고 사람들도 피하게 돼요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "집중이 잘 안 되고, 집안일도 너무 힘들게 느껴져요. 거의 혼자 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "거의 집에만 있었어요. 아침에 일어나기도 힘들었고, 나중에는 계속 벽 너머로 이웃들 소리가 들렸어요. 음… 죄송한데, 그 외에는 잘 기억이 안 나요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "집에 있었는데, 벽을 통해서 목소리가 들렸어요. 제가 뭘 하는지에 대해 말하는 것 같았어요. 다른 데 집중하려고 했는데… 힘들었어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구 몇 명이랑 시간 보내곤 했어요. 요즘은 거의 안 만나요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "엄마가 저한테 어떻게 지내냐고 물어봤어요. 이웃들 얘기했는데… 엄마는 못 듣는 것 같아요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 한 열 달 전쯤에 시작됐어요. 제가 뭘 하는지에 대해 말했어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리요. 무섭고, 목소리가 들리면 제대로 생각을 못 하겠어요."
+  }
+ ],
+ "C10_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "오늘은 경과 확인하러 왔어요. 다시 학교에 다니고 있는데, 지금은 꽤 잘 지내고 있지만, 혹시 또 일이 많아지면 어떻게 될지 걱정돼서요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "요즘 제일 힘든 건 학교에서 자신감을 다시 쌓는 거 같아요. 수업을 좀 줄여서 듣고 있긴 한데, 그래도 스트레스가 너무 많아지거나 잠을 잘 못 자면 또 아플까 봐 걱정돼요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "학교에 다시 돌아오면서 그런 걱정이 더 생겼어요. 한 2년 전쯤 아팠을 때도 학교 스트레스랑 잠을 잘 못 잔 게 원인이었거든요. 그때보다는 많이 좋아졌고, 수업도 줄여서 듣고 있어서 괜찮은데, 그래도 너무 무리할까 봐 좀 불안해요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "아니요, 최근에는 없어요. 2년 전쯤에는 목소리가 들리거나, 반 친구들이 저를 지켜보는 것 같았는데, 지금은 그런 건 없어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "공부는 따라가고 있는데, 가끔은 좀 더 힘을 내야 할 때도 있어요. 사람들하고는 다시 좀 편해지고 있는데, 친구들이랑 자신감은 아직 다시 쌓는 중이에요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "수업도 듣고, 규칙적으로 생활하려고 하고 있어요. 근데 혹시 내가 너무 무리하는 건 아닌지 걱정하는 시간이 좀 있어요. 사람들 만나는 것도 아직은 좀 조심스럽긴 한데, 점점 나아지고 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "음, 아침에 일어나서 밥 먹고, 학교 과제 좀 했어요. 그 다음엔 집에서 가족이랑 있었고, 저녁 먹고, 평소처럼 자려고 했어요. 그냥 조용한 하루였어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 과제하다가 시간이 부족한 거 아닌가 걱정이 됐었어요. 그래서 잠깐 쉬고, 해야 할 일 정리해서 계획을 세웠어요. 그때 좀 진정이 돼서 다시 할 수 있어서 기억에 남아요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 친구들이랑 같이 시간 보내는 걸 좋아했어요. 같이 공부하거나 그냥 놀기도 했고요. 좀 조용한 편이긴 했는데, 편한 소수 친구들이랑 있는 게 좋았어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 엄마랑 학교 생활에 대해 얘기했어요. 일이 좀 많아서 걱정된다고 했더니, 엄마가 한 번에 하나씩 하면 된다고 얘기해줬어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "학교 생활 걱정은 휴학하고 다시 돌아왔을 때부터 본격적으로 생겼어요. 아팠던 건 2년 전쯤, 한창 바쁘고 잠도 잘 못 자던 학기였어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "학교 스트레스를 잘 관리해서 잠에 영향 안 주는 게 제일 중요한 것 같아요. 예전에 정말 힘들었어서, 다시 그렇게 되고 싶지 않아요."
+  }
+ ],
+ "C10_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "대학교 다시 다니기 시작해서 경과 확인하러 왔어요. 많이 좋아지긴 했는데, 학교가 또 너무 힘들어지면 스트레스 관리가 잘 될지 조금 걱정돼서요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "아무래도 학교 따라가면서 너무 스트레스 받거나 잠 못 자지 않으려고 하는 게 제일 힘든 것 같아요. 다시 안 좋아질까봐 걱정돼요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "처음 힘들었던 건 한 2년 전쯤, 엄청 힘든 학기였고 잠도 거의 못 잤을 때였어요. 작년부터는 많이 나아졌는데, 다시 학교 다니기 시작하니까 또 힘들어질까봐 걱정이 남아 있어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "요즘은 없어요. 예전에는 제가 하는 일에 대해 누가 말하는 소리가 들렸었는데, 그게 병 때문이었다는 건 이제 알아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "딱히 없어요. 수업도 잘 따라가고 가족이랑도 괜찮아요. 가끔 학교 때문에 걱정은 좀 해요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "수업도 잘 듣고 잠도 규칙적으로 자려고 해요. 걱정이 가끔 신경 쓰이긴 하는데, 해야 할 일 못 하거나 그런 건 없어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 일어나서 아침 먹고 학교 과제 좀 했어요. 그 다음에 공부 좀 더 하고 가족이랑 시간도 보냈어요. 평소처럼 자려고 했어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 과제가 몰아서 몇 개 있었는데, 밀릴까봐 걱정이 됐어요. 그래서 조금씩 나눠서 하기로 계획 세우고 잠도 꼭 챙기려고 했어요. 그게 도움이 됐어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 책 읽거나 친구들이랑 시간 보내는 거 좋아했어요. 요즘도 학교 안 바쁠 때는 가끔 해요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "네, 엄마랑 수업 얘기하면서 과제 양이 괜찮은지 얘기했어요. 엄마가 너무 늦게까지 공부하지 말라고 하셨어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "2년 전쯤, 힘든 학기였고 잠도 거의 못 잘 때였어요. 그때부터 힘들어지기 시작했어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "아무래도 스트레스랑 잠 관리가 제일 중요한 것 같아요. 저번에 그게 너무 심해져서 많이 아팠었거든요. 다시 그러고 싶지 않아요."
+  }
+ ],
+ "C11_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이요... 저를 감시하는 것 같아요. 계속 저에 대해 얘기하는 소리가 들리고, 점점 더 심해졌어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "그 사람들이 저에 대해 얘기하는 거요. 집에 있으면 안전하지가 않아요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "예전에도 목소리가 들리긴 했어요, 스무 살 초반부터요. 근데 이웃들은... 최근 6주 동안 더 심해졌어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "이웃들이 저에 대해 얘기하는 소리가 들려요, 다른 사람들은 못 듣는 것 같은데요. 저를 지켜보는 것 같기도 해요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "거의 집에만 있어요. 작은 집안일도 시작하기 힘들고, 사람들 만나는 것도 별로 안 하고 싶어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "밖에 잘 안 나가고, 잠도 잘 못 자요. 언니가 장보는 거나 이런 거 도와줘요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "음, 늦게 일어났어요. 거의 집에만 있었고요. 집안일 좀 하려고 했는데 시작을 못 했어요. 또 그 사람들이 얘기하는 소리가 들렸고... 그 외에는 잘 기억이 안 나요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "집에 있었는데 또 이웃들이 저에 대해 얘기하는 소리가 들렸어요. 하던 거 멈추고 들었어요. 제가 집에서 뭘 하는지 그 사람들이 다 아는 것 같았어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 루틴 지키는 거, 일하러 가고 바쁘게 지내는 거 좋아했어요. 요즘은 거의 집에만 있어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "언니가 전화해서 저 괜찮은지 물어봤어요. 장보는 거랑 잠 어떻게 자는지 얘기했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "목소리는 제가 23살쯤 처음 들렸어요. 이웃들 소리 듣고 감시당하는 느낌은 최근 6주 동안 더 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "이웃들이 저를 지켜보는 거요. 집에서도 제대로 쉴 수가 없어요."
+  }
+ ],
+ "C11_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "사실 요즘은 꽤 잘 지내고 있습니다. 여기 온 건 치료 계속 잘 받고 재발하지 않으려고 확인하려고 왔어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "솔직히 최근에는 꽤 안정적으로 지내고 있어요. 아직도 혼자 있는 편이고, 치료 계속 잘 받고 잠 잘 자는 거 신경 써야 하는 것 같아요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "원래 좀 조용한 사람이었는데, 처음 아팠을 때, 25살쯤에 더 많이 사람들하고 멀어졌어요. 지금은 상태가 안정되고 아르바이트도 하니까 좀 나아졌지만, 그래도 혼자 있는 걸 더 좋아해요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "아니요, 최근에는 없어요. 예전에는 목소리도 들리고 직장 동료들이 저를 감시한다고 생각했는데, 지금은 그게 병 증상이었다는 걸 알아요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "최근에는 별로 달라진 건 없는 것 같아요. 일도 하고 집안일도 하고, 사람들과도 잘 지내긴 하는데, 여전히 좀 조용하고 많이 어울리진 않아요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "일상생활에 큰 문제는 없는 것 같아요. 아르바이트도 하고, 제 루틴대로 지내는 게 편해요. 그냥 대부분 아내랑 시간을 보내고, 사람들하고 많이 어울리진 않아요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 평범했어요. 일어나서 아침 먹고 약 먹었어요. 집에서 좀 쉬다가 저녁에는 아내랑 같이 밥 먹었고, 평소처럼 잠자리에 들었어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "특별히 기억에 남는 일은 없는 것 같아요. 최근에 일하면서 물건 배송이 와서 오후 내내 재고랑 맞춰봤어요. 몇 개 부족해서 그거 정리하느라 좀 신경 썼는데, 다 끝내고 나니까 기분이 좋았어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "원래 조용한 거 좋아했어요. 친구 몇 명이랑 있거나 집에서 아내랑 보내는 시간요. 원래부터 큰 모임이나 그런 건 별로 안 좋아했어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 아내랑 진료 예약 잘 지키는 거랑 요즘 어떻게 지내는지 얘기했어요. 제가 잘 지내고 있다고 말했더니 아내가 좋아했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "혼자 있는 거 말씀하시는 거면, 어릴 때부터 조용했어요. 25살에 아프고 나서 동료들 피하게 된 게 더 두드러졌던 것 같아요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "저한테 제일 중요한 건 건강하게 지내는 거예요. 예전에 목소리 들리고 의심 많아졌을 때 정말 힘들었거든요. 다시 그런 일 겪고 싶지 않아요."
+  }
+ ],
+ "C11_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "요즘은 잘 지내고 있는데, 치료 계속 받고 싶고 다시 아프지 않게 하려고 왔어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "아마 잠 충분히 자는 거랑 스트레스 너무 받지 않는 거요. 그런 것들이 다시 아프게 할 수 있다는 걸 알아서요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "처음 느낀 건 아팠을 때, 스물다섯 살쯤이요. 그때 몇 달 동안 일 때문에 스트레스도 많고 잠도 잘 못 잤어요. 최근 몇 년은 훨씬 괜찮아졌는데, 그래도 계속 신경 쓰고 있어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "아니요, 요즘은 그런 거 없어요. 예전에는 환청 들은 적 있었는데, 한 3년 전부터는 그런 거 없었어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "딱히 없어요. 알바도 하고 있고, 아내랑도 잘 지내고 있어요. 별 변화 없이 그냥 비슷해요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "지금은 별로 방해되는 건 없어요. 알바도 하고, 규칙적으로 자려고 하고 약도 잘 챙겨 먹고 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "아침에 일어나서 밥 먹고 약 먹었어요. 집안일 좀 하고, 아내랑 시간 보내고, 평소처럼 자러 갔어요. 그냥 평범한 하루였어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "며칠 전에 일할 때 배송이 와서 재고 확인 도왔어요. 주문에 작은 실수가 있어서 동료한테 알려주고 같이 해결했어요. 그때 너무 스트레스 안 받고 잘 처리해서 기분 좋았던 게 기억나요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 영화 보는 거랑 아내랑 산책하는 거 좋아했어요. 지금도 가끔 해요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "아내랑 오늘 진료 얘기했어요. 요즘 어떻게 지냈냐고 물어봐서 그냥 비슷하게 지냈다고 했어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "스트레스랑 잠 문제는 처음 아프기 전, 스물다섯 살쯤에 시작됐어요. 몇 달 동안 일 스트레스랑 잠 부족이 있었어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "아마 스트레스랑 잠 관리하는 게 제일 중요한 것 같아요. 그거 놓치면 다시 아플 수 있다는 걸 아니까요."
+  }
+ ],
+ "C12_A": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "이웃들이 벽 너머로 제 얘기를 하고 있어서요. 잠을 못 자요... 그냥 안전하게 느끼고 싶어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "제가 뭘 하는지 이웃들이 얘기하는 걸 듣는 게 제일 힘들어요. 누워서 계속 듣고 있는데, 너무 피곤해요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "한 6주 전부터 훨씬 심해졌어요. 예전에도 목소리를 들은 적은 있는데, 요즘은 제 행동 하나하나에 더 신경 쓰는 것 같아요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "이웃들이 제 아파트에서 제가 뭘 하는지 지켜보는 것 같아요. 제 동생은 못 듣는 것 같은데, 저한테는 진짜로 들려요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 밖에 잘 안 나가요. 어떤 날은 씻거나 옷 갈아입을 힘도 없어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "잠도 거의 못 자고, 거의 아파트에만 있어요. 어떤 날은 옷도 안 갈아입고 그래요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제 아침에 일어났을 때 피곤했어요. 하루 종일 거의 아파트에 있었고, 뭐 좀 먹었어요. 어젯밤에도 또 이웃들 얘기 듣느라 누워 있었어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 이웃이랑 소음 문제로 다툰 적이 있어요. 그 뒤로 이웃들이 제 얘기를 더 많이 하는 것 같아요. 그 이후로 집에서 마음이 잘 안 놓여요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "예전에는 밖에 나가서 아는 사람들이랑 만나는 걸 좋아했어요. 요즘은 그런 기분이 별로 안 들어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "최근에 동생이랑 얘기했어요. 동생이 저한테 잘 지내는지, 잠은 자는지 물어봤어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "처음 목소리를 들은 건 20대 후반이었어요. 6주 전쯤 이웃이랑 다툰 뒤로 훨씬 심해졌어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "목소리요. 집에서도 편하게 못 쉬겠고, 그냥 잠 좀 자고 싶어요."
+  }
+ ],
+ "C12_B": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "요즘 예전에 들리던 목소리 같은 게 가끔 들리는 것 같아서요. 가족 중 한 분 건강이 걱정돼서 잠도 잘 못 자고, 그래서 그런지 한동안 목소리가 좀 더 또렷하게 느껴졌어요. 평소에는 제가 잘 조절하는 편인데, 이번에는 한번 말씀드려야 할 것 같아서요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "가장 힘들었던 건 가족분 건강 걱정이었던 것 같아요. 그 일로 잠을 좀 설쳤고, 그러다 보니 목소리가 더 잘 들리는 것 같아서요. 제 병 때문일 수 있다는 걸 알면서도 좀 불안했어요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "목소리는 몇 년 전부터 들렸다 안 들렸다 했어요. 최근에는 가족분 걱정하고 잠을 잘 못 자니까 잠깐 더 또렷하게 들렸던 것 같아요. 지금도 가끔 들리긴 하는데, 쉬면 대체로 괜찮고 제가 조절할 수 있어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "아까 말씀드린 그 목소리요. 가끔 누가 말하는 것처럼 들리는데, 주변 사람들은 못 듣는 것 같아요. 남편이랑 딸한테는 얘기했어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "요즘은 좀 더 혼자 있는 시간이 많아진 것 같아요, 특히 피곤할 때요. 그래도 집안일은 하고 남편이랑 딸이랑도 잘 지내요. 근데 가끔은 밖에 나가서 다른 사람들 만나고 싶은 마음이 별로 없어요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "목소리가 더 잘 들릴 때는 집에만 있고 혼자 있으려고 하는 편이에요. 그래도 집안일은 할 수 있고 책 읽는 것도 즐겨요. 쉬거나 가족이랑 얘기하면 좀 나아져요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "어제는 조용했어요. 아침에는 집안일 좀 하고, 오후에는 책 읽었어요. 저녁에는 남편이랑 딸이랑 집에 있었고, 자기 전에 약 먹었어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 가족분 건강 걱정돼서 잠을 잘 못 잔 날이 있었어요. 그날 밤에 예전 목소리가 더 또렷하게 들렸던 게 기억나요. 불안해서 남편한테 얘기했고, 좀 진정하려고 책도 읽고 쉬었어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "저는 원래 책 읽는 걸 좋아했어요. 도서관에서 책 정리하고, 사람들이 찾는 책 도와주는 일도 좋아했어요. 지금도 집에서 책은 자주 읽어요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "남편이랑 목소리가 좀 더 또렷하게 들린다고 얘기했어요. 걱정하고 잠을 못 자서 그런 것 같다고 했더니, 남편이 들어줬고, 그냥 얘기만 해도 좀 나아졌어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "가족분 건강 걱정은 최근에 시작됐고, 그때부터 잠을 잘 못 자게 됐어요. 목소리는 아주 예전에, 제가 서른 초반쯤에 처음 들리기 시작했어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "지금은 가족분 걱정이 제일 힘든 것 같아요. 누워서 그 생각 하다 보면 잠도 못 자고, 그러면 목소리도 더 잘 들리는 것 같아요."
+  }
+ ],
+ "C12_C": [
+  {
+   "question": "Could you tell me what brought you to the hospital today?",
+   "answer": "가족 중 한 분 건강이 걱정돼서 잠을 잘 못 자고 있었어요. 예전에 들리던 목소리가 다시 좀 더 또렷하게 들리기 시작해서, 상담을 받아야겠다 싶어서 왔어요."
+  },
+  {
+   "question": "What has been the hardest thing for you recently?",
+   "answer": "아무래도 가족분 걱정이 제일 힘들었던 것 같아요. 그분 건강이 계속 신경 쓰여서 잠도 잘 못 자고요."
+  },
+  {
+   "question": "When did that start, and how has it changed?",
+   "answer": "최근에 그분 건강이 걱정되기 시작하면서부터예요. 잠을 잘 못 자게 됐고, 목소리도 좀 더 또렷하게 들리기 시작했어요. 그래도 아직은 제가 조절할 수 있어요."
+  },
+  {
+   "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+   "answer": "가끔 예전처럼 목소리가 들려요, 다른 사람들은 못 듣는 것 같은데요. 피곤하거나 스트레스 받을 때 더 잘 들리긴 하는데, 그래도 제가 견딜 수 있어요."
+  },
+  {
+   "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+   "answer": "딱히 크게 달라진 건 없는 것 같아요. 집안일도 하고 남편이랑 딸이랑도 시간 보내고요. 그냥 요즘 좀 더 피곤한 것뿐이에요."
+  },
+  {
+   "question": "How are these experiences affecting your daily life?",
+   "answer": "잠을 잘 못 자면 피곤하고 목소리가 더 신경 쓰이긴 해요. 그래도 집안일도 하고 책도 읽고 할 수 있어요."
+  },
+  {
+   "question": "Could you tell me about your day yesterday, from morning to evening?",
+   "answer": "아침에 일어나서 밥 먹고 집안일 좀 했어요. 책도 좀 읽고 가족이랑 시간 보냈고요. 저녁에는 밥 먹고 약 먹고 잤어요."
+  },
+  {
+   "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+   "answer": "최근에 한 번 밤에 가족분 건강이 걱정돼서 잠을 잘 못 잤던 게 기억나요. 그때 목소리도 더 또렷하게 들렸고요. 제 병 때문일 수도 있겠다 싶어서 쉬려고 했어요."
+  },
+  {
+   "question": "Could you tell me about activities or hobbies you used to enjoy?",
+   "answer": "원래 책 읽는 걸 좋아했어요. 도서관에서 일할 때는 책 정리하는 것도 재미있었고요."
+  },
+  {
+   "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+   "answer": "딸이랑 가족분 건강에 대해 얘기했어요. 제가 걱정된다고 했더니 딸이 들어주고 좀 진정할 수 있게 도와줬어요."
+  },
+  {
+   "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+   "answer": "최근에 가족분 건강이 걱정되기 시작하면서부터예요. 정확히 언제인지는 기억 안 나는데, 그때부터 잠을 잘 못 자기 시작했어요."
+  },
+  {
+   "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+   "answer": "가족분 걱정이요. 제가 그분을 많이 생각하고 있는데, 그게 계속 신경 쓰여서 잠도 못 자고 그래요."
+  }
+ ]
+}

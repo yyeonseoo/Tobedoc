@@ -1,0 +1,2450 @@
+[
+ {
+  "pid": "C01",
+  "arm": "A",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "Um, the neighbors have been talking about me through the walls. I think they’re keeping track of what I do. It’s been making me feel unsafe."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Hearing them talking about me. It’s hard to feel safe at home."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Maybe seven months ago. At first I thought it was people outside, but then I kept hearing them even when nobody was there. Lately it’s been harder again."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Well, my mom says she can’t hear the neighbors talking about me. But I can hear them through the walls."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. I don’t really feel like doing much, and I’ve stopped seeing most of my friends. Being around people makes me uneasy."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I mostly stay home now. I stopped going to school, and I left my job because I felt like people were watching me."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Um, I stayed home most of the day. I was in my room for a while... I could hear them through the wall. I don’t really remember much else."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I was in my room and heard the neighbors talking about what I was doing. My mom said she couldn’t hear them, but... I could. It made me nervous."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend time with a few friends. I don’t see them much anymore."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked to my mom about the neighbors. She said she couldn’t hear them."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices? About seven months ago, I think. At first I thought people were talking outside."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The neighbors talking about me. I don’t know when they’re listening, and I just want to feel safe."
+   }
+  ]
+ },
+ {
+  "pid": "C01",
+  "arm": "B",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "Um, I’ve been hearing a voice criticizing me when I’m alone. I can’t concentrate in class, and I haven’t been sleeping much."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "The voice, I think. It’s hard to focus, and being alone makes it worse."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "It started sometime last semester. At first I just had trouble concentrating, but the voice has gotten worse. For the past couple of months, I’ve been hearing it almost every day."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Um… sometimes I feel like someone’s watching me, even though I don’t know who."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. It’s hard to get myself to start even simple assignments. I haven’t been talking to my friends as much, either."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’ve missed classes, and my grades have dropped. I mostly keep to myself now."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Um… I got up after not sleeping much. I stayed in my room for most of the day and tried to work on an assignment, but I couldn’t concentrate. In the evening I was mostly by myself."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I was in my room trying to work on an assignment. I kept reading the same thing but couldn’t take it in. Then I heard the voice saying I was doing everything wrong. I stopped working after that."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend more time with my friends, eating together or studying. Lately I haven’t really felt like doing much."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked with a friend recently, just about classes and how things were going. It was a little easier to ignore the voice while we were talking."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voice started sometime last semester, after I’d already been having trouble concentrating. I’m not sure exactly when."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voice. It’s hard to ignore, especially when I’m alone, and I can’t focus on what I need to do."
+   }
+  ]
+ },
+ {
+  "pid": "C01",
+  "arm": "C",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been hearing a voice, mostly when I’m alone. It says I’m useless or doing things wrong. It’s gotten worse lately, and I can’t concentrate in class or sleep much."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I think it’s the voice. It keeps criticizing me, and it’s hard to focus on anything. I’ve also been feeling like someone might be watching me, which makes me nervous."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "It started around the beginning of last semester, maybe eight months ago. It came on gradually, but the last couple of months have been a lot worse."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Yeah. I hear a voice when I’m alone, saying I’m useless or doing things wrong. And sometimes I feel like someone’s watching me, but I don’t know who."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah, I’ve been missing more classes, and my grades have dropped. I don’t really see my friends as much either. I just feel kind of overwhelmed."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "It’s hard to focus in class, and I’ve been missing more of them. My grades have dropped, and I’ve been sleeping less and seeing my friends less."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Um, I didn’t sleep much, so getting up was hard. I had trouble focusing on schoolwork and spent some time alone in my room. I heard the voice then. I don’t really remember everything I did."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A few days ago, I was alone in my room trying to study, and I heard the voice saying I was doing everything wrong. I couldn’t really focus after that."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to hang out with my friends more. Lately I just haven’t been seeing them much."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked with a friend recently about classes and how things were going. I remember the voice didn’t bother me as much while we were talking."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voice started around the beginning of last semester, about eight months ago. It came on gradually."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voice, I think. It’s really upsetting, and it makes it hard to concentrate, especially when I’m alone."
+   }
+  ]
+ },
+ {
+  "pid": "C02",
+  "arm": "A",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I can’t sleep. My neighbors… I think they’re sending messages through the walls. It’s gotten louder lately."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Being alone at night. I hear them talking, and I can’t sleep."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "The voices started years ago, when I was about 25. But the last six weeks or so, they’ve gotten louder, and I’ve been sleeping worse."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear two voices talking about what I’m doing. Other people don’t seem to hear them. I think the neighbors are listening through the walls."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I’ve been staying inside more. Sometimes I can’t get myself to cook or wash up."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m tired all the time from not sleeping. I mostly stay in, and it’s hard to get things done."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Um… I got up late because I hadn’t slept much. I stayed in the apartment most of the day. I didn’t do much, and in the evening I could hear the voices again."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A few nights ago, I was in my apartment trying to sleep. I heard the two voices talking about me through the wall. I lay there listening for a while, and I couldn’t settle down."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to like reading. I worked at a library for a while, too."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My sister came by and asked how I was doing. I told her I hadn’t been sleeping much."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices first started when I was about 25. Being alone at night has been harder these past six weeks, since they got louder."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices, I think. They keep me awake, and I feel like the neighbors are listening. It’s frightening."
+   }
+  ]
+ },
+ {
+  "pid": "C02",
+  "arm": "B",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My family was worried about me. I keep making mistakes at work, and I feel like my coworkers are watching me."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Work, mostly. It’s hard to concentrate when I feel like everyone’s watching for me to make a mistake."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Maybe a year and a half ago, after I got more responsibilities. At first I just felt like they were paying attention to me. Over time I became more sure they were watching, and I started making more mistakes and avoiding them."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Um... sometimes I hear voices commenting on what I’m doing, even when nobody nearby is talking."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I’ve been keeping to myself more. I avoid talking to people at work, especially at lunch."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "It’s harder to concentrate at work, and I keep missing things. I mostly stay away from my coworkers now."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up and went to work. I had trouble concentrating and mostly kept to myself. Afterward I went home and spent the evening there. It was quieter."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "At work recently, I missed a detail in something I was doing. I noticed my coworkers looking over, and I felt like they were watching me make the mistake. I had trouble focusing after that."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend more time with a few friends. I don’t see them much lately."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked to my sister about work. She’s worried about me, but talking to her helps me feel a bit calmer."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "About a year and a half ago. I’d just been given more responsibility at work."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The people at work watching me. It makes it hard to concentrate, and I’m worried about making more mistakes."
+   }
+  ]
+ },
+ {
+  "pid": "C02",
+  "arm": "C",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My family wanted me to come in. Things have been difficult at work—I keep making mistakes, and I feel like my coworkers are watching me. It’s been getting really overwhelming."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Probably going to work. I feel like everyone’s watching for me to mess up, and then I get so distracted I make more mistakes."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Maybe a year and a half ago. It was more of a feeling at first, but over the past several months I’ve become more sure they’re watching me. I’ve also been hearing voices sometimes, commenting on what I’m doing."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Sometimes I hear people commenting on what I’m doing, but when I look around, nobody seems to be talking. Other people don’t seem to hear it."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I’ve been avoiding people at work more. I don’t really feel like talking to them, especially when I think they’re watching me. It’s harder to get myself to go in, too."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "Work’s become really hard. I miss details and make mistakes, and I try to avoid my coworkers. I’m tired a lot, especially when I haven’t slept well."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up and went to work. I had trouble concentrating and kept worrying people were watching me. After work I went home, ate something, and mostly stayed in. I didn’t sleep very well."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "At work the other day, I was going through some paperwork and realized I’d missed a detail. A couple of coworkers were nearby, and I was sure they’d noticed. I got really tense and had a hard time finishing it."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to read more and go out for coffee with friends. I don’t do that as much lately."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked to my sister recently about work. She was worried about how stressed I’ve been and said I should come in and talk to someone."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The feeling that my coworkers were watching me started about a year and a half ago. It got more noticeable after I had more responsibilities at work."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The work stuff, I think. I’m worried I’ll keep making mistakes and lose my job."
+   }
+  ]
+ },
+ {
+  "pid": "C03",
+  "arm": "A",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "The neighbors are talking about me through the walls. I keep listening, and I can’t sleep."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Not sleeping, I guess. I keep hearing them talking about me."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "It’s been worse for about six weeks. I hear them more often now, especially when it’s noisy."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear the neighbors talking about me through the walls. My sister says she doesn’t hear them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I’ve been staying away from people more. My chores are piling up, too."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m tired all the time, and I mostly stay home. I haven’t been keeping up with things around the apartment."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up late. I was tired, so I mostly stayed in my apartment. I ate something and watched a little TV, but I didn’t get much done. In the evening I kept listening to the neighbors."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I had an argument with a neighbor about noise. After that, I started hearing them talk about me more. It’s hard not to listen when I’m at home."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to watch TV more, and I had a few friends I’d spend time with. I don’t do much now."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My sister came by. She said I seemed more on edge, and asked how I was doing."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices started when I was about 23. They’ve gotten worse these past six weeks, after I argued with my neighbor."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The neighbors talking about me. I can’t relax or sleep because I keep listening."
+   }
+  ]
+ },
+ {
+  "pid": "C03",
+  "arm": "B",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been hearing voices again, mostly when I’m alone at the shop or trying to rest at night. Lately it’s been hard to sleep, and sometimes I miss what customers are saying. I’m worried about the shop and my family, so I thought I should come in for help."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I think it’s trying to work at the shop. The voices distract me, and sometimes I avoid talking to customers because I can’t concentrate. I’m worried about what that means for my family and the business."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "The voices first started about four years ago. They got better when I was taking medicine, but I stopped it about six months ago because I thought I was doing well.\n\nThey’ve been getting worse again over the last few months. This past month especially, I’ve had trouble sleeping and dealing with customers."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Well, those voices sometimes say that the shop is being watched, or they criticize me. I look around, but I can’t tell where they’re coming from. I don’t know if there are actually people saying those things or not."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I’ve been keeping to myself more lately, and I sometimes avoid customers because I’m distracted by the voices. I still try to keep the shop going, though. Talking with my wife and being with my family helps me feel a bit less worried."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "It’s making it hard to run the shop. I miss things customers say, and sometimes I avoid serving them. I’m not sleeping well either, so I feel more worn out, and my family has had to help more at the shop."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Yesterday I went to the shop, but I was tired because I hadn’t slept well. I had trouble paying attention to customers, and my family helped out. In the evening I was at home with my wife and child, but when I tried to rest, I had trouble settling down."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "Recently, I was at the shop and a customer was talking to me, but I heard those voices and lost track of what the customer was saying. I had to ask them to repeat themselves. It made me uncomfortable, and afterward I kept worrying about whether someone was watching the shop."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I mostly kept busy with the shop and spending time with my family. I can’t really think of any particular hobbies right now."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked with my wife about how hard things have been at the shop. I told her I was hearing the voices again and wasn’t sleeping well. She’s been helping me with the shop, and talking to her makes me feel a little less afraid."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices first started about four years ago, when I was alone at the shop. They got better with treatment, but they’ve become worse again over the past three months. It’s really been affecting how I deal with customers for about a month now."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices, I think. They make it hard to pay attention at the shop and keep me from sleeping. I worry that if I can’t keep working properly, it’ll affect my family too."
+   }
+  ]
+ },
+ {
+  "pid": "C03",
+  "arm": "C",
+  "type": 1,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been hearing voices again, especially when I’m alone or trying to sleep. I’m not sleeping well, and lately it’s been hard to deal with customers at my shop. I’m worried it’s getting worse."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "The voices and not sleeping. It’s getting hard to focus on customers, and I’m worried about keeping the shop going."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "The voices first started about four years ago. They got better when I was taking medicine, but after I stopped it about six months ago, they gradually came back. They’ve been worse these last three months, and in the past month I’ve really struggled with sleep and dealing with customers."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear unfamiliar voices sometimes, mostly when I’m alone or trying to rest at night. They criticize me and say someone’s watching my shop. I can’t tell if they’re real people or not."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I’m still trying to keep the shop going, but it’s been harder to deal with people, especially when I haven’t slept. My family’s been helping me."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m not sleeping well, and at the shop I sometimes lose track of what customers are saying. My family’s had to help out more, and I worry about whether I can keep the shop going."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I went to the shop and tried to work as usual. I was tired and had trouble focusing on customers, so my family helped out. In the evening I went home, but I had trouble sleeping again."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A few days ago, I was alone at the shop and heard a voice saying someone was watching it. I looked around, but I couldn’t see anyone. It made me nervous, and it was hard to focus when a customer came in."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to watch TV and go for walks with my family. Lately I haven’t felt much like doing those things."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked with my wife about the shop and how little I’ve been sleeping. She’s worried too, and she thought I should come in for help."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices first started about four years ago. They got better with medicine, but came back gradually after I stopped taking it about six months ago."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices, I think. They make it hard to sleep and work, and I worry about what’ll happen to the shop and my family."
+   }
+  ]
+ },
+ {
+  "pid": "C04",
+  "arm": "A",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My neighbors... they’re talking about me through the vents. I think they’re watching me, too. It’s been frightening."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Hearing them all the time. I can’t really relax, even at home."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "About a year and a half ago, I think. It’s gotten worse these past few weeks."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear two voices talking about what I’m doing, even when I’m alone. My mom says she can’t hear them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. Some days it’s hard to even get dressed or make food. I mostly keep to myself."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I don’t go out much. I’m tired, and I have trouble getting things done."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Um... I stayed in most of the day. I had trouble getting myself dressed, and I ate something. The voices were there, talking about me. I didn’t sleep very well last night."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "My mom came over with groceries. I told her the neighbors were talking through the vents, but she said she couldn’t hear them. We argued about it. I don’t understand how she can’t hear them."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend more time with my friends. Lately I mostly stay home."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My mom and I talked about the voices. She said she couldn’t hear them, and we argued."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices started about a year and a half ago. They’ve been worse lately."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices. I hear them when I’m alone, and I can’t feel safe in my own apartment."
+   }
+  ]
+ },
+ {
+  "pid": "C04",
+  "arm": "B",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "Um… I keep hearing people talking about me, even when I’m at home. I’m not always sure where the voices are coming from, but it makes me feel like people are watching me or paying attention to what I’m doing.\n\nIt’s been hard to concentrate or even organize my day. I stopped going to the lab and took leave from school. I thought being at home might help, and sometimes it does, but I still hear them."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I think it’s not knowing what people are saying about me, or where the voices are coming from. Even at home, where I thought I could relax, I sometimes hear them. Then I start worrying and it’s hard to focus on anything else. My days sort of slip away, and I don’t get much done."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Um, I think it started about ten months ago. There was a lot going on at the lab then, and I was worried about presentations. At first I only heard people talking about me once in a while, and I tried not to pay attention.\n\nBut over the last several months it’s been happening a lot more, and I keep feeling like people are watching me. It got harder to go to the lab or finish my work, and eventually I took leave. Even now, at home, I sometimes hear the voices."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Yes… sometimes I hear voices talking about me when I’m at home, and my family doesn’t seem to hear them. I can’t always tell where they’re coming from. And I keep feeling like people are watching me, even when no one else seems to notice anything."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I don’t get much done during the day anymore. I sit down to do something and have trouble keeping track of what I meant to do. I also haven’t been contacting my friends as much. At the lab, I started feeling uncomfortable around people because I kept worrying about what they were saying, so it became harder to go in."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "It’s hard to concentrate, especially on anything to do with school. I’d go to the lab and keep wondering what people were saying about me, and eventually I stopped going and took leave.\n\nNow I’m home most days, but I still hear the voices sometimes. I have trouble organizing what I need to do, and my sleep is all over the place. I don’t talk to my friends as much either."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Um… I got up late, I think. My sleep’s been irregular, so mornings are a bit muddled. I spent most of the day at home. I meant to sort out some things for school, but I couldn’t really concentrate and kept getting distracted.\n\nMy family was around in the evening. It was quieter then, which helped a little. I didn’t really get much done, though."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A few days ago, I was at home trying to read something for school, and I heard people talking about me. I stopped reading and tried to figure out where it was coming from. My family was home, but they didn’t seem to hear anything.\n\nI remember feeling really uneasy, because I thought being at home would make it stop. I couldn’t get back to what I was reading after that."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to really enjoy research, actually. Reading about things and trying to work out questions for myself. That’s why I went to graduate school. Lately, though, even looking at a paper feels difficult because I can’t concentrate for long."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked with my mother recently about how I’ve been spending my days. She was asking if I’d been sleeping enough, because I’ve been staying up at odd hours. I tried to explain why it’s hard to settle down, but I think I went on for a while. She says I sometimes lose track of what I was trying to say."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "It was about ten months ago, when things at graduate school were getting more stressful. At first I just noticed it sometimes—feeling like people were watching me and hearing them talk about me. I tried to ignore it, but it became more frequent after that."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices, I think. Especially because I hear them at home too, and I don’t know where they’re coming from. It makes me nervous even when I’m trying to relax, and then it’s hard to concentrate on anything else."
+   }
+  ]
+ },
+ {
+  "pid": "C04",
+  "arm": "C",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I keep hearing people talking about me, even when I’m at home. I can’t always tell where it’s coming from, and it’s hard to get through the day. I was supposed to be working on my research, but the papers got moved. My brother takes the bus, I think they changed the schedule."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "The voices, I think. I keep worrying about what they’re saying, and I can’t concentrate. I stopped going to school for now. My mom keeps the mail on the table, but they moved it, so I don’t know where that went."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Maybe ten months ago, when I had a lot of research and presentations to do. At first it was mostly when people were nearby, but now I hear it at home too. It gets worse when I don’t sleep. The bedroom window doesn’t close properly, and my dad said he’d look at it. He works in the mornings, or he used to."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Yeah, I hear people talking about me when nobody else seems to hear it. I’m not sure where it comes from, and sometimes I feel like people are watching me. My family says they don’t hear anything. My brother’s room is next to mine, but he leaves his shoes downstairs. They were in the way, so she moved them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah, I don’t get much done lately, and I don’t see my friends as much. I get worried they’re talking about me. My friend sent me a message last week, but my phone needed charging. The charger was in the kitchen, I think."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "It’s hard to focus, and I keep stopping what I’m doing to listen. I took leave from school because I couldn’t keep up with my research. At home I stay in my room a lot. My brother uses the kitchen in the morning, so the dishes are still there sometimes."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up late and had some toast. I heard them talking again, so I stayed in my room for a while. My mom went to the store, but the milk was already there. I tried to read something in the afternoon, and then the bus was late last week. I watched a little TV before bed, I think."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A few days ago I was in my room and heard people talking about me. I went out to check, but my mom said she hadn’t heard anything. I remember asking her twice because I wasn’t sure. She was making rice, and the pot was different from the one we used before. My brother had an appointment, I think, but they changed the time."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to like reading novels and going out for coffee with friends. I don’t do that much now, partly because I can’t focus. The café near school changed its hours. My classes were mostly in the afternoon, but the train gets crowded."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked to my mom yesterday about whether I should go back to school. I said I wasn’t ready, and she asked about my medicine. The bottle is on my desk, next to some old notes. My desk used to be by the window, but it was too cold there."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices started around ten months ago, when school was getting really stressful. They weren’t as frequent at first. My presentations were on Tuesdays, I think, but that room was usually locked."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices, because I keep thinking about what they’re saying and I can’t get much done. I don’t know where they’re coming from. My mom asked me to make a list for the store, but we already had eggs. They were in the back of the fridge."
+   }
+  ]
+ },
+ {
+  "pid": "C05",
+  "arm": "A",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "The neighbors keep talking about me through the walls. I can’t sleep."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Not sleeping. I keep listening to them talking about me."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "It’s been worse for about two months. I’d heard them before, but lately it’s harder to sleep."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "The neighbors seem to know what I’m doing, even when I’m alone. My mother doesn’t seem to hear them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. I mostly stay home and don’t feel like doing much. I’ve been keeping away from people."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m tired all the time, and it’s hard to concentrate. I mostly just stay home."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I stayed home. I was tired, so I mostly sat around. Later I could hear the neighbors again, and I had trouble sleeping."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "The other night I was in my room trying to sleep, and I heard the neighbors talking about me through the wall. I stayed awake listening. It felt like they knew I was there."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend time with a few friends. I was usually pretty quiet, though."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked with my mother recently. We had a disagreement, and I felt pretty on edge afterward."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices started when I was about 23. The trouble sleeping has gotten worse these last couple of months."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The neighbors talking. I keep listening, and I can’t get any sleep."
+   }
+  ]
+ },
+ {
+  "pid": "C05",
+  "arm": "B",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My brother thought I should come in. He says it’s hard to follow me when I’m talking, like I keep going in a different direction. I’ve had trouble concentrating at work too, and I’m on leave now."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I think being off work. I used to know what I had to do each day, but lately I can’t keep track of things as well. And sometimes it feels like people at work are watching me, which makes it harder."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I first started feeling like people at work were watching me about three years ago. It got a bit better for a while, but the last few months work got busier and my shifts kept changing. I wasn’t sleeping much, and then I started making mistakes again. The orders can look very similar, and people are moving around all the time... I started feeling watched more often."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Um... sometimes I hear people talking when nobody else seems to hear them. I’m not always sure where it’s coming from. It happens more when I haven’t slept well."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. I don’t really feel like going out or seeing my friends much lately. My brother says I’m hard to follow when we talk. I try to explain, but then something else comes into my head... and he asks what I was talking about."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’ve had trouble keeping up with orders and talking to people at work, so I’m on leave now. At home I mostly keep to myself. My brother reminds me about sleeping and taking my medicine, though I’m not always sure I need it."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up, had something to eat and mostly stayed at home. I was going to get a few things done, but I kept losing track... the orders used to be easier when everything was in its place. My brother was around later, and we talked a little. I didn’t go out."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "At work, before I went on leave, my supervisor pointed out I’d made a mistake with an order. I remember looking at the labels and trying to work out where I’d gone wrong, but I kept getting distracted. There were people moving around behind me, and I had the feeling they were watching. The labels all have numbers, and numbers can be hard to keep straight when you haven’t slept."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to see a few friends sometimes. We’d just spend time together. Lately I haven’t really felt up to going out much."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My brother was asking me about work, and I was trying to explain the mistakes I’d made. Then I started talking about the people there, how they seemed to be watching. He said he couldn’t quite follow what I meant."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The feeling that people were watching me started around three years ago, when I was about 28. Being off work is more recent. I went on leave after things got worse over the last few months."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Being off work, I think. I want to be able to concentrate and talk to people without getting mixed up, so I can go back. I don’t like needing my brother to remind me about things all the time."
+   }
+  ]
+ },
+ {
+  "pid": "C05",
+  "arm": "C",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My brother said he couldn’t follow what I was saying. I’ve been off work too, because I couldn’t keep track of things and, well, I thought they were watching me there. The shifts kept changing. My brother has a key, but I usually take the bus. They changed the hours, I think."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Being off work, I guess. I want to go back, but I can’t keep my mind on things, and sometimes I hear people talking when nobody else does. My brother gets up early. The boxes have to go out, but they changed it and I don’t know where they put the list."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Maybe three years ago, things started getting mixed up when I talked. The last few months it’s been worse. Work got busy and I wasn’t sleeping much, and I kept forgetting the pills. They make me sleepy, but the shifts were all over the place. My brother has his own room, and the door doesn’t always close right."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear voices sometimes, but my brother says he doesn’t hear them. At work I sometimes thought people were watching me or talking about me. The office is upstairs, and they used to leave the lights on. I had a different schedule then, I think."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah, I don’t feel much like doing things lately. I mostly stay home, and talking to people gets hard because I lose track. My brother does the shopping sometimes. The store closes early, but they said it was on Tuesday, I think."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m not working right now, and I don’t go out much. It’s hard to keep track of what I’m doing, and sometimes I hear voices. My brother reminds me about things. He works different hours, and the kitchen light was left on again."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up late and had something to eat. I stayed home most of the day, watched some TV, but I couldn’t really follow it. My brother came back later. He said something about the shopping, and they moved the shelves around, I think. I went to bed, but I don’t remember what time."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A few days ago my brother asked me to go to the store. I got there and forgot what he wanted, so I called him. He sounded annoyed, I think, but he said it was okay. The phones at work used to ring a lot, and they moved my desk. I don’t know if they kept the same number."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to watch football and play games on my phone. I don’t do that much now. My brother likes football too, but he works some weekends. They changed the schedule, and I had to get a new card for the bus."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My brother asked if I’d taken my pill the other night. I told him I forgot, but it makes me sleepy anyway. He has to get up early for work. They don’t always call first, and the phone was in the kitchen."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The trouble keeping track of things started maybe three years ago. I stopped working more recently, after it got worse these last few months. The shifts were different then. My brother has a car, but I took the bus most days."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Not being able to work feels like the biggest thing. I want to get back, but I lose track and sometimes I think people there are watching me. My brother pays his share of the rent. They changed the pay date once, but I had the number written down somewhere."
+   }
+  ]
+ },
+ {
+  "pid": "C06",
+  "arm": "A",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My neighbors are listening through the walls. They comment on everything I do, and… it’s frightening."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Hearing them all the time. I can’t seem to get away from it, even at home."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I started hearing people commenting when I was about 25. It got quieter for a while, but the neighbors have gotten worse these past few months."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear my neighbors talking about what I’m doing, even when I’m alone. My sister doesn’t seem to hear them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I don’t go out much anymore. I’ve been putting off chores, too."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I stay up listening sometimes, trying to work out what they mean. Then I’m tired, and it’s hard to get things done."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up late. I stayed in my apartment most of the day, and I didn’t get much done. In the evening I heard them again, so I stayed up listening for a while."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I had a disagreement with a neighbor a few months ago. After that, the listening got worse. I’d be in my apartment and hear them commenting on what I was doing. I kept trying to figure out what they meant."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to like having a routine, going to work and seeing a few people. I don’t really do much now."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked to my sister about shopping. She helps me with that sometimes."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices started when I was about 25. The neighbors listening through the walls has gotten worse these last three months."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The neighbors listening. I can’t relax in my own home, and I just want it to stop."
+   }
+  ]
+ },
+ {
+  "pid": "C06",
+  "arm": "B",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been having trouble keeping track of what I’m saying, especially when I try to explain my work. The deadlines sort of piled up, and I keep thinking about the things I haven’t done at home, too. I’m falling behind, and it’s been hard to manage."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Probably trying to get my work finished. I sit down to do it, and then I lose track of what I was doing. The deadlines keep coming, and the voice has been harder to ignore lately, too."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "The voice started about eight years ago, when I was 31. It got quieter with treatment, but lately, maybe the last three months, it’s been harder to ignore again. Around then my work deadlines all came together, and I wasn’t sleeping much. I’ve been losing my train of thought more, too."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Um, when I’m alone, I hear a voice saying critical things about me. And I think the neighbors have been watching me, though my spouse doesn’t seem to notice it. It’s been harder not to think about lately."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "It’s been hard to get started on things, even simple chores. My spouse helps, which I’m grateful for, but sometimes when I try to explain what I’ve done, I lose my place. And I feel uneasy around the neighbors, like they’re keeping an eye on me."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "My work is taking longer, and I’ve missed deadlines, so I’m earning less. At home I might start thinking about the dishes, then remember a project, and... I’m not sure what I was going to say. My spouse has been helping more with the housework."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up and tried to work on a design, but I kept losing track of what I needed to do. There were things around the house too—the dishes, I think—and I kept thinking about the deadline instead. My spouse helped later. By evening I was tired, but it was still hard to settle down."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A little while ago I was trying to explain to my spouse where I was with a design job. I started talking about the changes the client wanted, but then I remembered another deadline and the dishes in the kitchen. I stopped because I couldn’t remember what I’d been saying. My spouse waited and asked me again, more slowly. I felt embarrassed."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend a lot of time drawing, even when I was little. I liked being on my own with it. That’s part of why I studied design, though work feels different lately, with the deadlines and everything."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I remember talking with my spouse about a design job I was behind on. I was trying to explain the changes I needed to make, but I got distracted thinking about another deadline. My spouse asked me again, slowly."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The trouble keeping up with work got a lot worse about three months ago, when several deadlines came together. The voice started much earlier, when I was 31, but it’s been louder again lately."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "I think it’s losing my train of thought. I can’t explain the work properly, and then I fall further behind. The voice makes it harder to concentrate, too. I worry I won’t be able to keep working like this."
+   }
+  ]
+ },
+ {
+  "pid": "C06",
+  "arm": "C",
+  "type": 2,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been having trouble keeping up with my work, and my husband said I should come in. I missed some of my pills, and the voice has been harder to ignore when I’m alone. The jobs are late, and they keep checking, I think. The hallway light was on again, but I don’t know who pays for that."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Getting my work done, I think. I start something and then I can’t keep track, and the voice says I’m doing it wrong. My husband’s been doing more around the house. The neighbors are there a lot, and the bills come at the end of the month."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "The voice started about eight years ago, I think. The last three months it’s been harder, and my work’s falling behind. I had a few deadlines together and kept forgetting my pills. They make me sleepy, and the neighbors have a car now. It was parked there yesterday, but the kitchen still needs cleaning."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "When I’m alone, I hear someone criticizing me, but my husband says he doesn’t hear it. I think the neighbors are watching me too. They changed something outside, and the work files are on my laptop. I keep meaning to sort those out."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I don’t feel much like starting work lately, and it’s hard to talk things through with clients. My husband helps me, but I get worried about the neighbors. They moved something near the door, and I still need to buy more soap."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "My work takes much longer, and I’ve lost some money because of it. My husband does more of the housework now. When I’m alone, the voice distracts me, and I worry the neighbors are watching. The windows need washing, but they said it might rain."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up and tried to work on a design, but I kept losing track of what I was doing. My husband made lunch, I think, and I heard the voice when he went out. The neighbors were around, and the deadline was already past. I took my pill at night. It makes me sleepy, and we need more milk."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A client called a few days ago to ask about a job I hadn’t finished. I tried to explain where I was with it, but I lost track, and she sounded annoyed. I went back to my laptop after that, and the voice was saying I’d messed it up. My husband has the password for the bills, but I think it changed last month."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to like drawing for myself, not just for work. I’d go to the shops sometimes too, just to look around. My husband usually gets the groceries now, and the neighbors have a delivery most mornings."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My husband asked me about a project last night. I tried to tell him what was left, but I kept forgetting what I’d already said. He offered to help with dinner, and the pan was still in the sink. They don’t collect the bins until Thursday."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The trouble getting my work done got worse about three months ago. I’d had the voice for years before that, and the pills were in the bedroom. My husband changed the sheets last week."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Getting my work done feels most important, because I’m falling behind and earning less. The voice gets in the way too, and I keep thinking the neighbors are watching. My husband has been helping, but his phone needs charging."
+   }
+  ]
+ },
+ {
+  "pid": "C07",
+  "arm": "A",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My neighbors have been talking about me through the walls. It’s been getting worse, and I just want it to stop."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Hearing them talk about what I’m doing. I don’t feel comfortable at home anymore."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I first heard voices when I was about 23. They got quieter for a while, but the last six weeks or so they’ve been louder. I think the neighbors are watching me now."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear the neighbors commenting on what I’m doing, even when I’m alone in my room. My mom says she can’t hear them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I stay in my room a lot. Sometimes I can’t get myself to shower or make food. I don’t really talk to people much."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I don’t sleep well, and I mostly stay in my room. It’s hard to get things done."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I stayed in my room most of the morning. I ate something easy, then mostly stayed in there. My mom checked on me. I could hear the neighbors talking, and it was hard to settle down at night."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I was in my room, and I heard them talking through the wall about what I was doing. I stopped and listened, but they kept going. My mom said she couldn’t hear anything."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend some time with friends. I don’t really do much now."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My mom asked me to take a shower. I got frustrated because she keeps checking on me."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices started when I was about 23. The neighbors talking through the walls has been worse these past six weeks."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices. I hear them talking about me, and I can’t feel comfortable at home."
+   }
+  ]
+ },
+ {
+  "pid": "C07",
+  "arm": "B",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My parents were worried and wanted me to come. I feel like the neighbors are watching me, and sometimes I hear people saying things about me."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I guess feeling like people are watching me. It makes it hard to go outside."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "About four months ago, I think. I’ve been more on edge since then, and I don’t go out as much."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Sometimes when I’m alone, I hear voices criticizing me, but there’s nobody there that I can see."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. I don’t have much motivation, and I’ve mostly stopped replying to my friends."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I stay home more, and it’s been hard to concentrate on applying for jobs. Even ordinary things seem to take more effort."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I stayed home mostly. I spent some time looking at job listings, but I couldn’t concentrate for long. I ate with my parents and stayed in my room in the evening."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I heard some people whispering outside recently. I couldn’t make out what they were saying, but I thought they might be talking about me. I felt tense and stayed inside."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend time with a few friends. I don’t really see them much anymore."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My parents asked me about looking for work. I told them I’d looked at some listings, but I hadn’t applied to much."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The feeling that the neighbors were watching me started about four months ago."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Feeling watched, I think. It makes me tense, and I don’t feel comfortable going out."
+   }
+  ]
+ },
+ {
+  "pid": "C07",
+  "arm": "C",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I feel like people are watching me. And, um, sometimes I hear them talking about me."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Being around people. I keep thinking they’re talking about me."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "A few months ago. Maybe four. It’s gotten harder to be around people."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Sometimes I hear people talking about me. Even when I’m alone."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. I don’t really feel like doing much. I mostly stay home."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I don’t go out much. And I’ve stopped applying for as many jobs."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up late. Mostly stayed in my room. Ate dinner with my parents."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I heard some people whispering outside. I thought they might be talking about me. So I went back inside."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to play video games. And go out with friends sometimes."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My mom asked about jobs. I told her I hadn’t applied anywhere."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "About four months ago, I think. Being around people got harder then."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Feeling watched. It makes it hard to go out."
+   }
+  ]
+ },
+ {
+  "pid": "C08",
+  "arm": "A",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "The neighbors are sending messages through my walls again. I don’t feel safe at home."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "The voices, mostly. And not feeling safe enough to sleep."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I first heard voices in my twenties. They’d gotten quieter, but the last few months they’ve been getting worse again."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "The messages through the walls. My sister doesn’t seem to hear them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I mostly stay home. It’s hard to get myself to do much, and I’m uneasy around people."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I keep the curtains closed, and I’m not sleeping well. Some days I don’t even shower."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I stayed in my apartment mostly. I didn’t get much done. I kept the curtains closed and listened to see if the neighbors were sending messages. By evening I was tired, but I couldn’t sleep well."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A few months ago, I had a disagreement with my neighbor. After that, I started worrying someone had gotten to my pills. I wasn’t sure they were safe anymore, so I stopped taking them most nights."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to enjoy family outings. I don’t really go out much anymore."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My sister called to check on me. She asked if I needed anything from the store."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices first started in my mid-twenties. They’ve been worse again these past three months."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The messages from the neighbors. I just want to feel safe in my own apartment and get some sleep."
+   }
+  ]
+ },
+ {
+  "pid": "C08",
+  "arm": "B",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "Lately, I haven’t felt like doing much. My family says I don’t talk as much, either."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I guess finding the energy to do things. I mostly just sit at home."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Maybe three months ago. It came on slowly, and I’ve been doing less since then."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "No, I don’t think so."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I don’t feel like doing much lately. Talking to people can be tiring, so I tend to keep to myself."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I still go to work, but at home I mostly sit around. I don’t go for walks much anymore."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up and had breakfast. I spent most of the day at home, just sitting around. I had dinner and went to bed."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I’m not sure. Nothing in particular comes to mind."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to watch programs and go for short walks. I don’t do those much lately."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My family suggested I go for a walk. I don’t remember much else."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "It was about three months ago, I think. It happened gradually."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Not wanting to do things. I spend a lot of time just sitting at home."
+   }
+  ]
+ },
+ {
+  "pid": "C08",
+  "arm": "C",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been talking less. And I don’t really do much anymore."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I dunno. Just getting myself to do things."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Maybe three months ago. It’s gotten worse, slowly."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Not really, no."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. I don’t feel like doing much. I talk less, too."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I mostly just stay home. I still go to work, though."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up, had breakfast. Stayed home mostly. I don’t really remember much else."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "Not really. I can’t think of anything."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to watch TV more. Go for walks sometimes."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked to my mom. Just about dinner, I think."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "About three months ago, I think."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Not doing much. I just don’t have the energy."
+   }
+  ]
+ },
+ {
+  "pid": "C09",
+  "arm": "A",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "The neighbors keep talking about me through the walls. I’ve been staying awake listening, and I’m really tired."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Hearing them at home, especially at night. I can’t seem to get any sleep."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "It started years ago, around when I was 24. It got quieter with medicine, but the last six weeks or so it’s been louder again."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear the neighbors talking about me through the walls. My sister doesn’t seem to hear them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I mostly stay inside. It’s hard to get myself to do things, even shower."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m tired a lot from staying up listening. Things at home are piling up, and I don’t go out much."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I was tired when I got up. I mostly stayed inside, sat around, and didn’t get much done. In the evening I could hear them talking again."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "The other night I was in my apartment and heard the neighbors talking about me through the wall. I stayed awake trying to make out what they were saying. I was exhausted the next day."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to watch TV and spend some time with friends. I mostly keep to myself now."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My sister came by last week. She asked how I was doing and whether I’d been sleeping."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices first started when I was about 24. They’ve gotten worse again over the last six weeks."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The neighbors talking about me. I keep listening at night, and then I’m exhausted."
+   }
+  ]
+ },
+ {
+  "pid": "C09",
+  "arm": "B",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I haven’t been doing much during the day. I don’t talk much either."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Getting myself to do things, I guess. I mostly just sit at home."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Maybe two years ago. It’s gotten worse over the last six months."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Sometimes I still hear voices, but I can’t make out what they’re saying."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I don’t have much motivation. I’ve drifted away from some friends because I don’t reach out much."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I mostly stay home and don’t do much. I’m on leave from work."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up, had breakfast, and mostly sat around at home. Had dinner with my parents, then went to bed."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I remember being at work and having trouble talking to a customer. I couldn’t concentrate, and I wasn’t sure what to say."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend more time with my friends. We’d just hang out."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My mom asked how I was doing. I told her I hadn’t done much that day."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The trouble getting myself to do things started about two years ago."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Not being able to get myself to do things. I feel discouraged about it."
+   }
+  ]
+ },
+ {
+  "pid": "C09",
+  "arm": "C",
+  "type": 3,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I haven't been doing much. My family thought I should come in."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Getting myself to do things, I guess."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "A couple years ago. It's gotten worse lately."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Sometimes I hear voices. Not very clear, though."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. I don't feel like doing much. I don't talk to people much either."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I mostly stay home. I'm not working right now."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up late. Watched some TV, ate dinner. That's about it."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I went to the store with my mom. It was crowded. I wanted to leave."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to watch movies. Hung out with friends sometimes."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My mom asked if I'd taken my medicine. I had."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "About two years ago, I think."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Not doing much. I miss working."
+   }
+  ]
+ },
+ {
+  "pid": "C10",
+  "arm": "A",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "Um… the neighbors are sending messages through the walls. It’s frightening, and I can’t concentrate."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "The voices, I think. It’s hard to concentrate, and I don’t know what the neighbors want."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I started hearing voices about ten months ago. They got quieter for a while, but they’ve been worse again these past six weeks."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "The messages through the walls. I don’t think my mom hears them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Yeah. It’s hard to get started on things, even getting dressed. And I’ve been keeping away from people."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I can’t concentrate much, and even chores feel like too much. I mostly keep to myself."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I was mostly at home. I had trouble getting started in the morning, and later I kept hearing the neighbors through the wall. I’m… sorry, I can’t really remember what else I did."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I was at home, and I heard voices through the wall. They seemed to be commenting on what I was doing. I tried to concentrate on something else, but… it was hard."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to spend time with a few friends. I don’t really see them much anymore."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My mom asked how I was doing. I told her about the neighbors, but… I don’t think she hears them."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices started about ten months ago. They were commenting on what I was doing."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices. They frighten me, and I can’t think properly when they’re there."
+   }
+  ]
+ },
+ {
+  "pid": "C10",
+  "arm": "B",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’m here for a follow-up. I’ve gone back to university, and things are going pretty well, but I worry about what might happen if the workload gets overwhelming again."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I think it’s rebuilding my confidence at university. I’m managing a lighter course load, but I still worry that if things get too stressful or I don’t sleep enough, I might get unwell again."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I started worrying about it more when I came back to university. School stress and not sleeping enough were part of what was going on when I became ill about two years ago. Things have improved a lot since then, and keeping a lighter schedule helps, but I’m still a bit nervous about taking on too much."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "No, not recently. A couple of years ago I heard voices and felt like classmates were watching me, but I don’t experience those things now."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I’m able to keep up with my studying, though I still have to push myself a little sometimes. With people, I’m getting more comfortable again, but I’m still rebuilding my confidence with friends."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m managing my classes and keeping a regular routine, but I do spend some time worrying about whether I’m taking on too much. I’m a little cautious socially too, though that’s getting easier."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Um, I got up and had breakfast, then spent some time on my university work. I was home with my family later, had dinner, and tried to get to bed at a regular time. It was a fairly quiet day."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "Recently I was working on an assignment and started worrying about whether I’d left myself enough time. I took a break and made a plan for what I needed to do. It stood out because I was relieved I could settle down and get back to it."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to enjoy spending time with my friends, sometimes studying together or just hanging out. I was fairly quiet, but I liked having a small group of people I felt comfortable with."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked with my mum recently about how university was going. I told her I was a little worried about the workload, and she reminded me I could take things one step at a time."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The worry about managing university really came up when I returned after my leave. The illness I’m worried about started about two years ago, during a stressful semester when I wasn’t sleeping much."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "I think it’s managing the school stress without letting it affect my sleep. Things got really difficult for me before, and I don’t want to end up back in that place."
+   }
+  ]
+ },
+ {
+  "pid": "C10",
+  "arm": "C",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’m here for a follow-up since I went back to university. I’m doing a lot better, but I’m a little worried about managing the stress if school gets overwhelming again."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Probably trying to keep up with school without getting too stressed or losing sleep. I worry about things getting bad again."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "Things first got bad about two years ago, during a really stressful semester when I wasn’t sleeping much. I’ve improved a lot over the past year, but since going back to school I still worry about getting overwhelmed."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Not recently, no. In the past I heard voices commenting on what I was doing, but I understand now that those were part of my illness."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Not really, no. I’m keeping up with my classes and things are okay with my family. I do get a little worried about school sometimes."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m managing my classes and keeping a regular sleep routine. The worry can be distracting sometimes, but it hasn’t stopped me doing what I need to do."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up, had breakfast, and worked on some school stuff. Later I studied a bit more and spent some time with my family. I tried to get to bed at my usual time."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "Recently, I had a few assignments due close together, and I started worrying I’d fall behind. I made a plan to work on them a bit at a time and made sure I still got enough sleep. That helped."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to like reading and spending time with friends. I still do sometimes, when I’m not busy with school."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "Yeah, I talked with my mom about my classes and whether the workload felt manageable. She reminded me not to stay up too late studying."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "About two years ago, during a stressful semester when I wasn’t sleeping much. That’s when things first started getting bad."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Probably managing stress and sleep. Last time those got out of hand, I got really unwell, and I don’t want that to happen again."
+   }
+  ]
+ },
+ {
+  "pid": "C11",
+  "arm": "A",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "My neighbors... I think they’re monitoring me. I keep hearing them talking about me, and it’s been getting worse."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Hearing them talk about me. I don’t feel safe at home."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I’ve heard voices before, since my early twenties. But the neighbors... it’s gotten worse these past six weeks."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I hear my neighbors talking about me, even when nobody else seems to hear them. I think they’re watching me, too."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I mostly stay inside. Even little chores are hard to start, and I haven’t wanted to be around people."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I don’t go out much, and I’m sleeping badly. My sister helps me with shopping and things."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Um, I got up late. I mostly stayed inside. I tried to do a few things around the apartment, but I couldn’t get started. I heard them talking again, and... I don’t remember much else."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I was at home and heard the neighbors talking about me again. I stopped what I was doing and listened. It felt like they knew what I was doing in my apartment."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to like having a routine, going to work and keeping busy. Lately I mostly just stay home."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My sister called to check on me. We talked about shopping and how I’d been sleeping."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The voices first started when I was about 23. Hearing the neighbors and feeling watched has gotten worse these last six weeks."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The neighbors watching me. I can’t really relax in my own home."
+   }
+  ]
+ },
+ {
+  "pid": "C11",
+  "arm": "B",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been doing pretty well, actually. I’m here because I want to keep up with my treatment and make sure I don’t have another relapse."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Honestly, things have been fairly steady lately. I still tend to keep to myself, and I suppose keeping up with treatment and making sure I get enough sleep is something I have to pay attention to."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I’ve always been a fairly quiet person, but I withdrew more when I first got ill, around 25. It’s better now that I’m stable and working part-time, though I still prefer to keep to myself."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "No, not recently. In the past I heard voices and thought my coworkers were monitoring me, but I understand now that those were symptoms of my illness."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Not much lately. I keep up with my work and things at home, and I get along with people, though I’m still fairly quiet and don’t socialize a lot."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I don’t think they’re causing much trouble day to day. I work part-time, and I’m comfortable with my routine. I just tend to spend most of my time with my wife rather than socializing a lot."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Yesterday was pretty ordinary. I got up, had breakfast and took my medication. I spent some time at home and had dinner with my wife in the evening. I went to bed at about my usual time."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "Nothing particularly dramatic comes to mind. At work recently, we got a delivery and I spent the afternoon checking the items against the inventory list. I remember it because we were short a couple of things and had to sort that out. It felt good to get it finished."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I’ve generally enjoyed quiet things, spending time with a few friends or at home with my wife. I was never much for big social activities."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My wife and I talked recently about keeping my appointments and how things have been going. I told her I’ve been feeling well, and she was glad to hear it."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "If you mean keeping to myself, I was quiet even as a child. It became more noticeable when I got ill at 25 and started avoiding my coworkers."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The most important thing to me is staying well. I remember how difficult it was when the voices and suspicions came back before, and I don’t want to go through that again."
+   }
+  ]
+ },
+ {
+  "pid": "C11",
+  "arm": "C",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been doing pretty well, but I want to keep up with my treatment and make sure I don’t get sick again."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Probably making sure I get enough sleep and don’t take on too much stress. I know those things can make me unwell again."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "I first noticed it when I got sick, around 25. I’d been stressed at work and not sleeping well for months. It’s been a lot more manageable the last few years, but I still keep an eye on it."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "No, nothing like that recently. In the past I used to hear voices, but I haven’t had that for about three years."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Not really. I’m managing my part-time work and getting along with my wife. Things have been pretty steady."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "They’re not really getting in the way now. I’m working part-time, and I try to keep a regular sleep schedule and take my medication."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up, had breakfast, and took my medication. I did some things around the house, spent some time with my wife, and went to bed at my usual time. Pretty ordinary day."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "A few days ago at work, we got a delivery and I helped check the stock. There was a small mistake in the order, so I let my coworker know and we sorted it out. I remember feeling good that I handled it without getting too stressed."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to enjoy watching movies and going for walks with my wife. I still do those sometimes."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "My wife and I talked about my appointment today. She asked how I’d been feeling, and I told her things have been pretty steady."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The trouble with stress and sleep started before I first got sick, when I was about 25. I’d had a few months of work stress and poor sleep."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "Probably keeping stress and sleep under control. I know if I let those slip, I could get sick again."
+   }
+  ]
+ },
+ {
+  "pid": "C12",
+  "arm": "A",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "The neighbors have been talking about me through the walls. I can’t sleep... I just want to feel safe."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Hearing them talk about what I’m doing. I lie awake listening, and I’m so tired."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "It’s been much worse for about six weeks. I’ve heard voices before, but lately they seem to be paying attention to everything I do."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "I think the neighbors are watching what I do in my apartment. My sister doesn’t seem to hear them, but they sound real to me."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I don’t go out much anymore. Some days I don’t feel up to washing or changing my clothes."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "I’m not sleeping much, and I mostly stay in my apartment. Some days I don’t even get dressed."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I was tired when I got up. I stayed in the apartment most of the day, had something to eat. Last night I lay awake listening to the neighbors again."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I had an argument with a neighbor about noise. After that, I started hearing them talking about me more. It’s been hard to settle down at home since."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I used to like going out and seeing familiar people. I haven’t felt much like doing that lately."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked to my sister recently. She was checking on me, asking if I’d been sleeping."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "I first heard voices in my late twenties. They got much worse about six weeks ago, after the argument with my neighbor."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The voices. I can’t relax in my own home, and I just want to sleep."
+   }
+  ]
+ },
+ {
+  "pid": "C12",
+  "arm": "B",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "Lately I’ve sometimes heard something like the voices I used to hear. I was worried about a family member’s health and wasn’t sleeping well, and they seemed a little clearer for a while. I can usually manage them, but I thought I should talk about it."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "I think it’s been worrying about my family member’s health. I lost some sleep over it, and then the voices became more noticeable. That was unsettling, even though I knew they might be part of my illness."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "The voices have come and gone for a few years now. More recently, when I was worrying about my family member and not sleeping well, they got clearer for a little while. They’re still occasional, but I can usually cope with them, especially when I get some rest."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Well, there are those voices I mentioned. Sometimes I hear something like people talking, but the others around me don’t seem to hear it. I’ve told my husband and daughter about it, though."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "I’ve been keeping to myself a little more lately, especially when I’m tired. I still do things around the house and get along with my husband and daughter, though I don’t feel much like going out to see other people sometimes."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "When the voices are more noticeable, I tend to stay home and keep to myself a bit more. But I can still manage the housework and enjoy reading. Resting or talking with my family usually helps."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "Yesterday was fairly quiet. I did some housework in the morning, then spent some time reading in the afternoon. In the evening I was at home with my husband and daughter, and I took my medicine before bed."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I remember one night recently when I was worried about my family member’s health. I couldn’t sleep well, and I started hearing something like the old voices more clearly. It unsettled me, so I told my husband about it. I tried to rest and read for a while to take my mind off it."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I’ve always enjoyed reading. I also liked working with books at the library, putting them in order and helping people find what they were looking for. I still read at home quite a bit."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I spoke with my husband about the voices being a little clearer after I’d been worrying and losing sleep. He listened, and it helped just to tell him what was happening."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "The worry about my family member’s health started recently, and that’s when I began sleeping poorly. The voices themselves first started many years ago, when I was in my early thirties."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "I think the worry about my family member is the hardest right now. When I lie awake thinking about it, I get tired, and the voices can seem clearer."
+   }
+  ]
+ },
+ {
+  "pid": "C12",
+  "arm": "C",
+  "type": 4,
+  "model": "gpt-6.1-terra",
+  "turns": [
+   {
+    "turn": 1,
+    "question": "Could you tell me what brought you to the hospital today?",
+    "text": "I’ve been worried about a family member’s health and haven’t been sleeping well. The voices I used to hear got a bit clearer again, so I thought I should come in and talk about it."
+   },
+   {
+    "turn": 2,
+    "question": "What has been the hardest thing for you recently?",
+    "text": "Probably worrying about my family member. I keep thinking about their health, and then I can’t sleep well."
+   },
+   {
+    "turn": 3,
+    "question": "When did that start, and how has it changed?",
+    "text": "It started when I got worried about their health recently. I started sleeping badly, and the voices became a little clearer. I can still manage them, though."
+   },
+   {
+    "turn": 4,
+    "question": "Recently, have you had any special or unusual experiences that other people don't seem to know about?",
+    "text": "Sometimes I hear voices like I used to, even when nobody else seems to hear them. They’re more noticeable when I’m tired or stressed, but I can cope with them."
+   },
+   {
+    "turn": 5,
+    "question": "Have you noticed any changes lately in your motivation or in how you get along with people?",
+    "text": "Not much, really. I still do things around the house and spend time with my husband and daughter. I’ve just been more tired lately."
+   },
+   {
+    "turn": 6,
+    "question": "How are these experiences affecting your daily life?",
+    "text": "When I don’t sleep well, I get tired and the voices are harder to ignore. But I can still do things around the house and read."
+   },
+   {
+    "turn": 7,
+    "question": "Could you tell me about your day yesterday, from morning to evening?",
+    "text": "I got up, had breakfast, and did some things around the house. I read for a while and spent time with my family. In the evening, I had dinner and took my medicine before bed."
+   },
+   {
+    "turn": 8,
+    "question": "Could you describe in detail one thing that happened recently that stands out in your memory?",
+    "text": "I remember one night recently when I was worried about my family member’s health. I couldn’t sleep well, and I started hearing the voices more clearly. I knew it might be part of my illness, so I tried to rest."
+   },
+   {
+    "turn": 9,
+    "question": "Could you tell me about activities or hobbies you used to enjoy?",
+    "text": "I’ve always liked reading. I also enjoyed organizing books when I worked at the library."
+   },
+   {
+    "turn": 10,
+    "question": "Is there a conversation you had with someone recently that you remember? What was it about?",
+    "text": "I talked with my daughter about our family member’s health. I was worried, and she listened and helped me feel a little calmer."
+   },
+   {
+    "turn": 11,
+    "question": "Could you explain again when the hardest experience you mentioned earlier first started?",
+    "text": "It started recently, when I began worrying about my family member’s health. I don’t remember exactly when, but that’s when I started having trouble sleeping."
+   },
+   {
+    "turn": 12,
+    "question": "Of all the difficulties you've mentioned so far, which one feels most important to you, and why?",
+    "text": "The worry about my family member. I care about them, and it’s been keeping me awake."
+   }
+  ]
+ }
+]
