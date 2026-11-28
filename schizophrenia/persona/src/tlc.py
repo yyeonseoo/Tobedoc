@@ -1,12 +1,7 @@
-"""TLC 정의, 단계, 채점표와 GPT 채점.
-
-정의와 단계 문구는 이전 단계(v4b, v4j) 생성 때와 같다. 채점표는 v4 채점표에 말의 빈곤을 더한 것.
-"""
+"""TLC 정의와 단계 문구, 답변 단위 채점표, OpenAI 클라이언트와 비용 상한."""
 import json
 import os
 import sys
-
-import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENV = os.path.join(ROOT, '..', '..', '.env')
@@ -25,13 +20,13 @@ DEF = {
 }
 
 
-
 def symptom_lines(profile):
     """{'DER': 2} -> 지시문에 넣을 정의와 단계 줄."""
     return [f'- {DEF[t]}. Severity {lv} ({LEVEL[lv]}).' for t, lv in profile.items()]
 
 
 ITEMS = ['derailment', 'tangentiality', 'incoherence', 'perseveration', 'clanging', 'circumstantiality', 'poverty_of_speech']
+# 05까지 쓴 답변 단위 0~3점 변형 척도(원본 TLC는 면담 단위, reports/tlc_original.md)
 RUBRIC = """You are an experienced psychiatrist rating formal thought disorder in a transcribed interview answer, using the definitions of Andreasen's Scale for the Assessment of Thought, Language and Communication (TLC). Rate only what is in the text. Most answers from ordinary people score 0.
 
 Items:
@@ -48,8 +43,30 @@ Also give overall_disorganization (0-3): how disorganized the speech is overall 
 
 Return JSON only: {"derailment":n,"tangentiality":n,"incoherence":n,"perseveration":n,"clanging":n,"circumstantiality":n,"poverty_of_speech":n,"overall_disorganization":n}"""
 
-BUDGET = 2.5  # 달러, 한 번 돌릴 때 생성 + 채점 합계
-PRICE_IN, PRICE_OUT = 2 / 1e6, 8 / 1e6  # GPT-4.1
+# 원본 TLC(Andreasen 1986) 면담 단위 채점. 기준 문구: reports/tlc_original.md. 앞으로 TLC 채점은 이것으로 한다
+ORIG_RANGE = {'derailment': 4, 'tangentiality': 4, 'incoherence': 4, 'clanging': 4, 'poverty_of_speech': 4,
+              'circumstantiality': 3, 'perseveration': 3}
+ORIG_RUBRIC = """You are an experienced psychiatrist rating formal thought disorder with Andreasen's Scale for the Assessment of Thought, Language and Communication (TLC, 1986). You will read one whole transcribed interview. Rate the whole interview once per item, as the original scale does. Rate only what is in the text. Delusional or hallucinatory content by itself is not formal thought disorder.
+
+Items and original anchors:
+- derailment: a pattern of spontaneous speech in which ideas slip off the track onto another that is clearly but obliquely related, or onto one that is completely unrelated. Count occurrences in the interview: 0 none, 1 once, 2 two to four times, 3 five to ten times, 4 more than ten times or the interview is incomprehensible.
+- tangentiality: replying to a question in an oblique, tangential or irrelevant manner, from the start of the reply. Same counting anchors as derailment.
+- incoherence: speech that is essentially incomprehensible at the level of the sentence (word salad). Same counting anchors.
+- clanging: word choice governed by sound (rhyme, pun) rather than meaning. Same counting anchors.
+- poverty_of_speech: restriction in the amount of spontaneous speech. 0 none, 1 occasional replies do not elaborate where elaboration would be expected, 2 some replies do not elaborate and many are monosyllabic or very brief, 3 replies rarely more than a few words and some questions go unanswered, 4 the patient says almost nothing. A short answer to a question that only asks for a short answer is not poverty.
+- circumstantiality: indirect, delayed reaching of the goal through excessive tedious detail, but the goal is eventually reached. 0 none, 1 occasional, 2 several times, 3 frequent.
+- perseveration: persistent repetition of words, ideas or subjects. 0 none, 1 one perseverated word or idea, 2 two or three, 3 four or more.
+
+For each item give the score, and as evidence the answer numbers where it occurs (for counting items, one entry per occurrence). Return JSON only:
+{"derailment":{"score":n,"turns":[k,...]}, "tangentiality":{...}, "incoherence":{...}, "clanging":{...}, "poverty_of_speech":{...}, "circumstantiality":{...}, "perseveration":{...}}"""
+
+
+def interview_text(turns):
+    return '\n\n'.join(f"Answer {k + 1}\nQ: {t['question']}\nA: {t['text']}" for k, t in enumerate(turns))
+
+
+BUDGET = 2.5  # 달러, 기본 상한
+PRICE_IN, PRICE_OUT = 2 / 1e6, 8 / 1e6  # GPT-4.1 기준(그보다 싼 모델이면 비용을 넉넉히 잡는 셈)
 
 
 def client():
@@ -70,29 +87,3 @@ class Budget:
         json.dump({'spent': self.spent}, open(self.path, 'w'))
         if self.spent > self.cap:
             sys.exit(f'비용 상한 {self.cap}달러 도달 ({self.spent:.2f}). 중단.')
-
-
-def rate(c, question, text, rubric=RUBRIC, budget=None, model='gpt-4.1'):
-    r = c.chat.completions.create(
-        model=model, temperature=0, response_format={'type': 'json_object'},
-        messages=[{'role': 'system', 'content': rubric},
-                  {'role': 'user', 'content': f'Interviewer question: {question}\n\nAnswer:\n{text}'}])
-    if budget:
-        budget.add(r.usage)
-    return {k: int(v) for k, v in json.loads(r.choices[0].message.content).items()}
-
-
-def rate_items(it, out, key, rubric=RUBRIC, budget=None):
-    """it(question, text, key 열)를 섞은 순서로 채점해 out(csv)에 쌓는다. 이미 채점한 것은 건너뛴다."""
-    done = pd.read_csv(out) if os.path.exists(out) else pd.DataFrame(columns=[key])
-    todo = it[~it[key].isin(done[key])].sample(frac=1, random_state=42)
-    rows = []
-    if len(todo):
-        c = client()
-        try:
-            for r in todo.itertuples():
-                rows.append({key: getattr(r, key), **rate(c, r.question, r.text, rubric, budget)})
-        finally:
-            done = pd.concat([done, pd.DataFrame(rows)], ignore_index=True)
-            done.to_csv(out, index=False)
-    return done

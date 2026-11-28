@@ -3,13 +3,15 @@
 python src/compare_arms.py gen MODEL C01 C05 ...   면담 생성 (프로필을 주지 않으면 12개 전부) -> data/compare/MODEL/
 python src/compare_arms.py translate MODEL         한국어 번역 (GPT-4.1)
 python src/compare_arms.py blind MODEL             Claude 블라인드 채점 파일 (TLC, 현실성과 답 순서를 섞은 변형)
+python src/compare_arms.py blind-profile MODEL     사후 민감도 분석용 현실성 블라인드 (배경에 프로필 원문)
+python src/compare_arms.py eval MODEL             채점 결과 계산 (Claude 채점 csv가 있어야 함)
 """
 import json
 import os
 import sys
 
 from patient_model import system_prompt
-from psyche_tlc import MFCBehavior, MFCProfile, patient_prompt, prompts
+from psyche import make_mfc, patient_prompt
 from tlc import Budget, client
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -65,23 +67,11 @@ def chat(c, budget, model, messages, schema=None):
     return r.choices[0].message.content.strip()
 
 
-def make_mfc(c, budget, model, age, sex, case=None):
-    """psyche_tlc.make_mfc와 같은 순서와 프롬프트, 모델만 인자로."""
-    g, seed = prompts('generator'), dict(diagnosis='Schizophrenia', age=age, sex=sex)
-    add = '' if not case else ('\n\nAdditional case information (the MFC must be consistent with it and must not contradict it):\n' + case)
-    sysm = lambda s: [{'role': 'system', 'content': s}]
-    profile = chat(c, budget, model, sysm(g['MFC_Profile'].render(**seed) + add), MFCProfile)
-    pj = json.dumps(profile, ensure_ascii=False)
-    history = chat(c, budget, model, sysm(g['MFC_History'].render(**seed, mfc_profile_json=pj) + add))
-    behavior = chat(c, budget, model, sysm(g['MFC_Behavior'].render(**seed, mfc_profile_json=pj, mfc_history_json=history) + add), MFCBehavior)
-    return {'MFC-Profile': profile, 'MFC-History': history, 'MFC-Behavior': behavior}
-
-
 def arm_prompt(arm, mfc_a, mfc_b, pid):
     if arm == 'A':
-        return patient_prompt(mfc_a, 'BASE')
+        return patient_prompt(mfc_a)
     if arm == 'B':
-        return patient_prompt(mfc_b, 'BASE')
+        return patient_prompt(mfc_b)
     return system_prompt(mfc_b, TYPE_PROFILE[CASES[pid][2]])
 
 
@@ -99,7 +89,7 @@ def gen(model, pids):
         age, sex, _, case = CASES[pid]
         for k, cs in (('A', None), ('B', case)):
             if f'{pid}_{k}' not in mfcs:
-                mfcs[f'{pid}_{k}'] = make_mfc(c, budget, model, age, sex, cs)
+                mfcs[f'{pid}_{k}'] = make_mfc(lambda m, schema=None: chat(c, budget, model, m, schema), age, sex, case=cs)
                 json.dump(mfcs, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         for arm in 'ABC':
             if any(i['pid'] == pid and i['arm'] == arm for i in ivs):
@@ -180,7 +170,6 @@ def blind(model):
             f.write(json.dumps(dict(id=f'R{j:02d}', background=bg, turns=[dict(question=q, answer=a) for q, a in qa]), ensure_ascii=False) + '\n')
     json.dump(rkey, open(os.path.join(d, 'real_key.json'), 'w'))
     print('tlc turns', len(rows), 'realism interviews', len(items))
-
 
 
 def blind_real_profile(model):
@@ -267,34 +256,7 @@ def evaluate(model, sub=''):
     return txt
 
 
-DEV_VARIANTS = {'cur': dict(), 'dx1': dict(step=13), 'dx2': dict(step=13, der_examples=True),
-                'dx3': dict(step=13, der_examples=True, der_most=True)}  # 13단계 탈선 다듬기 (dx3은 13b)
-
-
-def dev_der(model):
-    """개발: 기존 환자 P4~P6(팀 프로필 아님), 탈선 2단계, 질문 12개로 지시문 세 가지."""
-    from patient_model import load_mfc
-    d = os.path.join(OUT, model, 'dev_der')
-    os.makedirs(d, exist_ok=True)
-    c, budget = client(), Budget(os.path.join(OUT, 'spent.json'), cap=CAP)
-    ip = os.path.join(d, 'interviews.json')
-    ivs, mfcs = load(ip, []), load_mfc()
-    for v, kw in DEV_VARIANTS.items():
-        for pid in ['P4', 'P5', 'P6']:
-            if any(i['pid'] == pid and i['arm'] == v for i in ivs):
-                continue
-            msgs, turns = [{'role': 'system', 'content': system_prompt(mfcs[pid], {'DER': 2}, **kw)}], []
-            for k, q in enumerate(QUESTIONS):
-                msgs.append({'role': 'user', 'content': q})
-                a = chat(c, budget, model, msgs)
-                msgs.append({'role': 'assistant', 'content': a})
-                turns.append({'turn': k + 1, 'question': q, 'text': a})
-            ivs.append(dict(pid=pid, arm=v, type=2, model=model, turns=turns))
-            json.dump(ivs, open(ip, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-            print(pid, v, [len(t['text'].split()) for t in turns], f'${budget.spent:.2f}', flush=True)
-
 if __name__ == '__main__':
-    m = {'Profile': {}, 'x': 1}
     assert len(QUESTIONS) == 12 and len(CASES) == 12 and all(CASES[p][2] in TYPE_PROFILE for p in CASES)
     a = sys.argv[1:]
     if a[:1] == ['gen']:
@@ -303,8 +265,6 @@ if __name__ == '__main__':
         translate(a[1])
     elif a[:1] == ['blind']:
         blind(a[1])
-    elif a[:1] == ['dev-der']:
-        dev_der(a[1])
     elif a[:1] == ['blind-profile']:
         blind_real_profile(a[1])
     elif a[:1] == ['eval']:
