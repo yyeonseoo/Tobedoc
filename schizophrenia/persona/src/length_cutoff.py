@@ -23,20 +23,7 @@ GENS = ['gpt-6.1-terra', 'claude-opus-5-5']
 JUDGES = ['claude-opus-5-5', 'gpt-6.1-sol']
 CONDS = [('DER2', n) for n in (15, 30, 50, 80, 120)] + [('BASE', n) for n in (15, 50, 120)]
 PATIENTS = ['P4', 'P5', 'P6']
-QUESTIONS = [  # 승협님 v2 고정 질문
-    'Could you start by telling me a bit about yourself and what brings you here today?',
-    'How do you spend your time these days? Could you walk me through yesterday?',
-    'In the past week, did you do anything that you enjoyed?',
-    'Who have you spent time with or been in touch with this past week?',
-    'When did these difficulties first start, and how have they changed since then?',
-    'How has your mood been lately, and how are you sleeping and eating?',
-    "Have you heard voices that other people couldn't hear?",
-    'Have you felt that someone wants to harm you or is watching you, or that people or the TV are talking about you?',
-    'Have you felt that your thoughts were being read or controlled by someone else?',
-    'What do you think is causing these experiences? Do you think treatment could help?',
-    'In the past few weeks, have you wished you were dead? Have you had thoughts of harming someone else?',
-    'Are you taking any medication now? Have you ever been hospitalized?',
-]
+from main_study import QUESTIONS  # 승협님 v2 고정 질문
 CLAUDE_PRICE, CLAUDE_CAP, GPT_CAP = (4 / 1e6, 20 / 1e6), 6.0, 3.0
 LOCK = threading.Lock()
 

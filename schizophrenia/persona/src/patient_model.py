@@ -58,19 +58,22 @@ DISORG = ('DER', 'INC', 'TAN', 'CLANG')
 
 
 def summary(mfc, quotes=True):
-    """MFC에서 증상 내용과 배경만 칸 그대로 옮긴다. quotes=False면 예시 대사의 따옴표를 뺀다(내용은 남김)."""
+    """MFC의 사실(Profile 전체와 생활사)과 증상 내용을 칸 그대로 옮긴다. 말투 칸(Behavior의 발화량, 사고 과정 등)은 TLC 지시가 정하므로 뺀다. quotes=False면 예시 대사의 따옴표를 뺀다(내용은 남김)."""
     p, b = mfc['MFC-Profile'], mfc['MFC-Behavior']
     i, s, d, m = p['Identifying data'], p['Present illness']['Symptom'], p['Developmental/social history'], p['Current medication']
     lines = [
         f"- {i['Age']}-year-old {i['Sex'].lower()}, {i['Marital status'].lower()}, {i['Occupation'].lower()}.",
-        f"- Main problem: {p['Chief complaint']} For {s['Length']}. Worse with: {s['Exacerbating factor']} Started after: {s['Triggering factor']}",
+        f"- Main problem: {p['Chief complaint']} Course: {s['Length']} Worse with: {s['Exacerbating factor']} Started after: {s['Triggering factor']}",
+        f"- Past psychiatric history (hospital stays, past episodes): {p['Past psychiatric history']['Description']}",
+        f"- Physical health: {p['Past medical history']['History']}",
         f"- What you hear and see: {b['Perception']}",
         f"- What you believe: {b['Thought content']}",
         f"- Mood: {b['Mood']} Affect: {b['Affect']}",
         f"- How you see your illness: {b['Insight']}",
-        f"- Medication: {m['Medication name']}, {m['Compliance']}",
-        f"- Family: {d['Childhood history']['Members of family']} {d['Childhood history']['Home environment']} {p['Family history']['Substance use']}",
-        f"- School and work: {d['School history']} {d['Work history']}"]
+        f"- Medication: {m['Medication name']}. {m['Compliance']} Duration: {m['Duration']} Effect: {m['Effect']} Side effects: {m['Side effect']}",
+        f"- Family: {d['Childhood history']['Members of family']} {d['Childhood history']['Home environment']} Family illness: {p['Family history']['Diagnosis']} {p['Family history']['Substance use']}",
+        f"- School and work: {d['School history']} {d['Work history']}",
+        f"- Your life story (background memory): {mfc['MFC-History']}"]
     if not quotes:
         lines = [re.sub(r'["“”]', '', l) for l in lines]
     return '\n'.join(lines)
