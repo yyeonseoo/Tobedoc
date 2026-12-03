@@ -24,7 +24,7 @@ A 대 B는 프로필 효과, B 대 C는 말투 지시 효과다. 최근 결과: 
 | `src/patient_model.py` | 우리 모델(조건 C)의 지시문 |
 | `src/tlc.py` | TLC 정의와 단계 문구, 답변 단위 채점표, OpenAI 클라이언트, 비용 상한 |
 | `src/compare_arms.py` | 3조건 비교: 생성, 번역, 블라인드 채점 파일, 채점 계산 |
-| `src/main_study.py` | 본 생성과 평가: 프로필(사람 3명 × 4유형), MFC, 면담 생성(GPT, Claude), 번역, 오류 변형, 배치 채점, 사람 평가표, 판정. 계획은 `reports/07_main_plan.md` |
+| `src/main_study.py` | 본 생성과 평가: 프로필(사람 3명 × 4유형), MFC, 면담 생성(GPT, Claude), 번역, 오류 변형, 배치 채점, 사람 평가표, 판정. 계획은 `reports/07_main_plan.md`, 결과는 `reports/09_main_results.md` |
 | `src/text_metrics.py` | 기술 지표(탈선 지수, 반복 구절 비율). 검증은 `reports/08_text_metrics.md` |
 | `src/length_cutoff.py`, `src/der_levels.py` | 답 길이와 탈선 실험, 탈선 단계 문구를 원본 TLC 빈도에 맞춘 확인 실험. 결과는 `reports/06_length_cutoff.md` |
 | `results/05_compare/` | 3조건 비교 최종 생성 결과(합성 자료): 면담 36개 영어, 한국어 번역, MFC 24개 |
